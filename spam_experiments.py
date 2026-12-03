@@ -12,6 +12,8 @@ def build_base_graph():
     G.add_edges_from(edges)
     return G
 
+# Helpers
+
 # Spam Strategies
 def build_spam_link_farm(G_base, target=TARGET, n_spam=3):
     """Add n_spam dangling nodes that point to the target node."""
@@ -32,3 +34,14 @@ def build_spam_link_exchange(G_base, target=TARGET):
         (0, spam_node1), (1, spam_node2)
     ])
     return G_with_spam
+
+def build_spam_spider_trap(G_base, trap_size, entry_node):
+    """Create directed cycle of trape_size nodes, which entry_node links to."""
+    G_with_spam = G_base.copy()
+    n = G_with_spam.number_of_nodes()
+    trap = [n + i for i in range(trap_size)]
+    for i in range(trap_size):
+        G_with_spam.add_edge(trap[i], trap[(i + 1) % trap_size])
+    G_with_spam.add_edge(entry_node, trap[0])
+    return G_with_spam
+
