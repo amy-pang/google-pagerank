@@ -2,7 +2,7 @@ import networkx as nx
 import numpy as np
 import matplotlib.pyplot as plt
 
-TARGET = 0
+TARGET = 3
 
 def build_spam_link_farm(G_base, n_spam=3, target=TARGET):
     """Add n_spam dangling nodes that point to the target node."""
@@ -24,14 +24,15 @@ def build_spam_link_exchange(G_base, target=TARGET):
     ])
     return G_with_spam
 
-def build_spam_spider_trap(G_base, trap_size=3, entry_node=1):
+def build_spam_spider_trap(G_base, trap_size=3, entry_node=1, target=TARGET):
     """Create directed cycle of trape_size nodes, which entry_node links to."""
     G_with_spam = G_base.copy()
     n = G_with_spam.number_of_nodes()
-    trap = [n + i for i in range(trap_size)]
+    G_with_spam.remove_edges_from(list(G_with_spam.out_edges(target)))
+    trap = [target] + [n + i for i in range(trap_size - 1)]
     for i in range(trap_size):
         G_with_spam.add_edge(trap[i], trap[(i + 1) % trap_size])
-    G_with_spam.add_edge(entry_node, trap[0])
+    G_with_spam.add_edge(entry_node, trap[1])
     return G_with_spam
 
 def build_spam_honeypot(G_base, target=TARGET):
