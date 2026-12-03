@@ -4,7 +4,7 @@ import matplotlib.pyplot as plt
 
 TARGET = 0
 
-def build_spam_link_farm(G_base, n_spam, target=TARGET):
+def build_spam_link_farm(G_base, n_spam=3, target=TARGET):
     """Add n_spam dangling nodes that point to the target node."""
     G_with_spam = G_base.copy()
     n = G_with_spam.number_of_nodes()
@@ -24,7 +24,7 @@ def build_spam_link_exchange(G_base, target=TARGET):
     ])
     return G_with_spam
 
-def build_spam_spider_trap(G_base, trap_size, entry_node):
+def build_spam_spider_trap(G_base, trap_size=3, entry_node=1):
     """Create directed cycle of trape_size nodes, which entry_node links to."""
     G_with_spam = G_base.copy()
     n = G_with_spam.number_of_nodes()
@@ -45,13 +45,13 @@ def build_spam_honeypot(G_base, target=TARGET):
     return G_with_spam
 
 # blog, wiki, or directory posting
-def build_spam_highrank_link(G_base, source, target=TARGET):
+def build_spam_highrank_link(G_base, source=0, target=TARGET):
     """Direct a highly-ranked page towards a spam node."""
     G_with_spam = G_base.copy()
     G_with_spam.add_edge(source, target)
     return G_with_spam
 
-def build_spam_expired_domain(G_base, domain_node, target=TARGET):
+def build_spam_expired_domain(G_base, domain_node=2, target=TARGET):
     """Take over an existing node's in-links."""
     G_with_spam = G_base.copy()
     domain_out_edges = list(G_with_spam.out_edges(domain_node))
