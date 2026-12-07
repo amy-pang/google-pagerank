@@ -1,0 +1,5665 @@
+baseline,strategy,source,target
+Original,Base,0,77
+Original,Base,0,91
+Original,Base,0,110
+Original,Base,1,78
+Original,Base,1,92
+Original,Base,2,15
+Original,Base,2,52
+Original,Base,3,48
+Original,Base,4,36
+Original,Base,5,36
+Original,Base,6,47
+Original,Base,6,50
+Original,Base,6,55
+Original,Base,7,18
+Original,Base,7,98
+Original,Base,8,22
+Original,Base,8,57
+Original,Base,9,114
+Original,Base,10,108
+Original,Base,11,84
+Original,Base,12,41
+Original,Base,12,56
+Original,Base,12,85
+Original,Base,13,14
+Original,Base,13,108
+Original,Base,14,27
+Original,Base,14,112
+Original,Base,15,42
+Original,Base,16,96
+Original,Base,17,42
+Original,Base,18,43
+Original,Base,18,44
+Original,Base,18,83
+Original,Base,19,12
+Original,Base,19,62
+Original,Base,20,100
+Original,Base,20,111
+Original,Base,21,72
+Original,Base,22,90
+Original,Base,23,30
+Original,Base,24,26
+Original,Base,24,53
+Original,Base,24,73
+Original,Base,25,48
+Original,Base,25,50
+Original,Base,26,94
+Original,Base,26,99
+Original,Base,27,36
+Original,Base,28,42
+Original,Base,29,18
+Original,Base,30,8
+Original,Base,30,61
+Original,Base,30,107
+Original,Base,31,2
+Original,Base,31,90
+Original,Base,32,69
+Original,Base,32,76
+Original,Base,33,30
+Original,Base,34,24
+Original,Base,35,24
+Original,Base,36,35
+Original,Base,36,37
+Original,Base,36,38
+Original,Base,37,0
+Original,Base,37,38
+Original,Base,38,28
+Original,Base,38,33
+Original,Base,39,66
+Original,Base,40,60
+Original,Base,41,6
+Original,Base,42,11
+Original,Base,42,68
+Original,Base,42,115
+Original,Base,43,36
+Original,Base,43,110
+Original,Base,44,21
+Original,Base,44,40
+Original,Base,45,102
+Original,Base,46,6
+Original,Base,47,96
+Original,Base,48,19
+Original,Base,48,32
+Original,Base,48,65
+Original,Base,49,26
+Original,Base,49,114
+Original,Base,50,3
+Original,Base,50,34
+Original,Base,51,18
+Original,Base,52,54
+Original,Base,53,48
+Original,Base,54,1
+Original,Base,54,59
+Original,Base,54,92
+Original,Base,55,56
+Original,Base,55,66
+Original,Base,56,4
+Original,Base,56,105
+Original,Base,57,78
+Original,Base,58,84
+Original,Base,59,0
+Original,Base,60,2
+Original,Base,60,97
+Original,Base,60,119
+Original,Base,61,74
+Original,Base,61,96
+Original,Base,62,9
+Original,Base,62,58
+Original,Base,63,108
+Original,Base,64,102
+Original,Base,65,102
+Original,Base,66,31
+Original,Base,66,74
+Original,Base,66,89
+Original,Base,67,32
+Original,Base,67,84
+Original,Base,68,39
+Original,Base,68,88
+Original,Base,69,84
+Original,Base,70,18
+Original,Base,71,108
+Original,Base,72,67
+Original,Base,72,95
+Original,Base,72,116
+Original,Base,73,30
+Original,Base,73,86
+Original,Base,74,70
+Original,Base,74,93
+Original,Base,75,90
+Original,Base,76,114
+Original,Base,77,90
+Original,Base,78,14
+Original,Base,78,109
+Original,Base,78,113
+Original,Base,79,102
+Original,Base,79,116
+Original,Base,80,51
+Original,Base,80,118
+Original,Base,81,6
+Original,Base,82,48
+Original,Base,83,78
+Original,Base,84,13
+Original,Base,84,23
+Original,Base,84,86
+Original,Base,85,24
+Original,Base,85,80
+Original,Base,86,64
+Original,Base,86,75
+Original,Base,87,0
+Original,Base,88,66
+Original,Base,89,114
+Original,Base,90,25
+Original,Base,90,71
+Original,Base,90,98
+Original,Base,91,6
+Original,Base,91,68
+Original,Base,92,16
+Original,Base,92,117
+Original,Base,93,24
+Original,Base,94,30
+Original,Base,95,66
+Original,Base,96,17
+Original,Base,96,62
+Original,Base,96,103
+Original,Base,97,8
+Original,Base,97,60
+Original,Base,98,87
+Original,Base,98,106
+Original,Base,99,96
+Original,Base,100,78
+Original,Base,101,72
+Original,Base,102,5
+Original,Base,102,7
+Original,Base,102,20
+Original,Base,103,42
+Original,Base,103,104
+Original,Base,104,46
+Original,Base,104,63
+Original,Base,105,54
+Original,Base,106,0
+Original,Base,107,12
+Original,Base,108,29
+Original,Base,108,79
+Original,Base,108,80
+Original,Base,109,20
+Original,Base,109,54
+Original,Base,110,10
+Original,Base,110,81
+Original,Base,111,12
+Original,Base,112,12
+Original,Base,113,54
+Original,Base,114,49
+Original,Base,114,101
+Original,Base,114,104
+Original,Base,115,44
+Original,Base,115,72
+Original,Base,116,45
+Original,Base,116,82
+Original,Base,117,60
+Original,Base,118,72
+Original,Base,119,60
+Original,Link Farm,0,77
+Original,Link Farm,0,91
+Original,Link Farm,0,110
+Original,Link Farm,1,78
+Original,Link Farm,1,92
+Original,Link Farm,2,15
+Original,Link Farm,2,52
+Original,Link Farm,3,48
+Original,Link Farm,4,36
+Original,Link Farm,5,36
+Original,Link Farm,6,47
+Original,Link Farm,6,50
+Original,Link Farm,6,55
+Original,Link Farm,7,18
+Original,Link Farm,7,98
+Original,Link Farm,8,22
+Original,Link Farm,8,57
+Original,Link Farm,9,114
+Original,Link Farm,10,108
+Original,Link Farm,11,84
+Original,Link Farm,12,41
+Original,Link Farm,12,56
+Original,Link Farm,12,85
+Original,Link Farm,13,14
+Original,Link Farm,13,108
+Original,Link Farm,14,27
+Original,Link Farm,14,112
+Original,Link Farm,15,42
+Original,Link Farm,16,96
+Original,Link Farm,17,42
+Original,Link Farm,18,43
+Original,Link Farm,18,44
+Original,Link Farm,18,83
+Original,Link Farm,19,12
+Original,Link Farm,19,62
+Original,Link Farm,20,100
+Original,Link Farm,20,111
+Original,Link Farm,21,72
+Original,Link Farm,22,90
+Original,Link Farm,23,30
+Original,Link Farm,24,26
+Original,Link Farm,24,53
+Original,Link Farm,24,73
+Original,Link Farm,25,48
+Original,Link Farm,25,50
+Original,Link Farm,26,94
+Original,Link Farm,26,99
+Original,Link Farm,27,36
+Original,Link Farm,28,42
+Original,Link Farm,29,18
+Original,Link Farm,30,8
+Original,Link Farm,30,61
+Original,Link Farm,30,107
+Original,Link Farm,31,2
+Original,Link Farm,31,90
+Original,Link Farm,32,69
+Original,Link Farm,32,76
+Original,Link Farm,33,30
+Original,Link Farm,34,24
+Original,Link Farm,35,24
+Original,Link Farm,36,35
+Original,Link Farm,36,37
+Original,Link Farm,36,38
+Original,Link Farm,37,0
+Original,Link Farm,37,38
+Original,Link Farm,38,28
+Original,Link Farm,38,33
+Original,Link Farm,39,66
+Original,Link Farm,40,60
+Original,Link Farm,41,6
+Original,Link Farm,42,11
+Original,Link Farm,42,68
+Original,Link Farm,42,115
+Original,Link Farm,43,36
+Original,Link Farm,43,110
+Original,Link Farm,44,21
+Original,Link Farm,44,40
+Original,Link Farm,45,102
+Original,Link Farm,46,6
+Original,Link Farm,47,96
+Original,Link Farm,48,19
+Original,Link Farm,48,32
+Original,Link Farm,48,65
+Original,Link Farm,49,26
+Original,Link Farm,49,114
+Original,Link Farm,50,3
+Original,Link Farm,50,34
+Original,Link Farm,51,18
+Original,Link Farm,52,54
+Original,Link Farm,53,48
+Original,Link Farm,54,1
+Original,Link Farm,54,59
+Original,Link Farm,54,92
+Original,Link Farm,55,56
+Original,Link Farm,55,66
+Original,Link Farm,56,4
+Original,Link Farm,56,105
+Original,Link Farm,57,78
+Original,Link Farm,58,84
+Original,Link Farm,59,0
+Original,Link Farm,60,2
+Original,Link Farm,60,97
+Original,Link Farm,60,119
+Original,Link Farm,61,74
+Original,Link Farm,61,96
+Original,Link Farm,62,9
+Original,Link Farm,62,58
+Original,Link Farm,63,108
+Original,Link Farm,64,102
+Original,Link Farm,65,102
+Original,Link Farm,66,31
+Original,Link Farm,66,74
+Original,Link Farm,66,89
+Original,Link Farm,67,32
+Original,Link Farm,67,84
+Original,Link Farm,68,39
+Original,Link Farm,68,88
+Original,Link Farm,69,84
+Original,Link Farm,70,18
+Original,Link Farm,71,108
+Original,Link Farm,72,67
+Original,Link Farm,72,95
+Original,Link Farm,72,116
+Original,Link Farm,73,30
+Original,Link Farm,73,86
+Original,Link Farm,74,70
+Original,Link Farm,74,93
+Original,Link Farm,75,90
+Original,Link Farm,76,114
+Original,Link Farm,77,90
+Original,Link Farm,78,14
+Original,Link Farm,78,109
+Original,Link Farm,78,113
+Original,Link Farm,79,102
+Original,Link Farm,79,116
+Original,Link Farm,80,51
+Original,Link Farm,80,118
+Original,Link Farm,81,6
+Original,Link Farm,82,48
+Original,Link Farm,83,78
+Original,Link Farm,84,13
+Original,Link Farm,84,23
+Original,Link Farm,84,86
+Original,Link Farm,85,24
+Original,Link Farm,85,80
+Original,Link Farm,86,64
+Original,Link Farm,86,75
+Original,Link Farm,87,0
+Original,Link Farm,88,66
+Original,Link Farm,89,114
+Original,Link Farm,90,25
+Original,Link Farm,90,71
+Original,Link Farm,90,98
+Original,Link Farm,91,6
+Original,Link Farm,91,68
+Original,Link Farm,92,16
+Original,Link Farm,92,117
+Original,Link Farm,93,24
+Original,Link Farm,94,30
+Original,Link Farm,95,66
+Original,Link Farm,96,17
+Original,Link Farm,96,62
+Original,Link Farm,96,103
+Original,Link Farm,97,8
+Original,Link Farm,97,60
+Original,Link Farm,98,87
+Original,Link Farm,98,106
+Original,Link Farm,99,96
+Original,Link Farm,100,78
+Original,Link Farm,101,72
+Original,Link Farm,102,5
+Original,Link Farm,102,7
+Original,Link Farm,102,20
+Original,Link Farm,103,42
+Original,Link Farm,103,104
+Original,Link Farm,104,46
+Original,Link Farm,104,63
+Original,Link Farm,105,54
+Original,Link Farm,106,0
+Original,Link Farm,107,12
+Original,Link Farm,108,29
+Original,Link Farm,108,79
+Original,Link Farm,108,80
+Original,Link Farm,109,20
+Original,Link Farm,109,54
+Original,Link Farm,110,10
+Original,Link Farm,110,81
+Original,Link Farm,111,12
+Original,Link Farm,112,12
+Original,Link Farm,113,54
+Original,Link Farm,114,49
+Original,Link Farm,114,101
+Original,Link Farm,114,104
+Original,Link Farm,115,44
+Original,Link Farm,115,72
+Original,Link Farm,116,45
+Original,Link Farm,116,82
+Original,Link Farm,117,60
+Original,Link Farm,118,72
+Original,Link Farm,119,60
+Original,Link Farm,120,3
+Original,Link Farm,121,3
+Original,Link Farm,122,3
+Original,Link Exchange,0,77
+Original,Link Exchange,0,91
+Original,Link Exchange,0,110
+Original,Link Exchange,0,120
+Original,Link Exchange,1,78
+Original,Link Exchange,1,92
+Original,Link Exchange,1,121
+Original,Link Exchange,2,15
+Original,Link Exchange,2,52
+Original,Link Exchange,3,48
+Original,Link Exchange,4,36
+Original,Link Exchange,5,36
+Original,Link Exchange,6,47
+Original,Link Exchange,6,50
+Original,Link Exchange,6,55
+Original,Link Exchange,7,18
+Original,Link Exchange,7,98
+Original,Link Exchange,8,22
+Original,Link Exchange,8,57
+Original,Link Exchange,9,114
+Original,Link Exchange,10,108
+Original,Link Exchange,11,84
+Original,Link Exchange,12,41
+Original,Link Exchange,12,56
+Original,Link Exchange,12,85
+Original,Link Exchange,13,14
+Original,Link Exchange,13,108
+Original,Link Exchange,14,27
+Original,Link Exchange,14,112
+Original,Link Exchange,15,42
+Original,Link Exchange,16,96
+Original,Link Exchange,17,42
+Original,Link Exchange,18,43
+Original,Link Exchange,18,44
+Original,Link Exchange,18,83
+Original,Link Exchange,19,12
+Original,Link Exchange,19,62
+Original,Link Exchange,20,100
+Original,Link Exchange,20,111
+Original,Link Exchange,21,72
+Original,Link Exchange,22,90
+Original,Link Exchange,23,30
+Original,Link Exchange,24,26
+Original,Link Exchange,24,53
+Original,Link Exchange,24,73
+Original,Link Exchange,25,48
+Original,Link Exchange,25,50
+Original,Link Exchange,26,94
+Original,Link Exchange,26,99
+Original,Link Exchange,27,36
+Original,Link Exchange,28,42
+Original,Link Exchange,29,18
+Original,Link Exchange,30,8
+Original,Link Exchange,30,61
+Original,Link Exchange,30,107
+Original,Link Exchange,31,2
+Original,Link Exchange,31,90
+Original,Link Exchange,32,69
+Original,Link Exchange,32,76
+Original,Link Exchange,33,30
+Original,Link Exchange,34,24
+Original,Link Exchange,35,24
+Original,Link Exchange,36,35
+Original,Link Exchange,36,37
+Original,Link Exchange,36,38
+Original,Link Exchange,37,0
+Original,Link Exchange,37,38
+Original,Link Exchange,38,28
+Original,Link Exchange,38,33
+Original,Link Exchange,39,66
+Original,Link Exchange,40,60
+Original,Link Exchange,41,6
+Original,Link Exchange,42,11
+Original,Link Exchange,42,68
+Original,Link Exchange,42,115
+Original,Link Exchange,43,36
+Original,Link Exchange,43,110
+Original,Link Exchange,44,21
+Original,Link Exchange,44,40
+Original,Link Exchange,45,102
+Original,Link Exchange,46,6
+Original,Link Exchange,47,96
+Original,Link Exchange,48,19
+Original,Link Exchange,48,32
+Original,Link Exchange,48,65
+Original,Link Exchange,49,26
+Original,Link Exchange,49,114
+Original,Link Exchange,50,3
+Original,Link Exchange,50,34
+Original,Link Exchange,51,18
+Original,Link Exchange,52,54
+Original,Link Exchange,53,48
+Original,Link Exchange,54,1
+Original,Link Exchange,54,59
+Original,Link Exchange,54,92
+Original,Link Exchange,55,56
+Original,Link Exchange,55,66
+Original,Link Exchange,56,4
+Original,Link Exchange,56,105
+Original,Link Exchange,57,78
+Original,Link Exchange,58,84
+Original,Link Exchange,59,0
+Original,Link Exchange,60,2
+Original,Link Exchange,60,97
+Original,Link Exchange,60,119
+Original,Link Exchange,61,74
+Original,Link Exchange,61,96
+Original,Link Exchange,62,9
+Original,Link Exchange,62,58
+Original,Link Exchange,63,108
+Original,Link Exchange,64,102
+Original,Link Exchange,65,102
+Original,Link Exchange,66,31
+Original,Link Exchange,66,74
+Original,Link Exchange,66,89
+Original,Link Exchange,67,32
+Original,Link Exchange,67,84
+Original,Link Exchange,68,39
+Original,Link Exchange,68,88
+Original,Link Exchange,69,84
+Original,Link Exchange,70,18
+Original,Link Exchange,71,108
+Original,Link Exchange,72,67
+Original,Link Exchange,72,95
+Original,Link Exchange,72,116
+Original,Link Exchange,73,30
+Original,Link Exchange,73,86
+Original,Link Exchange,74,70
+Original,Link Exchange,74,93
+Original,Link Exchange,75,90
+Original,Link Exchange,76,114
+Original,Link Exchange,77,90
+Original,Link Exchange,78,14
+Original,Link Exchange,78,109
+Original,Link Exchange,78,113
+Original,Link Exchange,79,102
+Original,Link Exchange,79,116
+Original,Link Exchange,80,51
+Original,Link Exchange,80,118
+Original,Link Exchange,81,6
+Original,Link Exchange,82,48
+Original,Link Exchange,83,78
+Original,Link Exchange,84,13
+Original,Link Exchange,84,23
+Original,Link Exchange,84,86
+Original,Link Exchange,85,24
+Original,Link Exchange,85,80
+Original,Link Exchange,86,64
+Original,Link Exchange,86,75
+Original,Link Exchange,87,0
+Original,Link Exchange,88,66
+Original,Link Exchange,89,114
+Original,Link Exchange,90,25
+Original,Link Exchange,90,71
+Original,Link Exchange,90,98
+Original,Link Exchange,91,6
+Original,Link Exchange,91,68
+Original,Link Exchange,92,16
+Original,Link Exchange,92,117
+Original,Link Exchange,93,24
+Original,Link Exchange,94,30
+Original,Link Exchange,95,66
+Original,Link Exchange,96,17
+Original,Link Exchange,96,62
+Original,Link Exchange,96,103
+Original,Link Exchange,97,8
+Original,Link Exchange,97,60
+Original,Link Exchange,98,87
+Original,Link Exchange,98,106
+Original,Link Exchange,99,96
+Original,Link Exchange,100,78
+Original,Link Exchange,101,72
+Original,Link Exchange,102,5
+Original,Link Exchange,102,7
+Original,Link Exchange,102,20
+Original,Link Exchange,103,42
+Original,Link Exchange,103,104
+Original,Link Exchange,104,46
+Original,Link Exchange,104,63
+Original,Link Exchange,105,54
+Original,Link Exchange,106,0
+Original,Link Exchange,107,12
+Original,Link Exchange,108,29
+Original,Link Exchange,108,79
+Original,Link Exchange,108,80
+Original,Link Exchange,109,20
+Original,Link Exchange,109,54
+Original,Link Exchange,110,10
+Original,Link Exchange,110,81
+Original,Link Exchange,111,12
+Original,Link Exchange,112,12
+Original,Link Exchange,113,54
+Original,Link Exchange,114,49
+Original,Link Exchange,114,101
+Original,Link Exchange,114,104
+Original,Link Exchange,115,44
+Original,Link Exchange,115,72
+Original,Link Exchange,116,45
+Original,Link Exchange,116,82
+Original,Link Exchange,117,60
+Original,Link Exchange,118,72
+Original,Link Exchange,119,60
+Original,Link Exchange,120,3
+Original,Link Exchange,120,121
+Original,Link Exchange,121,3
+Original,Link Exchange,121,120
+Original,Spider Trap,0,77
+Original,Spider Trap,0,91
+Original,Spider Trap,0,110
+Original,Spider Trap,1,78
+Original,Spider Trap,1,92
+Original,Spider Trap,1,120
+Original,Spider Trap,2,15
+Original,Spider Trap,2,52
+Original,Spider Trap,3,120
+Original,Spider Trap,4,36
+Original,Spider Trap,5,36
+Original,Spider Trap,6,47
+Original,Spider Trap,6,50
+Original,Spider Trap,6,55
+Original,Spider Trap,7,18
+Original,Spider Trap,7,98
+Original,Spider Trap,8,22
+Original,Spider Trap,8,57
+Original,Spider Trap,9,114
+Original,Spider Trap,10,108
+Original,Spider Trap,11,84
+Original,Spider Trap,12,41
+Original,Spider Trap,12,56
+Original,Spider Trap,12,85
+Original,Spider Trap,13,14
+Original,Spider Trap,13,108
+Original,Spider Trap,14,27
+Original,Spider Trap,14,112
+Original,Spider Trap,15,42
+Original,Spider Trap,16,96
+Original,Spider Trap,17,42
+Original,Spider Trap,18,43
+Original,Spider Trap,18,44
+Original,Spider Trap,18,83
+Original,Spider Trap,19,12
+Original,Spider Trap,19,62
+Original,Spider Trap,20,100
+Original,Spider Trap,20,111
+Original,Spider Trap,21,72
+Original,Spider Trap,22,90
+Original,Spider Trap,23,30
+Original,Spider Trap,24,26
+Original,Spider Trap,24,53
+Original,Spider Trap,24,73
+Original,Spider Trap,25,48
+Original,Spider Trap,25,50
+Original,Spider Trap,26,94
+Original,Spider Trap,26,99
+Original,Spider Trap,27,36
+Original,Spider Trap,28,42
+Original,Spider Trap,29,18
+Original,Spider Trap,30,8
+Original,Spider Trap,30,61
+Original,Spider Trap,30,107
+Original,Spider Trap,31,2
+Original,Spider Trap,31,90
+Original,Spider Trap,32,69
+Original,Spider Trap,32,76
+Original,Spider Trap,33,30
+Original,Spider Trap,34,24
+Original,Spider Trap,35,24
+Original,Spider Trap,36,35
+Original,Spider Trap,36,37
+Original,Spider Trap,36,38
+Original,Spider Trap,37,0
+Original,Spider Trap,37,38
+Original,Spider Trap,38,28
+Original,Spider Trap,38,33
+Original,Spider Trap,39,66
+Original,Spider Trap,40,60
+Original,Spider Trap,41,6
+Original,Spider Trap,42,11
+Original,Spider Trap,42,68
+Original,Spider Trap,42,115
+Original,Spider Trap,43,36
+Original,Spider Trap,43,110
+Original,Spider Trap,44,21
+Original,Spider Trap,44,40
+Original,Spider Trap,45,102
+Original,Spider Trap,46,6
+Original,Spider Trap,47,96
+Original,Spider Trap,48,19
+Original,Spider Trap,48,32
+Original,Spider Trap,48,65
+Original,Spider Trap,49,26
+Original,Spider Trap,49,114
+Original,Spider Trap,50,3
+Original,Spider Trap,50,34
+Original,Spider Trap,51,18
+Original,Spider Trap,52,54
+Original,Spider Trap,53,48
+Original,Spider Trap,54,1
+Original,Spider Trap,54,59
+Original,Spider Trap,54,92
+Original,Spider Trap,55,56
+Original,Spider Trap,55,66
+Original,Spider Trap,56,4
+Original,Spider Trap,56,105
+Original,Spider Trap,57,78
+Original,Spider Trap,58,84
+Original,Spider Trap,59,0
+Original,Spider Trap,60,2
+Original,Spider Trap,60,97
+Original,Spider Trap,60,119
+Original,Spider Trap,61,74
+Original,Spider Trap,61,96
+Original,Spider Trap,62,9
+Original,Spider Trap,62,58
+Original,Spider Trap,63,108
+Original,Spider Trap,64,102
+Original,Spider Trap,65,102
+Original,Spider Trap,66,31
+Original,Spider Trap,66,74
+Original,Spider Trap,66,89
+Original,Spider Trap,67,32
+Original,Spider Trap,67,84
+Original,Spider Trap,68,39
+Original,Spider Trap,68,88
+Original,Spider Trap,69,84
+Original,Spider Trap,70,18
+Original,Spider Trap,71,108
+Original,Spider Trap,72,67
+Original,Spider Trap,72,95
+Original,Spider Trap,72,116
+Original,Spider Trap,73,30
+Original,Spider Trap,73,86
+Original,Spider Trap,74,70
+Original,Spider Trap,74,93
+Original,Spider Trap,75,90
+Original,Spider Trap,76,114
+Original,Spider Trap,77,90
+Original,Spider Trap,78,14
+Original,Spider Trap,78,109
+Original,Spider Trap,78,113
+Original,Spider Trap,79,102
+Original,Spider Trap,79,116
+Original,Spider Trap,80,51
+Original,Spider Trap,80,118
+Original,Spider Trap,81,6
+Original,Spider Trap,82,48
+Original,Spider Trap,83,78
+Original,Spider Trap,84,13
+Original,Spider Trap,84,23
+Original,Spider Trap,84,86
+Original,Spider Trap,85,24
+Original,Spider Trap,85,80
+Original,Spider Trap,86,64
+Original,Spider Trap,86,75
+Original,Spider Trap,87,0
+Original,Spider Trap,88,66
+Original,Spider Trap,89,114
+Original,Spider Trap,90,25
+Original,Spider Trap,90,71
+Original,Spider Trap,90,98
+Original,Spider Trap,91,6
+Original,Spider Trap,91,68
+Original,Spider Trap,92,16
+Original,Spider Trap,92,117
+Original,Spider Trap,93,24
+Original,Spider Trap,94,30
+Original,Spider Trap,95,66
+Original,Spider Trap,96,17
+Original,Spider Trap,96,62
+Original,Spider Trap,96,103
+Original,Spider Trap,97,8
+Original,Spider Trap,97,60
+Original,Spider Trap,98,87
+Original,Spider Trap,98,106
+Original,Spider Trap,99,96
+Original,Spider Trap,100,78
+Original,Spider Trap,101,72
+Original,Spider Trap,102,5
+Original,Spider Trap,102,7
+Original,Spider Trap,102,20
+Original,Spider Trap,103,42
+Original,Spider Trap,103,104
+Original,Spider Trap,104,46
+Original,Spider Trap,104,63
+Original,Spider Trap,105,54
+Original,Spider Trap,106,0
+Original,Spider Trap,107,12
+Original,Spider Trap,108,29
+Original,Spider Trap,108,79
+Original,Spider Trap,108,80
+Original,Spider Trap,109,20
+Original,Spider Trap,109,54
+Original,Spider Trap,110,10
+Original,Spider Trap,110,81
+Original,Spider Trap,111,12
+Original,Spider Trap,112,12
+Original,Spider Trap,113,54
+Original,Spider Trap,114,49
+Original,Spider Trap,114,101
+Original,Spider Trap,114,104
+Original,Spider Trap,115,44
+Original,Spider Trap,115,72
+Original,Spider Trap,116,45
+Original,Spider Trap,116,82
+Original,Spider Trap,117,60
+Original,Spider Trap,118,72
+Original,Spider Trap,119,60
+Original,Spider Trap,120,121
+Original,Spider Trap,121,3
+Original,Honeypot,0,77
+Original,Honeypot,0,91
+Original,Honeypot,0,110
+Original,Honeypot,0,120
+Original,Honeypot,1,78
+Original,Honeypot,1,92
+Original,Honeypot,1,120
+Original,Honeypot,2,15
+Original,Honeypot,2,52
+Original,Honeypot,2,120
+Original,Honeypot,3,48
+Original,Honeypot,4,36
+Original,Honeypot,5,36
+Original,Honeypot,6,47
+Original,Honeypot,6,50
+Original,Honeypot,6,55
+Original,Honeypot,7,18
+Original,Honeypot,7,98
+Original,Honeypot,8,22
+Original,Honeypot,8,57
+Original,Honeypot,9,114
+Original,Honeypot,10,108
+Original,Honeypot,11,84
+Original,Honeypot,12,41
+Original,Honeypot,12,56
+Original,Honeypot,12,85
+Original,Honeypot,13,14
+Original,Honeypot,13,108
+Original,Honeypot,14,27
+Original,Honeypot,14,112
+Original,Honeypot,15,42
+Original,Honeypot,16,96
+Original,Honeypot,17,42
+Original,Honeypot,18,43
+Original,Honeypot,18,44
+Original,Honeypot,18,83
+Original,Honeypot,19,12
+Original,Honeypot,19,62
+Original,Honeypot,20,100
+Original,Honeypot,20,111
+Original,Honeypot,21,72
+Original,Honeypot,22,90
+Original,Honeypot,23,30
+Original,Honeypot,24,26
+Original,Honeypot,24,53
+Original,Honeypot,24,73
+Original,Honeypot,25,48
+Original,Honeypot,25,50
+Original,Honeypot,26,94
+Original,Honeypot,26,99
+Original,Honeypot,27,36
+Original,Honeypot,28,42
+Original,Honeypot,29,18
+Original,Honeypot,30,8
+Original,Honeypot,30,61
+Original,Honeypot,30,107
+Original,Honeypot,31,2
+Original,Honeypot,31,90
+Original,Honeypot,32,69
+Original,Honeypot,32,76
+Original,Honeypot,33,30
+Original,Honeypot,34,24
+Original,Honeypot,35,24
+Original,Honeypot,36,35
+Original,Honeypot,36,37
+Original,Honeypot,36,38
+Original,Honeypot,37,0
+Original,Honeypot,37,38
+Original,Honeypot,38,28
+Original,Honeypot,38,33
+Original,Honeypot,39,66
+Original,Honeypot,40,60
+Original,Honeypot,41,6
+Original,Honeypot,42,11
+Original,Honeypot,42,68
+Original,Honeypot,42,115
+Original,Honeypot,43,36
+Original,Honeypot,43,110
+Original,Honeypot,44,21
+Original,Honeypot,44,40
+Original,Honeypot,45,102
+Original,Honeypot,46,6
+Original,Honeypot,47,96
+Original,Honeypot,48,19
+Original,Honeypot,48,32
+Original,Honeypot,48,65
+Original,Honeypot,49,26
+Original,Honeypot,49,114
+Original,Honeypot,50,3
+Original,Honeypot,50,34
+Original,Honeypot,51,18
+Original,Honeypot,52,54
+Original,Honeypot,53,48
+Original,Honeypot,54,1
+Original,Honeypot,54,59
+Original,Honeypot,54,92
+Original,Honeypot,55,56
+Original,Honeypot,55,66
+Original,Honeypot,56,4
+Original,Honeypot,56,105
+Original,Honeypot,57,78
+Original,Honeypot,58,84
+Original,Honeypot,59,0
+Original,Honeypot,60,2
+Original,Honeypot,60,97
+Original,Honeypot,60,119
+Original,Honeypot,61,74
+Original,Honeypot,61,96
+Original,Honeypot,62,9
+Original,Honeypot,62,58
+Original,Honeypot,63,108
+Original,Honeypot,64,102
+Original,Honeypot,65,102
+Original,Honeypot,66,31
+Original,Honeypot,66,74
+Original,Honeypot,66,89
+Original,Honeypot,67,32
+Original,Honeypot,67,84
+Original,Honeypot,68,39
+Original,Honeypot,68,88
+Original,Honeypot,69,84
+Original,Honeypot,70,18
+Original,Honeypot,71,108
+Original,Honeypot,72,67
+Original,Honeypot,72,95
+Original,Honeypot,72,116
+Original,Honeypot,73,30
+Original,Honeypot,73,86
+Original,Honeypot,74,70
+Original,Honeypot,74,93
+Original,Honeypot,75,90
+Original,Honeypot,76,114
+Original,Honeypot,77,90
+Original,Honeypot,78,14
+Original,Honeypot,78,109
+Original,Honeypot,78,113
+Original,Honeypot,79,102
+Original,Honeypot,79,116
+Original,Honeypot,80,51
+Original,Honeypot,80,118
+Original,Honeypot,81,6
+Original,Honeypot,82,48
+Original,Honeypot,83,78
+Original,Honeypot,84,13
+Original,Honeypot,84,23
+Original,Honeypot,84,86
+Original,Honeypot,85,24
+Original,Honeypot,85,80
+Original,Honeypot,86,64
+Original,Honeypot,86,75
+Original,Honeypot,87,0
+Original,Honeypot,88,66
+Original,Honeypot,89,114
+Original,Honeypot,90,25
+Original,Honeypot,90,71
+Original,Honeypot,90,98
+Original,Honeypot,91,6
+Original,Honeypot,91,68
+Original,Honeypot,92,16
+Original,Honeypot,92,117
+Original,Honeypot,93,24
+Original,Honeypot,94,30
+Original,Honeypot,95,66
+Original,Honeypot,96,17
+Original,Honeypot,96,62
+Original,Honeypot,96,103
+Original,Honeypot,97,8
+Original,Honeypot,97,60
+Original,Honeypot,98,87
+Original,Honeypot,98,106
+Original,Honeypot,99,96
+Original,Honeypot,100,78
+Original,Honeypot,101,72
+Original,Honeypot,102,5
+Original,Honeypot,102,7
+Original,Honeypot,102,20
+Original,Honeypot,103,42
+Original,Honeypot,103,104
+Original,Honeypot,104,46
+Original,Honeypot,104,63
+Original,Honeypot,105,54
+Original,Honeypot,106,0
+Original,Honeypot,107,12
+Original,Honeypot,108,29
+Original,Honeypot,108,79
+Original,Honeypot,108,80
+Original,Honeypot,109,20
+Original,Honeypot,109,54
+Original,Honeypot,110,10
+Original,Honeypot,110,81
+Original,Honeypot,111,12
+Original,Honeypot,112,12
+Original,Honeypot,113,54
+Original,Honeypot,114,49
+Original,Honeypot,114,101
+Original,Honeypot,114,104
+Original,Honeypot,115,44
+Original,Honeypot,115,72
+Original,Honeypot,116,45
+Original,Honeypot,116,82
+Original,Honeypot,117,60
+Original,Honeypot,118,72
+Original,Honeypot,119,60
+Original,Honeypot,120,3
+Original,Blog Link,0,3
+Original,Blog Link,0,77
+Original,Blog Link,0,91
+Original,Blog Link,0,110
+Original,Blog Link,1,78
+Original,Blog Link,1,92
+Original,Blog Link,2,15
+Original,Blog Link,2,52
+Original,Blog Link,3,48
+Original,Blog Link,4,36
+Original,Blog Link,5,36
+Original,Blog Link,6,47
+Original,Blog Link,6,50
+Original,Blog Link,6,55
+Original,Blog Link,7,18
+Original,Blog Link,7,98
+Original,Blog Link,8,22
+Original,Blog Link,8,57
+Original,Blog Link,9,114
+Original,Blog Link,10,108
+Original,Blog Link,11,84
+Original,Blog Link,12,41
+Original,Blog Link,12,56
+Original,Blog Link,12,85
+Original,Blog Link,13,14
+Original,Blog Link,13,108
+Original,Blog Link,14,27
+Original,Blog Link,14,112
+Original,Blog Link,15,42
+Original,Blog Link,16,96
+Original,Blog Link,17,42
+Original,Blog Link,18,43
+Original,Blog Link,18,44
+Original,Blog Link,18,83
+Original,Blog Link,19,12
+Original,Blog Link,19,62
+Original,Blog Link,20,100
+Original,Blog Link,20,111
+Original,Blog Link,21,72
+Original,Blog Link,22,90
+Original,Blog Link,23,30
+Original,Blog Link,24,26
+Original,Blog Link,24,53
+Original,Blog Link,24,73
+Original,Blog Link,25,48
+Original,Blog Link,25,50
+Original,Blog Link,26,94
+Original,Blog Link,26,99
+Original,Blog Link,27,36
+Original,Blog Link,28,42
+Original,Blog Link,29,18
+Original,Blog Link,30,8
+Original,Blog Link,30,61
+Original,Blog Link,30,107
+Original,Blog Link,31,2
+Original,Blog Link,31,90
+Original,Blog Link,32,69
+Original,Blog Link,32,76
+Original,Blog Link,33,30
+Original,Blog Link,34,24
+Original,Blog Link,35,24
+Original,Blog Link,36,35
+Original,Blog Link,36,37
+Original,Blog Link,36,38
+Original,Blog Link,37,0
+Original,Blog Link,37,38
+Original,Blog Link,38,28
+Original,Blog Link,38,33
+Original,Blog Link,39,66
+Original,Blog Link,40,60
+Original,Blog Link,41,6
+Original,Blog Link,42,11
+Original,Blog Link,42,68
+Original,Blog Link,42,115
+Original,Blog Link,43,36
+Original,Blog Link,43,110
+Original,Blog Link,44,21
+Original,Blog Link,44,40
+Original,Blog Link,45,102
+Original,Blog Link,46,6
+Original,Blog Link,47,96
+Original,Blog Link,48,19
+Original,Blog Link,48,32
+Original,Blog Link,48,65
+Original,Blog Link,49,26
+Original,Blog Link,49,114
+Original,Blog Link,50,3
+Original,Blog Link,50,34
+Original,Blog Link,51,18
+Original,Blog Link,52,54
+Original,Blog Link,53,48
+Original,Blog Link,54,1
+Original,Blog Link,54,59
+Original,Blog Link,54,92
+Original,Blog Link,55,56
+Original,Blog Link,55,66
+Original,Blog Link,56,4
+Original,Blog Link,56,105
+Original,Blog Link,57,78
+Original,Blog Link,58,84
+Original,Blog Link,59,0
+Original,Blog Link,60,2
+Original,Blog Link,60,97
+Original,Blog Link,60,119
+Original,Blog Link,61,74
+Original,Blog Link,61,96
+Original,Blog Link,62,9
+Original,Blog Link,62,58
+Original,Blog Link,63,108
+Original,Blog Link,64,102
+Original,Blog Link,65,102
+Original,Blog Link,66,31
+Original,Blog Link,66,74
+Original,Blog Link,66,89
+Original,Blog Link,67,32
+Original,Blog Link,67,84
+Original,Blog Link,68,39
+Original,Blog Link,68,88
+Original,Blog Link,69,84
+Original,Blog Link,70,18
+Original,Blog Link,71,108
+Original,Blog Link,72,67
+Original,Blog Link,72,95
+Original,Blog Link,72,116
+Original,Blog Link,73,30
+Original,Blog Link,73,86
+Original,Blog Link,74,70
+Original,Blog Link,74,93
+Original,Blog Link,75,90
+Original,Blog Link,76,114
+Original,Blog Link,77,90
+Original,Blog Link,78,14
+Original,Blog Link,78,109
+Original,Blog Link,78,113
+Original,Blog Link,79,102
+Original,Blog Link,79,116
+Original,Blog Link,80,51
+Original,Blog Link,80,118
+Original,Blog Link,81,6
+Original,Blog Link,82,48
+Original,Blog Link,83,78
+Original,Blog Link,84,13
+Original,Blog Link,84,23
+Original,Blog Link,84,86
+Original,Blog Link,85,24
+Original,Blog Link,85,80
+Original,Blog Link,86,64
+Original,Blog Link,86,75
+Original,Blog Link,87,0
+Original,Blog Link,88,66
+Original,Blog Link,89,114
+Original,Blog Link,90,25
+Original,Blog Link,90,71
+Original,Blog Link,90,98
+Original,Blog Link,91,6
+Original,Blog Link,91,68
+Original,Blog Link,92,16
+Original,Blog Link,92,117
+Original,Blog Link,93,24
+Original,Blog Link,94,30
+Original,Blog Link,95,66
+Original,Blog Link,96,17
+Original,Blog Link,96,62
+Original,Blog Link,96,103
+Original,Blog Link,97,8
+Original,Blog Link,97,60
+Original,Blog Link,98,87
+Original,Blog Link,98,106
+Original,Blog Link,99,96
+Original,Blog Link,100,78
+Original,Blog Link,101,72
+Original,Blog Link,102,5
+Original,Blog Link,102,7
+Original,Blog Link,102,20
+Original,Blog Link,103,42
+Original,Blog Link,103,104
+Original,Blog Link,104,46
+Original,Blog Link,104,63
+Original,Blog Link,105,54
+Original,Blog Link,106,0
+Original,Blog Link,107,12
+Original,Blog Link,108,29
+Original,Blog Link,108,79
+Original,Blog Link,108,80
+Original,Blog Link,109,20
+Original,Blog Link,109,54
+Original,Blog Link,110,10
+Original,Blog Link,110,81
+Original,Blog Link,111,12
+Original,Blog Link,112,12
+Original,Blog Link,113,54
+Original,Blog Link,114,49
+Original,Blog Link,114,101
+Original,Blog Link,114,104
+Original,Blog Link,115,44
+Original,Blog Link,115,72
+Original,Blog Link,116,45
+Original,Blog Link,116,82
+Original,Blog Link,117,60
+Original,Blog Link,118,72
+Original,Blog Link,119,60
+Original,Expired Domain,0,77
+Original,Expired Domain,0,91
+Original,Expired Domain,0,110
+Original,Expired Domain,1,78
+Original,Expired Domain,1,92
+Original,Expired Domain,2,3
+Original,Expired Domain,3,48
+Original,Expired Domain,4,36
+Original,Expired Domain,5,36
+Original,Expired Domain,6,47
+Original,Expired Domain,6,50
+Original,Expired Domain,6,55
+Original,Expired Domain,7,18
+Original,Expired Domain,7,98
+Original,Expired Domain,8,22
+Original,Expired Domain,8,57
+Original,Expired Domain,9,114
+Original,Expired Domain,10,108
+Original,Expired Domain,11,84
+Original,Expired Domain,12,41
+Original,Expired Domain,12,56
+Original,Expired Domain,12,85
+Original,Expired Domain,13,14
+Original,Expired Domain,13,108
+Original,Expired Domain,14,27
+Original,Expired Domain,14,112
+Original,Expired Domain,15,42
+Original,Expired Domain,16,96
+Original,Expired Domain,17,42
+Original,Expired Domain,18,43
+Original,Expired Domain,18,44
+Original,Expired Domain,18,83
+Original,Expired Domain,19,12
+Original,Expired Domain,19,62
+Original,Expired Domain,20,100
+Original,Expired Domain,20,111
+Original,Expired Domain,21,72
+Original,Expired Domain,22,90
+Original,Expired Domain,23,30
+Original,Expired Domain,24,26
+Original,Expired Domain,24,53
+Original,Expired Domain,24,73
+Original,Expired Domain,25,48
+Original,Expired Domain,25,50
+Original,Expired Domain,26,94
+Original,Expired Domain,26,99
+Original,Expired Domain,27,36
+Original,Expired Domain,28,42
+Original,Expired Domain,29,18
+Original,Expired Domain,30,8
+Original,Expired Domain,30,61
+Original,Expired Domain,30,107
+Original,Expired Domain,31,2
+Original,Expired Domain,31,90
+Original,Expired Domain,32,69
+Original,Expired Domain,32,76
+Original,Expired Domain,33,30
+Original,Expired Domain,34,24
+Original,Expired Domain,35,24
+Original,Expired Domain,36,35
+Original,Expired Domain,36,37
+Original,Expired Domain,36,38
+Original,Expired Domain,37,0
+Original,Expired Domain,37,38
+Original,Expired Domain,38,28
+Original,Expired Domain,38,33
+Original,Expired Domain,39,66
+Original,Expired Domain,40,60
+Original,Expired Domain,41,6
+Original,Expired Domain,42,11
+Original,Expired Domain,42,68
+Original,Expired Domain,42,115
+Original,Expired Domain,43,36
+Original,Expired Domain,43,110
+Original,Expired Domain,44,21
+Original,Expired Domain,44,40
+Original,Expired Domain,45,102
+Original,Expired Domain,46,6
+Original,Expired Domain,47,96
+Original,Expired Domain,48,19
+Original,Expired Domain,48,32
+Original,Expired Domain,48,65
+Original,Expired Domain,49,26
+Original,Expired Domain,49,114
+Original,Expired Domain,50,3
+Original,Expired Domain,50,34
+Original,Expired Domain,51,18
+Original,Expired Domain,52,54
+Original,Expired Domain,53,48
+Original,Expired Domain,54,1
+Original,Expired Domain,54,59
+Original,Expired Domain,54,92
+Original,Expired Domain,55,56
+Original,Expired Domain,55,66
+Original,Expired Domain,56,4
+Original,Expired Domain,56,105
+Original,Expired Domain,57,78
+Original,Expired Domain,58,84
+Original,Expired Domain,59,0
+Original,Expired Domain,60,2
+Original,Expired Domain,60,97
+Original,Expired Domain,60,119
+Original,Expired Domain,61,74
+Original,Expired Domain,61,96
+Original,Expired Domain,62,9
+Original,Expired Domain,62,58
+Original,Expired Domain,63,108
+Original,Expired Domain,64,102
+Original,Expired Domain,65,102
+Original,Expired Domain,66,31
+Original,Expired Domain,66,74
+Original,Expired Domain,66,89
+Original,Expired Domain,67,32
+Original,Expired Domain,67,84
+Original,Expired Domain,68,39
+Original,Expired Domain,68,88
+Original,Expired Domain,69,84
+Original,Expired Domain,70,18
+Original,Expired Domain,71,108
+Original,Expired Domain,72,67
+Original,Expired Domain,72,95
+Original,Expired Domain,72,116
+Original,Expired Domain,73,30
+Original,Expired Domain,73,86
+Original,Expired Domain,74,70
+Original,Expired Domain,74,93
+Original,Expired Domain,75,90
+Original,Expired Domain,76,114
+Original,Expired Domain,77,90
+Original,Expired Domain,78,14
+Original,Expired Domain,78,109
+Original,Expired Domain,78,113
+Original,Expired Domain,79,102
+Original,Expired Domain,79,116
+Original,Expired Domain,80,51
+Original,Expired Domain,80,118
+Original,Expired Domain,81,6
+Original,Expired Domain,82,48
+Original,Expired Domain,83,78
+Original,Expired Domain,84,13
+Original,Expired Domain,84,23
+Original,Expired Domain,84,86
+Original,Expired Domain,85,24
+Original,Expired Domain,85,80
+Original,Expired Domain,86,64
+Original,Expired Domain,86,75
+Original,Expired Domain,87,0
+Original,Expired Domain,88,66
+Original,Expired Domain,89,114
+Original,Expired Domain,90,25
+Original,Expired Domain,90,71
+Original,Expired Domain,90,98
+Original,Expired Domain,91,6
+Original,Expired Domain,91,68
+Original,Expired Domain,92,16
+Original,Expired Domain,92,117
+Original,Expired Domain,93,24
+Original,Expired Domain,94,30
+Original,Expired Domain,95,66
+Original,Expired Domain,96,17
+Original,Expired Domain,96,62
+Original,Expired Domain,96,103
+Original,Expired Domain,97,8
+Original,Expired Domain,97,60
+Original,Expired Domain,98,87
+Original,Expired Domain,98,106
+Original,Expired Domain,99,96
+Original,Expired Domain,100,78
+Original,Expired Domain,101,72
+Original,Expired Domain,102,5
+Original,Expired Domain,102,7
+Original,Expired Domain,102,20
+Original,Expired Domain,103,42
+Original,Expired Domain,103,104
+Original,Expired Domain,104,46
+Original,Expired Domain,104,63
+Original,Expired Domain,105,54
+Original,Expired Domain,106,0
+Original,Expired Domain,107,12
+Original,Expired Domain,108,29
+Original,Expired Domain,108,79
+Original,Expired Domain,108,80
+Original,Expired Domain,109,20
+Original,Expired Domain,109,54
+Original,Expired Domain,110,10
+Original,Expired Domain,110,81
+Original,Expired Domain,111,12
+Original,Expired Domain,112,12
+Original,Expired Domain,113,54
+Original,Expired Domain,114,49
+Original,Expired Domain,114,101
+Original,Expired Domain,114,104
+Original,Expired Domain,115,44
+Original,Expired Domain,115,72
+Original,Expired Domain,116,45
+Original,Expired Domain,116,82
+Original,Expired Domain,117,60
+Original,Expired Domain,118,72
+Original,Expired Domain,119,60
+Distributed,Base,0,98
+Distributed,Base,0,103
+Distributed,Base,1,20
+Distributed,Base,1,64
+Distributed,Base,2,27
+Distributed,Base,2,113
+Distributed,Base,3,28
+Distributed,Base,4,113
+Distributed,Base,4,114
+Distributed,Base,5,30
+Distributed,Base,6,79
+Distributed,Base,6,110
+Distributed,Base,7,22
+Distributed,Base,7,116
+Distributed,Base,8,9
+Distributed,Base,8,41
+Distributed,Base,9,34
+Distributed,Base,10,30
+Distributed,Base,10,89
+Distributed,Base,11,108
+Distributed,Base,12,43
+Distributed,Base,12,92
+Distributed,Base,13,8
+Distributed,Base,13,10
+Distributed,Base,14,11
+Distributed,Base,14,117
+Distributed,Base,15,22
+Distributed,Base,16,77
+Distributed,Base,16,90
+Distributed,Base,17,6
+Distributed,Base,18,49
+Distributed,Base,18,116
+Distributed,Base,19,4
+Distributed,Base,19,26
+Distributed,Base,20,21
+Distributed,Base,20,47
+Distributed,Base,21,118
+Distributed,Base,22,17
+Distributed,Base,22,36
+Distributed,Base,23,36
+Distributed,Base,24,2
+Distributed,Base,24,13
+Distributed,Base,25,50
+Distributed,Base,25,118
+Distributed,Base,26,5
+Distributed,Base,26,111
+Distributed,Base,27,112
+Distributed,Base,28,60
+Distributed,Base,28,101
+Distributed,Base,29,42
+Distributed,Base,30,8
+Distributed,Base,30,61
+Distributed,Base,31,32
+Distributed,Base,31,76
+Distributed,Base,32,51
+Distributed,Base,32,65
+Distributed,Base,33,58
+Distributed,Base,34,41
+Distributed,Base,34,72
+Distributed,Base,35,72
+Distributed,Base,36,14
+Distributed,Base,36,73
+Distributed,Base,37,44
+Distributed,Base,37,46
+Distributed,Base,38,57
+Distributed,Base,38,101
+Distributed,Base,39,4
+Distributed,Base,40,54
+Distributed,Base,40,71
+Distributed,Base,41,18
+Distributed,Base,42,74
+Distributed,Base,42,115
+Distributed,Base,43,52
+Distributed,Base,43,86
+Distributed,Base,44,39
+Distributed,Base,44,53
+Distributed,Base,45,82
+Distributed,Base,46,6
+Distributed,Base,46,47
+Distributed,Base,47,96
+Distributed,Base,48,37
+Distributed,Base,48,80
+Distributed,Base,49,56
+Distributed,Base,49,70
+Distributed,Base,50,23
+Distributed,Base,50,93
+Distributed,Base,51,70
+Distributed,Base,52,29
+Distributed,Base,52,66
+Distributed,Base,53,78
+Distributed,Base,54,50
+Distributed,Base,54,109
+Distributed,Base,55,82
+Distributed,Base,55,92
+Distributed,Base,56,29
+Distributed,Base,56,69
+Distributed,Base,57,46
+Distributed,Base,58,18
+Distributed,Base,58,53
+Distributed,Base,59,102
+Distributed,Base,60,32
+Distributed,Base,60,85
+Distributed,Base,61,34
+Distributed,Base,61,74
+Distributed,Base,62,15
+Distributed,Base,62,89
+Distributed,Base,63,76
+Distributed,Base,64,0
+Distributed,Base,64,35
+Distributed,Base,65,0
+Distributed,Base,66,20
+Distributed,Base,66,97
+Distributed,Base,67,28
+Distributed,Base,67,104
+Distributed,Base,68,33
+Distributed,Base,68,77
+Distributed,Base,69,94
+Distributed,Base,70,12
+Distributed,Base,70,95
+Distributed,Base,71,66
+Distributed,Base,72,55
+Distributed,Base,72,68
+Distributed,Base,73,16
+Distributed,Base,73,38
+Distributed,Base,74,45
+Distributed,Base,74,107
+Distributed,Base,75,10
+Distributed,Base,76,11
+Distributed,Base,76,108
+Distributed,Base,77,84
+Distributed,Base,78,7
+Distributed,Base,78,104
+Distributed,Base,79,14
+Distributed,Base,79,58
+Distributed,Base,80,71
+Distributed,Base,80,105
+Distributed,Base,81,64
+Distributed,Base,82,83
+Distributed,Base,82,84
+Distributed,Base,83,12
+Distributed,Base,84,56
+Distributed,Base,84,67
+Distributed,Base,85,2
+Distributed,Base,85,40
+Distributed,Base,86,87
+Distributed,Base,86,95
+Distributed,Base,87,40
+Distributed,Base,88,59
+Distributed,Base,88,78
+Distributed,Base,89,60
+Distributed,Base,90,31
+Distributed,Base,90,38
+Distributed,Base,91,80
+Distributed,Base,91,100
+Distributed,Base,92,35
+Distributed,Base,92,63
+Distributed,Base,93,106
+Distributed,Base,94,42
+Distributed,Base,94,107
+Distributed,Base,95,90
+Distributed,Base,96,25
+Distributed,Base,96,86
+Distributed,Base,97,62
+Distributed,Base,97,94
+Distributed,Base,98,17
+Distributed,Base,98,99
+Distributed,Base,99,100
+Distributed,Base,100,23
+Distributed,Base,100,24
+Distributed,Base,101,48
+Distributed,Base,102,44
+Distributed,Base,102,91
+Distributed,Base,103,68
+Distributed,Base,103,88
+Distributed,Base,104,59
+Distributed,Base,104,81
+Distributed,Base,105,52
+Distributed,Base,106,48
+Distributed,Base,106,119
+Distributed,Base,107,24
+Distributed,Base,108,1
+Distributed,Base,108,26
+Distributed,Base,109,98
+Distributed,Base,109,112
+Distributed,Base,110,75
+Distributed,Base,110,119
+Distributed,Base,111,88
+Distributed,Base,112,65
+Distributed,Base,112,96
+Distributed,Base,113,54
+Distributed,Base,114,19
+Distributed,Base,114,62
+Distributed,Base,115,106
+Distributed,Base,115,110
+Distributed,Base,116,3
+Distributed,Base,116,83
+Distributed,Base,117,16
+Distributed,Base,118,5
+Distributed,Base,118,102
+Distributed,Base,119,114
+Distributed,Link Farm,0,98
+Distributed,Link Farm,0,103
+Distributed,Link Farm,1,20
+Distributed,Link Farm,1,64
+Distributed,Link Farm,2,27
+Distributed,Link Farm,2,113
+Distributed,Link Farm,3,28
+Distributed,Link Farm,4,113
+Distributed,Link Farm,4,114
+Distributed,Link Farm,5,30
+Distributed,Link Farm,6,79
+Distributed,Link Farm,6,110
+Distributed,Link Farm,7,22
+Distributed,Link Farm,7,116
+Distributed,Link Farm,8,9
+Distributed,Link Farm,8,41
+Distributed,Link Farm,9,34
+Distributed,Link Farm,10,30
+Distributed,Link Farm,10,89
+Distributed,Link Farm,11,108
+Distributed,Link Farm,12,43
+Distributed,Link Farm,12,92
+Distributed,Link Farm,13,8
+Distributed,Link Farm,13,10
+Distributed,Link Farm,14,11
+Distributed,Link Farm,14,117
+Distributed,Link Farm,15,22
+Distributed,Link Farm,16,77
+Distributed,Link Farm,16,90
+Distributed,Link Farm,17,6
+Distributed,Link Farm,18,49
+Distributed,Link Farm,18,116
+Distributed,Link Farm,19,4
+Distributed,Link Farm,19,26
+Distributed,Link Farm,20,21
+Distributed,Link Farm,20,47
+Distributed,Link Farm,21,118
+Distributed,Link Farm,22,17
+Distributed,Link Farm,22,36
+Distributed,Link Farm,23,36
+Distributed,Link Farm,24,2
+Distributed,Link Farm,24,13
+Distributed,Link Farm,25,50
+Distributed,Link Farm,25,118
+Distributed,Link Farm,26,5
+Distributed,Link Farm,26,111
+Distributed,Link Farm,27,112
+Distributed,Link Farm,28,60
+Distributed,Link Farm,28,101
+Distributed,Link Farm,29,42
+Distributed,Link Farm,30,8
+Distributed,Link Farm,30,61
+Distributed,Link Farm,31,32
+Distributed,Link Farm,31,76
+Distributed,Link Farm,32,51
+Distributed,Link Farm,32,65
+Distributed,Link Farm,33,58
+Distributed,Link Farm,34,41
+Distributed,Link Farm,34,72
+Distributed,Link Farm,35,72
+Distributed,Link Farm,36,14
+Distributed,Link Farm,36,73
+Distributed,Link Farm,37,44
+Distributed,Link Farm,37,46
+Distributed,Link Farm,38,57
+Distributed,Link Farm,38,101
+Distributed,Link Farm,39,4
+Distributed,Link Farm,40,54
+Distributed,Link Farm,40,71
+Distributed,Link Farm,41,18
+Distributed,Link Farm,42,74
+Distributed,Link Farm,42,115
+Distributed,Link Farm,43,52
+Distributed,Link Farm,43,86
+Distributed,Link Farm,44,39
+Distributed,Link Farm,44,53
+Distributed,Link Farm,45,82
+Distributed,Link Farm,46,6
+Distributed,Link Farm,46,47
+Distributed,Link Farm,47,96
+Distributed,Link Farm,48,37
+Distributed,Link Farm,48,80
+Distributed,Link Farm,49,56
+Distributed,Link Farm,49,70
+Distributed,Link Farm,50,23
+Distributed,Link Farm,50,93
+Distributed,Link Farm,51,70
+Distributed,Link Farm,52,29
+Distributed,Link Farm,52,66
+Distributed,Link Farm,53,78
+Distributed,Link Farm,54,50
+Distributed,Link Farm,54,109
+Distributed,Link Farm,55,82
+Distributed,Link Farm,55,92
+Distributed,Link Farm,56,29
+Distributed,Link Farm,56,69
+Distributed,Link Farm,57,46
+Distributed,Link Farm,58,18
+Distributed,Link Farm,58,53
+Distributed,Link Farm,59,102
+Distributed,Link Farm,60,32
+Distributed,Link Farm,60,85
+Distributed,Link Farm,61,34
+Distributed,Link Farm,61,74
+Distributed,Link Farm,62,15
+Distributed,Link Farm,62,89
+Distributed,Link Farm,63,76
+Distributed,Link Farm,64,0
+Distributed,Link Farm,64,35
+Distributed,Link Farm,65,0
+Distributed,Link Farm,66,20
+Distributed,Link Farm,66,97
+Distributed,Link Farm,67,28
+Distributed,Link Farm,67,104
+Distributed,Link Farm,68,33
+Distributed,Link Farm,68,77
+Distributed,Link Farm,69,94
+Distributed,Link Farm,70,12
+Distributed,Link Farm,70,95
+Distributed,Link Farm,71,66
+Distributed,Link Farm,72,55
+Distributed,Link Farm,72,68
+Distributed,Link Farm,73,16
+Distributed,Link Farm,73,38
+Distributed,Link Farm,74,45
+Distributed,Link Farm,74,107
+Distributed,Link Farm,75,10
+Distributed,Link Farm,76,11
+Distributed,Link Farm,76,108
+Distributed,Link Farm,77,84
+Distributed,Link Farm,78,7
+Distributed,Link Farm,78,104
+Distributed,Link Farm,79,14
+Distributed,Link Farm,79,58
+Distributed,Link Farm,80,71
+Distributed,Link Farm,80,105
+Distributed,Link Farm,81,64
+Distributed,Link Farm,82,83
+Distributed,Link Farm,82,84
+Distributed,Link Farm,83,12
+Distributed,Link Farm,84,56
+Distributed,Link Farm,84,67
+Distributed,Link Farm,85,2
+Distributed,Link Farm,85,40
+Distributed,Link Farm,86,87
+Distributed,Link Farm,86,95
+Distributed,Link Farm,87,40
+Distributed,Link Farm,88,59
+Distributed,Link Farm,88,78
+Distributed,Link Farm,89,60
+Distributed,Link Farm,90,31
+Distributed,Link Farm,90,38
+Distributed,Link Farm,91,80
+Distributed,Link Farm,91,100
+Distributed,Link Farm,92,35
+Distributed,Link Farm,92,63
+Distributed,Link Farm,93,106
+Distributed,Link Farm,94,42
+Distributed,Link Farm,94,107
+Distributed,Link Farm,95,90
+Distributed,Link Farm,96,25
+Distributed,Link Farm,96,86
+Distributed,Link Farm,97,62
+Distributed,Link Farm,97,94
+Distributed,Link Farm,98,17
+Distributed,Link Farm,98,99
+Distributed,Link Farm,99,100
+Distributed,Link Farm,100,23
+Distributed,Link Farm,100,24
+Distributed,Link Farm,101,48
+Distributed,Link Farm,102,44
+Distributed,Link Farm,102,91
+Distributed,Link Farm,103,68
+Distributed,Link Farm,103,88
+Distributed,Link Farm,104,59
+Distributed,Link Farm,104,81
+Distributed,Link Farm,105,52
+Distributed,Link Farm,106,48
+Distributed,Link Farm,106,119
+Distributed,Link Farm,107,24
+Distributed,Link Farm,108,1
+Distributed,Link Farm,108,26
+Distributed,Link Farm,109,98
+Distributed,Link Farm,109,112
+Distributed,Link Farm,110,75
+Distributed,Link Farm,110,119
+Distributed,Link Farm,111,88
+Distributed,Link Farm,112,65
+Distributed,Link Farm,112,96
+Distributed,Link Farm,113,54
+Distributed,Link Farm,114,19
+Distributed,Link Farm,114,62
+Distributed,Link Farm,115,106
+Distributed,Link Farm,115,110
+Distributed,Link Farm,116,3
+Distributed,Link Farm,116,83
+Distributed,Link Farm,117,16
+Distributed,Link Farm,118,5
+Distributed,Link Farm,118,102
+Distributed,Link Farm,119,114
+Distributed,Link Farm,120,3
+Distributed,Link Farm,121,3
+Distributed,Link Farm,122,3
+Distributed,Link Exchange,0,98
+Distributed,Link Exchange,0,103
+Distributed,Link Exchange,0,120
+Distributed,Link Exchange,1,20
+Distributed,Link Exchange,1,64
+Distributed,Link Exchange,1,121
+Distributed,Link Exchange,2,27
+Distributed,Link Exchange,2,113
+Distributed,Link Exchange,3,28
+Distributed,Link Exchange,4,113
+Distributed,Link Exchange,4,114
+Distributed,Link Exchange,5,30
+Distributed,Link Exchange,6,79
+Distributed,Link Exchange,6,110
+Distributed,Link Exchange,7,22
+Distributed,Link Exchange,7,116
+Distributed,Link Exchange,8,9
+Distributed,Link Exchange,8,41
+Distributed,Link Exchange,9,34
+Distributed,Link Exchange,10,30
+Distributed,Link Exchange,10,89
+Distributed,Link Exchange,11,108
+Distributed,Link Exchange,12,43
+Distributed,Link Exchange,12,92
+Distributed,Link Exchange,13,8
+Distributed,Link Exchange,13,10
+Distributed,Link Exchange,14,11
+Distributed,Link Exchange,14,117
+Distributed,Link Exchange,15,22
+Distributed,Link Exchange,16,77
+Distributed,Link Exchange,16,90
+Distributed,Link Exchange,17,6
+Distributed,Link Exchange,18,49
+Distributed,Link Exchange,18,116
+Distributed,Link Exchange,19,4
+Distributed,Link Exchange,19,26
+Distributed,Link Exchange,20,21
+Distributed,Link Exchange,20,47
+Distributed,Link Exchange,21,118
+Distributed,Link Exchange,22,17
+Distributed,Link Exchange,22,36
+Distributed,Link Exchange,23,36
+Distributed,Link Exchange,24,2
+Distributed,Link Exchange,24,13
+Distributed,Link Exchange,25,50
+Distributed,Link Exchange,25,118
+Distributed,Link Exchange,26,5
+Distributed,Link Exchange,26,111
+Distributed,Link Exchange,27,112
+Distributed,Link Exchange,28,60
+Distributed,Link Exchange,28,101
+Distributed,Link Exchange,29,42
+Distributed,Link Exchange,30,8
+Distributed,Link Exchange,30,61
+Distributed,Link Exchange,31,32
+Distributed,Link Exchange,31,76
+Distributed,Link Exchange,32,51
+Distributed,Link Exchange,32,65
+Distributed,Link Exchange,33,58
+Distributed,Link Exchange,34,41
+Distributed,Link Exchange,34,72
+Distributed,Link Exchange,35,72
+Distributed,Link Exchange,36,14
+Distributed,Link Exchange,36,73
+Distributed,Link Exchange,37,44
+Distributed,Link Exchange,37,46
+Distributed,Link Exchange,38,57
+Distributed,Link Exchange,38,101
+Distributed,Link Exchange,39,4
+Distributed,Link Exchange,40,54
+Distributed,Link Exchange,40,71
+Distributed,Link Exchange,41,18
+Distributed,Link Exchange,42,74
+Distributed,Link Exchange,42,115
+Distributed,Link Exchange,43,52
+Distributed,Link Exchange,43,86
+Distributed,Link Exchange,44,39
+Distributed,Link Exchange,44,53
+Distributed,Link Exchange,45,82
+Distributed,Link Exchange,46,6
+Distributed,Link Exchange,46,47
+Distributed,Link Exchange,47,96
+Distributed,Link Exchange,48,37
+Distributed,Link Exchange,48,80
+Distributed,Link Exchange,49,56
+Distributed,Link Exchange,49,70
+Distributed,Link Exchange,50,23
+Distributed,Link Exchange,50,93
+Distributed,Link Exchange,51,70
+Distributed,Link Exchange,52,29
+Distributed,Link Exchange,52,66
+Distributed,Link Exchange,53,78
+Distributed,Link Exchange,54,50
+Distributed,Link Exchange,54,109
+Distributed,Link Exchange,55,82
+Distributed,Link Exchange,55,92
+Distributed,Link Exchange,56,29
+Distributed,Link Exchange,56,69
+Distributed,Link Exchange,57,46
+Distributed,Link Exchange,58,18
+Distributed,Link Exchange,58,53
+Distributed,Link Exchange,59,102
+Distributed,Link Exchange,60,32
+Distributed,Link Exchange,60,85
+Distributed,Link Exchange,61,34
+Distributed,Link Exchange,61,74
+Distributed,Link Exchange,62,15
+Distributed,Link Exchange,62,89
+Distributed,Link Exchange,63,76
+Distributed,Link Exchange,64,0
+Distributed,Link Exchange,64,35
+Distributed,Link Exchange,65,0
+Distributed,Link Exchange,66,20
+Distributed,Link Exchange,66,97
+Distributed,Link Exchange,67,28
+Distributed,Link Exchange,67,104
+Distributed,Link Exchange,68,33
+Distributed,Link Exchange,68,77
+Distributed,Link Exchange,69,94
+Distributed,Link Exchange,70,12
+Distributed,Link Exchange,70,95
+Distributed,Link Exchange,71,66
+Distributed,Link Exchange,72,55
+Distributed,Link Exchange,72,68
+Distributed,Link Exchange,73,16
+Distributed,Link Exchange,73,38
+Distributed,Link Exchange,74,45
+Distributed,Link Exchange,74,107
+Distributed,Link Exchange,75,10
+Distributed,Link Exchange,76,11
+Distributed,Link Exchange,76,108
+Distributed,Link Exchange,77,84
+Distributed,Link Exchange,78,7
+Distributed,Link Exchange,78,104
+Distributed,Link Exchange,79,14
+Distributed,Link Exchange,79,58
+Distributed,Link Exchange,80,71
+Distributed,Link Exchange,80,105
+Distributed,Link Exchange,81,64
+Distributed,Link Exchange,82,83
+Distributed,Link Exchange,82,84
+Distributed,Link Exchange,83,12
+Distributed,Link Exchange,84,56
+Distributed,Link Exchange,84,67
+Distributed,Link Exchange,85,2
+Distributed,Link Exchange,85,40
+Distributed,Link Exchange,86,87
+Distributed,Link Exchange,86,95
+Distributed,Link Exchange,87,40
+Distributed,Link Exchange,88,59
+Distributed,Link Exchange,88,78
+Distributed,Link Exchange,89,60
+Distributed,Link Exchange,90,31
+Distributed,Link Exchange,90,38
+Distributed,Link Exchange,91,80
+Distributed,Link Exchange,91,100
+Distributed,Link Exchange,92,35
+Distributed,Link Exchange,92,63
+Distributed,Link Exchange,93,106
+Distributed,Link Exchange,94,42
+Distributed,Link Exchange,94,107
+Distributed,Link Exchange,95,90
+Distributed,Link Exchange,96,25
+Distributed,Link Exchange,96,86
+Distributed,Link Exchange,97,62
+Distributed,Link Exchange,97,94
+Distributed,Link Exchange,98,17
+Distributed,Link Exchange,98,99
+Distributed,Link Exchange,99,100
+Distributed,Link Exchange,100,23
+Distributed,Link Exchange,100,24
+Distributed,Link Exchange,101,48
+Distributed,Link Exchange,102,44
+Distributed,Link Exchange,102,91
+Distributed,Link Exchange,103,68
+Distributed,Link Exchange,103,88
+Distributed,Link Exchange,104,59
+Distributed,Link Exchange,104,81
+Distributed,Link Exchange,105,52
+Distributed,Link Exchange,106,48
+Distributed,Link Exchange,106,119
+Distributed,Link Exchange,107,24
+Distributed,Link Exchange,108,1
+Distributed,Link Exchange,108,26
+Distributed,Link Exchange,109,98
+Distributed,Link Exchange,109,112
+Distributed,Link Exchange,110,75
+Distributed,Link Exchange,110,119
+Distributed,Link Exchange,111,88
+Distributed,Link Exchange,112,65
+Distributed,Link Exchange,112,96
+Distributed,Link Exchange,113,54
+Distributed,Link Exchange,114,19
+Distributed,Link Exchange,114,62
+Distributed,Link Exchange,115,106
+Distributed,Link Exchange,115,110
+Distributed,Link Exchange,116,3
+Distributed,Link Exchange,116,83
+Distributed,Link Exchange,117,16
+Distributed,Link Exchange,118,5
+Distributed,Link Exchange,118,102
+Distributed,Link Exchange,119,114
+Distributed,Link Exchange,120,3
+Distributed,Link Exchange,120,121
+Distributed,Link Exchange,121,3
+Distributed,Link Exchange,121,120
+Distributed,Spider Trap,0,98
+Distributed,Spider Trap,0,103
+Distributed,Spider Trap,1,20
+Distributed,Spider Trap,1,64
+Distributed,Spider Trap,1,120
+Distributed,Spider Trap,2,27
+Distributed,Spider Trap,2,113
+Distributed,Spider Trap,3,120
+Distributed,Spider Trap,4,113
+Distributed,Spider Trap,4,114
+Distributed,Spider Trap,5,30
+Distributed,Spider Trap,6,79
+Distributed,Spider Trap,6,110
+Distributed,Spider Trap,7,22
+Distributed,Spider Trap,7,116
+Distributed,Spider Trap,8,9
+Distributed,Spider Trap,8,41
+Distributed,Spider Trap,9,34
+Distributed,Spider Trap,10,30
+Distributed,Spider Trap,10,89
+Distributed,Spider Trap,11,108
+Distributed,Spider Trap,12,43
+Distributed,Spider Trap,12,92
+Distributed,Spider Trap,13,8
+Distributed,Spider Trap,13,10
+Distributed,Spider Trap,14,11
+Distributed,Spider Trap,14,117
+Distributed,Spider Trap,15,22
+Distributed,Spider Trap,16,77
+Distributed,Spider Trap,16,90
+Distributed,Spider Trap,17,6
+Distributed,Spider Trap,18,49
+Distributed,Spider Trap,18,116
+Distributed,Spider Trap,19,4
+Distributed,Spider Trap,19,26
+Distributed,Spider Trap,20,21
+Distributed,Spider Trap,20,47
+Distributed,Spider Trap,21,118
+Distributed,Spider Trap,22,17
+Distributed,Spider Trap,22,36
+Distributed,Spider Trap,23,36
+Distributed,Spider Trap,24,2
+Distributed,Spider Trap,24,13
+Distributed,Spider Trap,25,50
+Distributed,Spider Trap,25,118
+Distributed,Spider Trap,26,5
+Distributed,Spider Trap,26,111
+Distributed,Spider Trap,27,112
+Distributed,Spider Trap,28,60
+Distributed,Spider Trap,28,101
+Distributed,Spider Trap,29,42
+Distributed,Spider Trap,30,8
+Distributed,Spider Trap,30,61
+Distributed,Spider Trap,31,32
+Distributed,Spider Trap,31,76
+Distributed,Spider Trap,32,51
+Distributed,Spider Trap,32,65
+Distributed,Spider Trap,33,58
+Distributed,Spider Trap,34,41
+Distributed,Spider Trap,34,72
+Distributed,Spider Trap,35,72
+Distributed,Spider Trap,36,14
+Distributed,Spider Trap,36,73
+Distributed,Spider Trap,37,44
+Distributed,Spider Trap,37,46
+Distributed,Spider Trap,38,57
+Distributed,Spider Trap,38,101
+Distributed,Spider Trap,39,4
+Distributed,Spider Trap,40,54
+Distributed,Spider Trap,40,71
+Distributed,Spider Trap,41,18
+Distributed,Spider Trap,42,74
+Distributed,Spider Trap,42,115
+Distributed,Spider Trap,43,52
+Distributed,Spider Trap,43,86
+Distributed,Spider Trap,44,39
+Distributed,Spider Trap,44,53
+Distributed,Spider Trap,45,82
+Distributed,Spider Trap,46,6
+Distributed,Spider Trap,46,47
+Distributed,Spider Trap,47,96
+Distributed,Spider Trap,48,37
+Distributed,Spider Trap,48,80
+Distributed,Spider Trap,49,56
+Distributed,Spider Trap,49,70
+Distributed,Spider Trap,50,23
+Distributed,Spider Trap,50,93
+Distributed,Spider Trap,51,70
+Distributed,Spider Trap,52,29
+Distributed,Spider Trap,52,66
+Distributed,Spider Trap,53,78
+Distributed,Spider Trap,54,50
+Distributed,Spider Trap,54,109
+Distributed,Spider Trap,55,82
+Distributed,Spider Trap,55,92
+Distributed,Spider Trap,56,29
+Distributed,Spider Trap,56,69
+Distributed,Spider Trap,57,46
+Distributed,Spider Trap,58,18
+Distributed,Spider Trap,58,53
+Distributed,Spider Trap,59,102
+Distributed,Spider Trap,60,32
+Distributed,Spider Trap,60,85
+Distributed,Spider Trap,61,34
+Distributed,Spider Trap,61,74
+Distributed,Spider Trap,62,15
+Distributed,Spider Trap,62,89
+Distributed,Spider Trap,63,76
+Distributed,Spider Trap,64,0
+Distributed,Spider Trap,64,35
+Distributed,Spider Trap,65,0
+Distributed,Spider Trap,66,20
+Distributed,Spider Trap,66,97
+Distributed,Spider Trap,67,28
+Distributed,Spider Trap,67,104
+Distributed,Spider Trap,68,33
+Distributed,Spider Trap,68,77
+Distributed,Spider Trap,69,94
+Distributed,Spider Trap,70,12
+Distributed,Spider Trap,70,95
+Distributed,Spider Trap,71,66
+Distributed,Spider Trap,72,55
+Distributed,Spider Trap,72,68
+Distributed,Spider Trap,73,16
+Distributed,Spider Trap,73,38
+Distributed,Spider Trap,74,45
+Distributed,Spider Trap,74,107
+Distributed,Spider Trap,75,10
+Distributed,Spider Trap,76,11
+Distributed,Spider Trap,76,108
+Distributed,Spider Trap,77,84
+Distributed,Spider Trap,78,7
+Distributed,Spider Trap,78,104
+Distributed,Spider Trap,79,14
+Distributed,Spider Trap,79,58
+Distributed,Spider Trap,80,71
+Distributed,Spider Trap,80,105
+Distributed,Spider Trap,81,64
+Distributed,Spider Trap,82,83
+Distributed,Spider Trap,82,84
+Distributed,Spider Trap,83,12
+Distributed,Spider Trap,84,56
+Distributed,Spider Trap,84,67
+Distributed,Spider Trap,85,2
+Distributed,Spider Trap,85,40
+Distributed,Spider Trap,86,87
+Distributed,Spider Trap,86,95
+Distributed,Spider Trap,87,40
+Distributed,Spider Trap,88,59
+Distributed,Spider Trap,88,78
+Distributed,Spider Trap,89,60
+Distributed,Spider Trap,90,31
+Distributed,Spider Trap,90,38
+Distributed,Spider Trap,91,80
+Distributed,Spider Trap,91,100
+Distributed,Spider Trap,92,35
+Distributed,Spider Trap,92,63
+Distributed,Spider Trap,93,106
+Distributed,Spider Trap,94,42
+Distributed,Spider Trap,94,107
+Distributed,Spider Trap,95,90
+Distributed,Spider Trap,96,25
+Distributed,Spider Trap,96,86
+Distributed,Spider Trap,97,62
+Distributed,Spider Trap,97,94
+Distributed,Spider Trap,98,17
+Distributed,Spider Trap,98,99
+Distributed,Spider Trap,99,100
+Distributed,Spider Trap,100,23
+Distributed,Spider Trap,100,24
+Distributed,Spider Trap,101,48
+Distributed,Spider Trap,102,44
+Distributed,Spider Trap,102,91
+Distributed,Spider Trap,103,68
+Distributed,Spider Trap,103,88
+Distributed,Spider Trap,104,59
+Distributed,Spider Trap,104,81
+Distributed,Spider Trap,105,52
+Distributed,Spider Trap,106,48
+Distributed,Spider Trap,106,119
+Distributed,Spider Trap,107,24
+Distributed,Spider Trap,108,1
+Distributed,Spider Trap,108,26
+Distributed,Spider Trap,109,98
+Distributed,Spider Trap,109,112
+Distributed,Spider Trap,110,75
+Distributed,Spider Trap,110,119
+Distributed,Spider Trap,111,88
+Distributed,Spider Trap,112,65
+Distributed,Spider Trap,112,96
+Distributed,Spider Trap,113,54
+Distributed,Spider Trap,114,19
+Distributed,Spider Trap,114,62
+Distributed,Spider Trap,115,106
+Distributed,Spider Trap,115,110
+Distributed,Spider Trap,116,3
+Distributed,Spider Trap,116,83
+Distributed,Spider Trap,117,16
+Distributed,Spider Trap,118,5
+Distributed,Spider Trap,118,102
+Distributed,Spider Trap,119,114
+Distributed,Spider Trap,120,121
+Distributed,Spider Trap,121,3
+Distributed,Honeypot,0,98
+Distributed,Honeypot,0,103
+Distributed,Honeypot,0,120
+Distributed,Honeypot,1,20
+Distributed,Honeypot,1,64
+Distributed,Honeypot,1,120
+Distributed,Honeypot,2,27
+Distributed,Honeypot,2,113
+Distributed,Honeypot,2,120
+Distributed,Honeypot,3,28
+Distributed,Honeypot,4,113
+Distributed,Honeypot,4,114
+Distributed,Honeypot,5,30
+Distributed,Honeypot,6,79
+Distributed,Honeypot,6,110
+Distributed,Honeypot,7,22
+Distributed,Honeypot,7,116
+Distributed,Honeypot,8,9
+Distributed,Honeypot,8,41
+Distributed,Honeypot,9,34
+Distributed,Honeypot,10,30
+Distributed,Honeypot,10,89
+Distributed,Honeypot,11,108
+Distributed,Honeypot,12,43
+Distributed,Honeypot,12,92
+Distributed,Honeypot,13,8
+Distributed,Honeypot,13,10
+Distributed,Honeypot,14,11
+Distributed,Honeypot,14,117
+Distributed,Honeypot,15,22
+Distributed,Honeypot,16,77
+Distributed,Honeypot,16,90
+Distributed,Honeypot,17,6
+Distributed,Honeypot,18,49
+Distributed,Honeypot,18,116
+Distributed,Honeypot,19,4
+Distributed,Honeypot,19,26
+Distributed,Honeypot,20,21
+Distributed,Honeypot,20,47
+Distributed,Honeypot,21,118
+Distributed,Honeypot,22,17
+Distributed,Honeypot,22,36
+Distributed,Honeypot,23,36
+Distributed,Honeypot,24,2
+Distributed,Honeypot,24,13
+Distributed,Honeypot,25,50
+Distributed,Honeypot,25,118
+Distributed,Honeypot,26,5
+Distributed,Honeypot,26,111
+Distributed,Honeypot,27,112
+Distributed,Honeypot,28,60
+Distributed,Honeypot,28,101
+Distributed,Honeypot,29,42
+Distributed,Honeypot,30,8
+Distributed,Honeypot,30,61
+Distributed,Honeypot,31,32
+Distributed,Honeypot,31,76
+Distributed,Honeypot,32,51
+Distributed,Honeypot,32,65
+Distributed,Honeypot,33,58
+Distributed,Honeypot,34,41
+Distributed,Honeypot,34,72
+Distributed,Honeypot,35,72
+Distributed,Honeypot,36,14
+Distributed,Honeypot,36,73
+Distributed,Honeypot,37,44
+Distributed,Honeypot,37,46
+Distributed,Honeypot,38,57
+Distributed,Honeypot,38,101
+Distributed,Honeypot,39,4
+Distributed,Honeypot,40,54
+Distributed,Honeypot,40,71
+Distributed,Honeypot,41,18
+Distributed,Honeypot,42,74
+Distributed,Honeypot,42,115
+Distributed,Honeypot,43,52
+Distributed,Honeypot,43,86
+Distributed,Honeypot,44,39
+Distributed,Honeypot,44,53
+Distributed,Honeypot,45,82
+Distributed,Honeypot,46,6
+Distributed,Honeypot,46,47
+Distributed,Honeypot,47,96
+Distributed,Honeypot,48,37
+Distributed,Honeypot,48,80
+Distributed,Honeypot,49,56
+Distributed,Honeypot,49,70
+Distributed,Honeypot,50,23
+Distributed,Honeypot,50,93
+Distributed,Honeypot,51,70
+Distributed,Honeypot,52,29
+Distributed,Honeypot,52,66
+Distributed,Honeypot,53,78
+Distributed,Honeypot,54,50
+Distributed,Honeypot,54,109
+Distributed,Honeypot,55,82
+Distributed,Honeypot,55,92
+Distributed,Honeypot,56,29
+Distributed,Honeypot,56,69
+Distributed,Honeypot,57,46
+Distributed,Honeypot,58,18
+Distributed,Honeypot,58,53
+Distributed,Honeypot,59,102
+Distributed,Honeypot,60,32
+Distributed,Honeypot,60,85
+Distributed,Honeypot,61,34
+Distributed,Honeypot,61,74
+Distributed,Honeypot,62,15
+Distributed,Honeypot,62,89
+Distributed,Honeypot,63,76
+Distributed,Honeypot,64,0
+Distributed,Honeypot,64,35
+Distributed,Honeypot,65,0
+Distributed,Honeypot,66,20
+Distributed,Honeypot,66,97
+Distributed,Honeypot,67,28
+Distributed,Honeypot,67,104
+Distributed,Honeypot,68,33
+Distributed,Honeypot,68,77
+Distributed,Honeypot,69,94
+Distributed,Honeypot,70,12
+Distributed,Honeypot,70,95
+Distributed,Honeypot,71,66
+Distributed,Honeypot,72,55
+Distributed,Honeypot,72,68
+Distributed,Honeypot,73,16
+Distributed,Honeypot,73,38
+Distributed,Honeypot,74,45
+Distributed,Honeypot,74,107
+Distributed,Honeypot,75,10
+Distributed,Honeypot,76,11
+Distributed,Honeypot,76,108
+Distributed,Honeypot,77,84
+Distributed,Honeypot,78,7
+Distributed,Honeypot,78,104
+Distributed,Honeypot,79,14
+Distributed,Honeypot,79,58
+Distributed,Honeypot,80,71
+Distributed,Honeypot,80,105
+Distributed,Honeypot,81,64
+Distributed,Honeypot,82,83
+Distributed,Honeypot,82,84
+Distributed,Honeypot,83,12
+Distributed,Honeypot,84,56
+Distributed,Honeypot,84,67
+Distributed,Honeypot,85,2
+Distributed,Honeypot,85,40
+Distributed,Honeypot,86,87
+Distributed,Honeypot,86,95
+Distributed,Honeypot,87,40
+Distributed,Honeypot,88,59
+Distributed,Honeypot,88,78
+Distributed,Honeypot,89,60
+Distributed,Honeypot,90,31
+Distributed,Honeypot,90,38
+Distributed,Honeypot,91,80
+Distributed,Honeypot,91,100
+Distributed,Honeypot,92,35
+Distributed,Honeypot,92,63
+Distributed,Honeypot,93,106
+Distributed,Honeypot,94,42
+Distributed,Honeypot,94,107
+Distributed,Honeypot,95,90
+Distributed,Honeypot,96,25
+Distributed,Honeypot,96,86
+Distributed,Honeypot,97,62
+Distributed,Honeypot,97,94
+Distributed,Honeypot,98,17
+Distributed,Honeypot,98,99
+Distributed,Honeypot,99,100
+Distributed,Honeypot,100,23
+Distributed,Honeypot,100,24
+Distributed,Honeypot,101,48
+Distributed,Honeypot,102,44
+Distributed,Honeypot,102,91
+Distributed,Honeypot,103,68
+Distributed,Honeypot,103,88
+Distributed,Honeypot,104,59
+Distributed,Honeypot,104,81
+Distributed,Honeypot,105,52
+Distributed,Honeypot,106,48
+Distributed,Honeypot,106,119
+Distributed,Honeypot,107,24
+Distributed,Honeypot,108,1
+Distributed,Honeypot,108,26
+Distributed,Honeypot,109,98
+Distributed,Honeypot,109,112
+Distributed,Honeypot,110,75
+Distributed,Honeypot,110,119
+Distributed,Honeypot,111,88
+Distributed,Honeypot,112,65
+Distributed,Honeypot,112,96
+Distributed,Honeypot,113,54
+Distributed,Honeypot,114,19
+Distributed,Honeypot,114,62
+Distributed,Honeypot,115,106
+Distributed,Honeypot,115,110
+Distributed,Honeypot,116,3
+Distributed,Honeypot,116,83
+Distributed,Honeypot,117,16
+Distributed,Honeypot,118,5
+Distributed,Honeypot,118,102
+Distributed,Honeypot,119,114
+Distributed,Honeypot,120,3
+Distributed,Blog Link,0,3
+Distributed,Blog Link,0,98
+Distributed,Blog Link,0,103
+Distributed,Blog Link,1,20
+Distributed,Blog Link,1,64
+Distributed,Blog Link,2,27
+Distributed,Blog Link,2,113
+Distributed,Blog Link,3,28
+Distributed,Blog Link,4,113
+Distributed,Blog Link,4,114
+Distributed,Blog Link,5,30
+Distributed,Blog Link,6,79
+Distributed,Blog Link,6,110
+Distributed,Blog Link,7,22
+Distributed,Blog Link,7,116
+Distributed,Blog Link,8,9
+Distributed,Blog Link,8,41
+Distributed,Blog Link,9,34
+Distributed,Blog Link,10,30
+Distributed,Blog Link,10,89
+Distributed,Blog Link,11,108
+Distributed,Blog Link,12,43
+Distributed,Blog Link,12,92
+Distributed,Blog Link,13,8
+Distributed,Blog Link,13,10
+Distributed,Blog Link,14,11
+Distributed,Blog Link,14,117
+Distributed,Blog Link,15,22
+Distributed,Blog Link,16,77
+Distributed,Blog Link,16,90
+Distributed,Blog Link,17,6
+Distributed,Blog Link,18,49
+Distributed,Blog Link,18,116
+Distributed,Blog Link,19,4
+Distributed,Blog Link,19,26
+Distributed,Blog Link,20,21
+Distributed,Blog Link,20,47
+Distributed,Blog Link,21,118
+Distributed,Blog Link,22,17
+Distributed,Blog Link,22,36
+Distributed,Blog Link,23,36
+Distributed,Blog Link,24,2
+Distributed,Blog Link,24,13
+Distributed,Blog Link,25,50
+Distributed,Blog Link,25,118
+Distributed,Blog Link,26,5
+Distributed,Blog Link,26,111
+Distributed,Blog Link,27,112
+Distributed,Blog Link,28,60
+Distributed,Blog Link,28,101
+Distributed,Blog Link,29,42
+Distributed,Blog Link,30,8
+Distributed,Blog Link,30,61
+Distributed,Blog Link,31,32
+Distributed,Blog Link,31,76
+Distributed,Blog Link,32,51
+Distributed,Blog Link,32,65
+Distributed,Blog Link,33,58
+Distributed,Blog Link,34,41
+Distributed,Blog Link,34,72
+Distributed,Blog Link,35,72
+Distributed,Blog Link,36,14
+Distributed,Blog Link,36,73
+Distributed,Blog Link,37,44
+Distributed,Blog Link,37,46
+Distributed,Blog Link,38,57
+Distributed,Blog Link,38,101
+Distributed,Blog Link,39,4
+Distributed,Blog Link,40,54
+Distributed,Blog Link,40,71
+Distributed,Blog Link,41,18
+Distributed,Blog Link,42,74
+Distributed,Blog Link,42,115
+Distributed,Blog Link,43,52
+Distributed,Blog Link,43,86
+Distributed,Blog Link,44,39
+Distributed,Blog Link,44,53
+Distributed,Blog Link,45,82
+Distributed,Blog Link,46,6
+Distributed,Blog Link,46,47
+Distributed,Blog Link,47,96
+Distributed,Blog Link,48,37
+Distributed,Blog Link,48,80
+Distributed,Blog Link,49,56
+Distributed,Blog Link,49,70
+Distributed,Blog Link,50,23
+Distributed,Blog Link,50,93
+Distributed,Blog Link,51,70
+Distributed,Blog Link,52,29
+Distributed,Blog Link,52,66
+Distributed,Blog Link,53,78
+Distributed,Blog Link,54,50
+Distributed,Blog Link,54,109
+Distributed,Blog Link,55,82
+Distributed,Blog Link,55,92
+Distributed,Blog Link,56,29
+Distributed,Blog Link,56,69
+Distributed,Blog Link,57,46
+Distributed,Blog Link,58,18
+Distributed,Blog Link,58,53
+Distributed,Blog Link,59,102
+Distributed,Blog Link,60,32
+Distributed,Blog Link,60,85
+Distributed,Blog Link,61,34
+Distributed,Blog Link,61,74
+Distributed,Blog Link,62,15
+Distributed,Blog Link,62,89
+Distributed,Blog Link,63,76
+Distributed,Blog Link,64,0
+Distributed,Blog Link,64,35
+Distributed,Blog Link,65,0
+Distributed,Blog Link,66,20
+Distributed,Blog Link,66,97
+Distributed,Blog Link,67,28
+Distributed,Blog Link,67,104
+Distributed,Blog Link,68,33
+Distributed,Blog Link,68,77
+Distributed,Blog Link,69,94
+Distributed,Blog Link,70,12
+Distributed,Blog Link,70,95
+Distributed,Blog Link,71,66
+Distributed,Blog Link,72,55
+Distributed,Blog Link,72,68
+Distributed,Blog Link,73,16
+Distributed,Blog Link,73,38
+Distributed,Blog Link,74,45
+Distributed,Blog Link,74,107
+Distributed,Blog Link,75,10
+Distributed,Blog Link,76,11
+Distributed,Blog Link,76,108
+Distributed,Blog Link,77,84
+Distributed,Blog Link,78,7
+Distributed,Blog Link,78,104
+Distributed,Blog Link,79,14
+Distributed,Blog Link,79,58
+Distributed,Blog Link,80,71
+Distributed,Blog Link,80,105
+Distributed,Blog Link,81,64
+Distributed,Blog Link,82,83
+Distributed,Blog Link,82,84
+Distributed,Blog Link,83,12
+Distributed,Blog Link,84,56
+Distributed,Blog Link,84,67
+Distributed,Blog Link,85,2
+Distributed,Blog Link,85,40
+Distributed,Blog Link,86,87
+Distributed,Blog Link,86,95
+Distributed,Blog Link,87,40
+Distributed,Blog Link,88,59
+Distributed,Blog Link,88,78
+Distributed,Blog Link,89,60
+Distributed,Blog Link,90,31
+Distributed,Blog Link,90,38
+Distributed,Blog Link,91,80
+Distributed,Blog Link,91,100
+Distributed,Blog Link,92,35
+Distributed,Blog Link,92,63
+Distributed,Blog Link,93,106
+Distributed,Blog Link,94,42
+Distributed,Blog Link,94,107
+Distributed,Blog Link,95,90
+Distributed,Blog Link,96,25
+Distributed,Blog Link,96,86
+Distributed,Blog Link,97,62
+Distributed,Blog Link,97,94
+Distributed,Blog Link,98,17
+Distributed,Blog Link,98,99
+Distributed,Blog Link,99,100
+Distributed,Blog Link,100,23
+Distributed,Blog Link,100,24
+Distributed,Blog Link,101,48
+Distributed,Blog Link,102,44
+Distributed,Blog Link,102,91
+Distributed,Blog Link,103,68
+Distributed,Blog Link,103,88
+Distributed,Blog Link,104,59
+Distributed,Blog Link,104,81
+Distributed,Blog Link,105,52
+Distributed,Blog Link,106,48
+Distributed,Blog Link,106,119
+Distributed,Blog Link,107,24
+Distributed,Blog Link,108,1
+Distributed,Blog Link,108,26
+Distributed,Blog Link,109,98
+Distributed,Blog Link,109,112
+Distributed,Blog Link,110,75
+Distributed,Blog Link,110,119
+Distributed,Blog Link,111,88
+Distributed,Blog Link,112,65
+Distributed,Blog Link,112,96
+Distributed,Blog Link,113,54
+Distributed,Blog Link,114,19
+Distributed,Blog Link,114,62
+Distributed,Blog Link,115,106
+Distributed,Blog Link,115,110
+Distributed,Blog Link,116,3
+Distributed,Blog Link,116,83
+Distributed,Blog Link,117,16
+Distributed,Blog Link,118,5
+Distributed,Blog Link,118,102
+Distributed,Blog Link,119,114
+Distributed,Expired Domain,0,98
+Distributed,Expired Domain,0,103
+Distributed,Expired Domain,1,20
+Distributed,Expired Domain,1,64
+Distributed,Expired Domain,2,3
+Distributed,Expired Domain,3,28
+Distributed,Expired Domain,4,113
+Distributed,Expired Domain,4,114
+Distributed,Expired Domain,5,30
+Distributed,Expired Domain,6,79
+Distributed,Expired Domain,6,110
+Distributed,Expired Domain,7,22
+Distributed,Expired Domain,7,116
+Distributed,Expired Domain,8,9
+Distributed,Expired Domain,8,41
+Distributed,Expired Domain,9,34
+Distributed,Expired Domain,10,30
+Distributed,Expired Domain,10,89
+Distributed,Expired Domain,11,108
+Distributed,Expired Domain,12,43
+Distributed,Expired Domain,12,92
+Distributed,Expired Domain,13,8
+Distributed,Expired Domain,13,10
+Distributed,Expired Domain,14,11
+Distributed,Expired Domain,14,117
+Distributed,Expired Domain,15,22
+Distributed,Expired Domain,16,77
+Distributed,Expired Domain,16,90
+Distributed,Expired Domain,17,6
+Distributed,Expired Domain,18,49
+Distributed,Expired Domain,18,116
+Distributed,Expired Domain,19,4
+Distributed,Expired Domain,19,26
+Distributed,Expired Domain,20,21
+Distributed,Expired Domain,20,47
+Distributed,Expired Domain,21,118
+Distributed,Expired Domain,22,17
+Distributed,Expired Domain,22,36
+Distributed,Expired Domain,23,36
+Distributed,Expired Domain,24,2
+Distributed,Expired Domain,24,13
+Distributed,Expired Domain,25,50
+Distributed,Expired Domain,25,118
+Distributed,Expired Domain,26,5
+Distributed,Expired Domain,26,111
+Distributed,Expired Domain,27,112
+Distributed,Expired Domain,28,60
+Distributed,Expired Domain,28,101
+Distributed,Expired Domain,29,42
+Distributed,Expired Domain,30,8
+Distributed,Expired Domain,30,61
+Distributed,Expired Domain,31,32
+Distributed,Expired Domain,31,76
+Distributed,Expired Domain,32,51
+Distributed,Expired Domain,32,65
+Distributed,Expired Domain,33,58
+Distributed,Expired Domain,34,41
+Distributed,Expired Domain,34,72
+Distributed,Expired Domain,35,72
+Distributed,Expired Domain,36,14
+Distributed,Expired Domain,36,73
+Distributed,Expired Domain,37,44
+Distributed,Expired Domain,37,46
+Distributed,Expired Domain,38,57
+Distributed,Expired Domain,38,101
+Distributed,Expired Domain,39,4
+Distributed,Expired Domain,40,54
+Distributed,Expired Domain,40,71
+Distributed,Expired Domain,41,18
+Distributed,Expired Domain,42,74
+Distributed,Expired Domain,42,115
+Distributed,Expired Domain,43,52
+Distributed,Expired Domain,43,86
+Distributed,Expired Domain,44,39
+Distributed,Expired Domain,44,53
+Distributed,Expired Domain,45,82
+Distributed,Expired Domain,46,6
+Distributed,Expired Domain,46,47
+Distributed,Expired Domain,47,96
+Distributed,Expired Domain,48,37
+Distributed,Expired Domain,48,80
+Distributed,Expired Domain,49,56
+Distributed,Expired Domain,49,70
+Distributed,Expired Domain,50,23
+Distributed,Expired Domain,50,93
+Distributed,Expired Domain,51,70
+Distributed,Expired Domain,52,29
+Distributed,Expired Domain,52,66
+Distributed,Expired Domain,53,78
+Distributed,Expired Domain,54,50
+Distributed,Expired Domain,54,109
+Distributed,Expired Domain,55,82
+Distributed,Expired Domain,55,92
+Distributed,Expired Domain,56,29
+Distributed,Expired Domain,56,69
+Distributed,Expired Domain,57,46
+Distributed,Expired Domain,58,18
+Distributed,Expired Domain,58,53
+Distributed,Expired Domain,59,102
+Distributed,Expired Domain,60,32
+Distributed,Expired Domain,60,85
+Distributed,Expired Domain,61,34
+Distributed,Expired Domain,61,74
+Distributed,Expired Domain,62,15
+Distributed,Expired Domain,62,89
+Distributed,Expired Domain,63,76
+Distributed,Expired Domain,64,0
+Distributed,Expired Domain,64,35
+Distributed,Expired Domain,65,0
+Distributed,Expired Domain,66,20
+Distributed,Expired Domain,66,97
+Distributed,Expired Domain,67,28
+Distributed,Expired Domain,67,104
+Distributed,Expired Domain,68,33
+Distributed,Expired Domain,68,77
+Distributed,Expired Domain,69,94
+Distributed,Expired Domain,70,12
+Distributed,Expired Domain,70,95
+Distributed,Expired Domain,71,66
+Distributed,Expired Domain,72,55
+Distributed,Expired Domain,72,68
+Distributed,Expired Domain,73,16
+Distributed,Expired Domain,73,38
+Distributed,Expired Domain,74,45
+Distributed,Expired Domain,74,107
+Distributed,Expired Domain,75,10
+Distributed,Expired Domain,76,11
+Distributed,Expired Domain,76,108
+Distributed,Expired Domain,77,84
+Distributed,Expired Domain,78,7
+Distributed,Expired Domain,78,104
+Distributed,Expired Domain,79,14
+Distributed,Expired Domain,79,58
+Distributed,Expired Domain,80,71
+Distributed,Expired Domain,80,105
+Distributed,Expired Domain,81,64
+Distributed,Expired Domain,82,83
+Distributed,Expired Domain,82,84
+Distributed,Expired Domain,83,12
+Distributed,Expired Domain,84,56
+Distributed,Expired Domain,84,67
+Distributed,Expired Domain,85,2
+Distributed,Expired Domain,85,40
+Distributed,Expired Domain,86,87
+Distributed,Expired Domain,86,95
+Distributed,Expired Domain,87,40
+Distributed,Expired Domain,88,59
+Distributed,Expired Domain,88,78
+Distributed,Expired Domain,89,60
+Distributed,Expired Domain,90,31
+Distributed,Expired Domain,90,38
+Distributed,Expired Domain,91,80
+Distributed,Expired Domain,91,100
+Distributed,Expired Domain,92,35
+Distributed,Expired Domain,92,63
+Distributed,Expired Domain,93,106
+Distributed,Expired Domain,94,42
+Distributed,Expired Domain,94,107
+Distributed,Expired Domain,95,90
+Distributed,Expired Domain,96,25
+Distributed,Expired Domain,96,86
+Distributed,Expired Domain,97,62
+Distributed,Expired Domain,97,94
+Distributed,Expired Domain,98,17
+Distributed,Expired Domain,98,99
+Distributed,Expired Domain,99,100
+Distributed,Expired Domain,100,23
+Distributed,Expired Domain,100,24
+Distributed,Expired Domain,101,48
+Distributed,Expired Domain,102,44
+Distributed,Expired Domain,102,91
+Distributed,Expired Domain,103,68
+Distributed,Expired Domain,103,88
+Distributed,Expired Domain,104,59
+Distributed,Expired Domain,104,81
+Distributed,Expired Domain,105,52
+Distributed,Expired Domain,106,48
+Distributed,Expired Domain,106,119
+Distributed,Expired Domain,107,24
+Distributed,Expired Domain,108,1
+Distributed,Expired Domain,108,26
+Distributed,Expired Domain,109,98
+Distributed,Expired Domain,109,112
+Distributed,Expired Domain,110,75
+Distributed,Expired Domain,110,119
+Distributed,Expired Domain,111,88
+Distributed,Expired Domain,112,65
+Distributed,Expired Domain,112,96
+Distributed,Expired Domain,113,54
+Distributed,Expired Domain,114,19
+Distributed,Expired Domain,114,62
+Distributed,Expired Domain,115,106
+Distributed,Expired Domain,115,110
+Distributed,Expired Domain,116,3
+Distributed,Expired Domain,116,83
+Distributed,Expired Domain,117,16
+Distributed,Expired Domain,118,5
+Distributed,Expired Domain,118,102
+Distributed,Expired Domain,119,114
+Community,Base,0,44
+Community,Base,0,79
+Community,Base,1,74
+Community,Base,2,102
+Community,Base,2,105
+Community,Base,3,10
+Community,Base,4,29
+Community,Base,4,45
+Community,Base,5,18
+Community,Base,5,27
+Community,Base,6,50
+Community,Base,6,55
+Community,Base,7,14
+Community,Base,8,66
+Community,Base,8,69
+Community,Base,9,82
+Community,Base,10,11
+Community,Base,10,39
+Community,Base,11,63
+Community,Base,11,84
+Community,Base,12,49
+Community,Base,12,116
+Community,Base,13,68
+Community,Base,14,54
+Community,Base,14,99
+Community,Base,15,76
+Community,Base,16,53
+Community,Base,16,69
+Community,Base,17,6
+Community,Base,17,93
+Community,Base,18,8
+Community,Base,18,25
+Community,Base,19,56
+Community,Base,20,72
+Community,Base,20,75
+Community,Base,21,46
+Community,Base,22,15
+Community,Base,22,59
+Community,Base,23,66
+Community,Base,23,75
+Community,Base,24,62
+Community,Base,24,67
+Community,Base,25,50
+Community,Base,26,63
+Community,Base,26,78
+Community,Base,27,106
+Community,Base,28,77
+Community,Base,28,81
+Community,Base,29,57
+Community,Base,29,108
+Community,Base,30,1
+Community,Base,30,92
+Community,Base,31,26
+Community,Base,32,21
+Community,Base,32,90
+Community,Base,33,100
+Community,Base,34,113
+Community,Base,34,117
+Community,Base,35,39
+Community,Base,35,54
+Community,Base,36,14
+Community,Base,36,115
+Community,Base,37,38
+Community,Base,38,81
+Community,Base,38,108
+Community,Base,39,34
+Community,Base,40,41
+Community,Base,40,99
+Community,Base,41,60
+Community,Base,41,87
+Community,Base,42,32
+Community,Base,42,61
+Community,Base,43,92
+Community,Base,44,39
+Community,Base,44,60
+Community,Base,45,52
+Community,Base,46,33
+Community,Base,46,95
+Community,Base,47,3
+Community,Base,47,30
+Community,Base,48,74
+Community,Base,48,91
+Community,Base,49,80
+Community,Base,50,3
+Community,Base,50,12
+Community,Base,51,64
+Community,Base,52,27
+Community,Base,52,71
+Community,Base,53,51
+Community,Base,53,96
+Community,Base,54,98
+Community,Base,54,103
+Community,Base,55,8
+Community,Base,56,96
+Community,Base,56,117
+Community,Base,57,22
+Community,Base,58,9
+Community,Base,58,119
+Community,Base,59,9
+Community,Base,59,102
+Community,Base,60,2
+Community,Base,60,19
+Community,Base,61,104
+Community,Base,62,0
+Community,Base,62,57
+Community,Base,63,4
+Community,Base,64,35
+Community,Base,64,105
+Community,Base,65,24
+Community,Base,65,111
+Community,Base,66,86
+Community,Base,66,109
+Community,Base,67,98
+Community,Base,68,15
+Community,Base,68,18
+Community,Base,69,40
+Community,Base,70,75
+Community,Base,70,107
+Community,Base,71,12
+Community,Base,71,81
+Community,Base,72,13
+Community,Base,72,68
+Community,Base,73,2
+Community,Base,74,24
+Community,Base,74,93
+Community,Base,75,16
+Community,Base,76,87
+Community,Base,76,101
+Community,Base,77,42
+Community,Base,77,69
+Community,Base,78,97
+Community,Base,78,104
+Community,Base,79,110
+Community,Base,80,6
+Community,Base,80,27
+Community,Base,81,112
+Community,Base,82,5
+Community,Base,82,51
+Community,Base,83,0
+Community,Base,83,33
+Community,Base,84,56
+Community,Base,84,73
+Community,Base,85,20
+Community,Base,86,84
+Community,Base,86,111
+Community,Base,87,88
+Community,Base,88,57
+Community,Base,88,83
+Community,Base,89,114
+Community,Base,89,117
+Community,Base,90,31
+Community,Base,90,38
+Community,Base,91,32
+Community,Base,92,33
+Community,Base,92,114
+Community,Base,93,118
+Community,Base,94,3
+Community,Base,94,65
+Community,Base,95,78
+Community,Base,95,105
+Community,Base,96,7
+Community,Base,96,80
+Community,Base,97,62
+Community,Base,98,48
+Community,Base,98,87
+Community,Base,99,28
+Community,Base,100,23
+Community,Base,100,63
+Community,Base,101,21
+Community,Base,101,48
+Community,Base,102,26
+Community,Base,102,85
+Community,Base,103,86
+Community,Base,104,36
+Community,Base,104,51
+Community,Base,105,94
+Community,Base,106,89
+Community,Base,106,93
+Community,Base,107,15
+Community,Base,107,72
+Community,Base,108,37
+Community,Base,108,110
+Community,Base,109,116
+Community,Base,110,30
+Community,Base,110,45
+Community,Base,111,70
+Community,Base,112,21
+Community,Base,112,47
+Community,Base,113,36
+Community,Base,113,45
+Community,Base,114,20
+Community,Base,114,43
+Community,Base,115,44
+Community,Base,116,9
+Community,Base,116,42
+Community,Base,117,58
+Community,Base,118,17
+Community,Base,118,111
+Community,Base,119,90
+Community,Base,119,99
+Community,Link Farm,0,44
+Community,Link Farm,0,79
+Community,Link Farm,1,74
+Community,Link Farm,2,102
+Community,Link Farm,2,105
+Community,Link Farm,3,10
+Community,Link Farm,4,29
+Community,Link Farm,4,45
+Community,Link Farm,5,18
+Community,Link Farm,5,27
+Community,Link Farm,6,50
+Community,Link Farm,6,55
+Community,Link Farm,7,14
+Community,Link Farm,8,66
+Community,Link Farm,8,69
+Community,Link Farm,9,82
+Community,Link Farm,10,11
+Community,Link Farm,10,39
+Community,Link Farm,11,63
+Community,Link Farm,11,84
+Community,Link Farm,12,49
+Community,Link Farm,12,116
+Community,Link Farm,13,68
+Community,Link Farm,14,54
+Community,Link Farm,14,99
+Community,Link Farm,15,76
+Community,Link Farm,16,53
+Community,Link Farm,16,69
+Community,Link Farm,17,6
+Community,Link Farm,17,93
+Community,Link Farm,18,8
+Community,Link Farm,18,25
+Community,Link Farm,19,56
+Community,Link Farm,20,72
+Community,Link Farm,20,75
+Community,Link Farm,21,46
+Community,Link Farm,22,15
+Community,Link Farm,22,59
+Community,Link Farm,23,66
+Community,Link Farm,23,75
+Community,Link Farm,24,62
+Community,Link Farm,24,67
+Community,Link Farm,25,50
+Community,Link Farm,26,63
+Community,Link Farm,26,78
+Community,Link Farm,27,106
+Community,Link Farm,28,77
+Community,Link Farm,28,81
+Community,Link Farm,29,57
+Community,Link Farm,29,108
+Community,Link Farm,30,1
+Community,Link Farm,30,92
+Community,Link Farm,31,26
+Community,Link Farm,32,21
+Community,Link Farm,32,90
+Community,Link Farm,33,100
+Community,Link Farm,34,113
+Community,Link Farm,34,117
+Community,Link Farm,35,39
+Community,Link Farm,35,54
+Community,Link Farm,36,14
+Community,Link Farm,36,115
+Community,Link Farm,37,38
+Community,Link Farm,38,81
+Community,Link Farm,38,108
+Community,Link Farm,39,34
+Community,Link Farm,40,41
+Community,Link Farm,40,99
+Community,Link Farm,41,60
+Community,Link Farm,41,87
+Community,Link Farm,42,32
+Community,Link Farm,42,61
+Community,Link Farm,43,92
+Community,Link Farm,44,39
+Community,Link Farm,44,60
+Community,Link Farm,45,52
+Community,Link Farm,46,33
+Community,Link Farm,46,95
+Community,Link Farm,47,3
+Community,Link Farm,47,30
+Community,Link Farm,48,74
+Community,Link Farm,48,91
+Community,Link Farm,49,80
+Community,Link Farm,50,3
+Community,Link Farm,50,12
+Community,Link Farm,51,64
+Community,Link Farm,52,27
+Community,Link Farm,52,71
+Community,Link Farm,53,51
+Community,Link Farm,53,96
+Community,Link Farm,54,98
+Community,Link Farm,54,103
+Community,Link Farm,55,8
+Community,Link Farm,56,96
+Community,Link Farm,56,117
+Community,Link Farm,57,22
+Community,Link Farm,58,9
+Community,Link Farm,58,119
+Community,Link Farm,59,9
+Community,Link Farm,59,102
+Community,Link Farm,60,2
+Community,Link Farm,60,19
+Community,Link Farm,61,104
+Community,Link Farm,62,0
+Community,Link Farm,62,57
+Community,Link Farm,63,4
+Community,Link Farm,64,35
+Community,Link Farm,64,105
+Community,Link Farm,65,24
+Community,Link Farm,65,111
+Community,Link Farm,66,86
+Community,Link Farm,66,109
+Community,Link Farm,67,98
+Community,Link Farm,68,15
+Community,Link Farm,68,18
+Community,Link Farm,69,40
+Community,Link Farm,70,75
+Community,Link Farm,70,107
+Community,Link Farm,71,12
+Community,Link Farm,71,81
+Community,Link Farm,72,13
+Community,Link Farm,72,68
+Community,Link Farm,73,2
+Community,Link Farm,74,24
+Community,Link Farm,74,93
+Community,Link Farm,75,16
+Community,Link Farm,76,87
+Community,Link Farm,76,101
+Community,Link Farm,77,42
+Community,Link Farm,77,69
+Community,Link Farm,78,97
+Community,Link Farm,78,104
+Community,Link Farm,79,110
+Community,Link Farm,80,6
+Community,Link Farm,80,27
+Community,Link Farm,81,112
+Community,Link Farm,82,5
+Community,Link Farm,82,51
+Community,Link Farm,83,0
+Community,Link Farm,83,33
+Community,Link Farm,84,56
+Community,Link Farm,84,73
+Community,Link Farm,85,20
+Community,Link Farm,86,84
+Community,Link Farm,86,111
+Community,Link Farm,87,88
+Community,Link Farm,88,57
+Community,Link Farm,88,83
+Community,Link Farm,89,114
+Community,Link Farm,89,117
+Community,Link Farm,90,31
+Community,Link Farm,90,38
+Community,Link Farm,91,32
+Community,Link Farm,92,33
+Community,Link Farm,92,114
+Community,Link Farm,93,118
+Community,Link Farm,94,3
+Community,Link Farm,94,65
+Community,Link Farm,95,78
+Community,Link Farm,95,105
+Community,Link Farm,96,7
+Community,Link Farm,96,80
+Community,Link Farm,97,62
+Community,Link Farm,98,48
+Community,Link Farm,98,87
+Community,Link Farm,99,28
+Community,Link Farm,100,23
+Community,Link Farm,100,63
+Community,Link Farm,101,21
+Community,Link Farm,101,48
+Community,Link Farm,102,26
+Community,Link Farm,102,85
+Community,Link Farm,103,86
+Community,Link Farm,104,36
+Community,Link Farm,104,51
+Community,Link Farm,105,94
+Community,Link Farm,106,89
+Community,Link Farm,106,93
+Community,Link Farm,107,15
+Community,Link Farm,107,72
+Community,Link Farm,108,37
+Community,Link Farm,108,110
+Community,Link Farm,109,116
+Community,Link Farm,110,30
+Community,Link Farm,110,45
+Community,Link Farm,111,70
+Community,Link Farm,112,21
+Community,Link Farm,112,47
+Community,Link Farm,113,36
+Community,Link Farm,113,45
+Community,Link Farm,114,20
+Community,Link Farm,114,43
+Community,Link Farm,115,44
+Community,Link Farm,116,9
+Community,Link Farm,116,42
+Community,Link Farm,117,58
+Community,Link Farm,118,17
+Community,Link Farm,118,111
+Community,Link Farm,119,90
+Community,Link Farm,119,99
+Community,Link Farm,120,3
+Community,Link Farm,121,3
+Community,Link Farm,122,3
+Community,Link Exchange,0,44
+Community,Link Exchange,0,79
+Community,Link Exchange,0,120
+Community,Link Exchange,1,74
+Community,Link Exchange,1,121
+Community,Link Exchange,2,102
+Community,Link Exchange,2,105
+Community,Link Exchange,3,10
+Community,Link Exchange,4,29
+Community,Link Exchange,4,45
+Community,Link Exchange,5,18
+Community,Link Exchange,5,27
+Community,Link Exchange,6,50
+Community,Link Exchange,6,55
+Community,Link Exchange,7,14
+Community,Link Exchange,8,66
+Community,Link Exchange,8,69
+Community,Link Exchange,9,82
+Community,Link Exchange,10,11
+Community,Link Exchange,10,39
+Community,Link Exchange,11,63
+Community,Link Exchange,11,84
+Community,Link Exchange,12,49
+Community,Link Exchange,12,116
+Community,Link Exchange,13,68
+Community,Link Exchange,14,54
+Community,Link Exchange,14,99
+Community,Link Exchange,15,76
+Community,Link Exchange,16,53
+Community,Link Exchange,16,69
+Community,Link Exchange,17,6
+Community,Link Exchange,17,93
+Community,Link Exchange,18,8
+Community,Link Exchange,18,25
+Community,Link Exchange,19,56
+Community,Link Exchange,20,72
+Community,Link Exchange,20,75
+Community,Link Exchange,21,46
+Community,Link Exchange,22,15
+Community,Link Exchange,22,59
+Community,Link Exchange,23,66
+Community,Link Exchange,23,75
+Community,Link Exchange,24,62
+Community,Link Exchange,24,67
+Community,Link Exchange,25,50
+Community,Link Exchange,26,63
+Community,Link Exchange,26,78
+Community,Link Exchange,27,106
+Community,Link Exchange,28,77
+Community,Link Exchange,28,81
+Community,Link Exchange,29,57
+Community,Link Exchange,29,108
+Community,Link Exchange,30,1
+Community,Link Exchange,30,92
+Community,Link Exchange,31,26
+Community,Link Exchange,32,21
+Community,Link Exchange,32,90
+Community,Link Exchange,33,100
+Community,Link Exchange,34,113
+Community,Link Exchange,34,117
+Community,Link Exchange,35,39
+Community,Link Exchange,35,54
+Community,Link Exchange,36,14
+Community,Link Exchange,36,115
+Community,Link Exchange,37,38
+Community,Link Exchange,38,81
+Community,Link Exchange,38,108
+Community,Link Exchange,39,34
+Community,Link Exchange,40,41
+Community,Link Exchange,40,99
+Community,Link Exchange,41,60
+Community,Link Exchange,41,87
+Community,Link Exchange,42,32
+Community,Link Exchange,42,61
+Community,Link Exchange,43,92
+Community,Link Exchange,44,39
+Community,Link Exchange,44,60
+Community,Link Exchange,45,52
+Community,Link Exchange,46,33
+Community,Link Exchange,46,95
+Community,Link Exchange,47,3
+Community,Link Exchange,47,30
+Community,Link Exchange,48,74
+Community,Link Exchange,48,91
+Community,Link Exchange,49,80
+Community,Link Exchange,50,3
+Community,Link Exchange,50,12
+Community,Link Exchange,51,64
+Community,Link Exchange,52,27
+Community,Link Exchange,52,71
+Community,Link Exchange,53,51
+Community,Link Exchange,53,96
+Community,Link Exchange,54,98
+Community,Link Exchange,54,103
+Community,Link Exchange,55,8
+Community,Link Exchange,56,96
+Community,Link Exchange,56,117
+Community,Link Exchange,57,22
+Community,Link Exchange,58,9
+Community,Link Exchange,58,119
+Community,Link Exchange,59,9
+Community,Link Exchange,59,102
+Community,Link Exchange,60,2
+Community,Link Exchange,60,19
+Community,Link Exchange,61,104
+Community,Link Exchange,62,0
+Community,Link Exchange,62,57
+Community,Link Exchange,63,4
+Community,Link Exchange,64,35
+Community,Link Exchange,64,105
+Community,Link Exchange,65,24
+Community,Link Exchange,65,111
+Community,Link Exchange,66,86
+Community,Link Exchange,66,109
+Community,Link Exchange,67,98
+Community,Link Exchange,68,15
+Community,Link Exchange,68,18
+Community,Link Exchange,69,40
+Community,Link Exchange,70,75
+Community,Link Exchange,70,107
+Community,Link Exchange,71,12
+Community,Link Exchange,71,81
+Community,Link Exchange,72,13
+Community,Link Exchange,72,68
+Community,Link Exchange,73,2
+Community,Link Exchange,74,24
+Community,Link Exchange,74,93
+Community,Link Exchange,75,16
+Community,Link Exchange,76,87
+Community,Link Exchange,76,101
+Community,Link Exchange,77,42
+Community,Link Exchange,77,69
+Community,Link Exchange,78,97
+Community,Link Exchange,78,104
+Community,Link Exchange,79,110
+Community,Link Exchange,80,6
+Community,Link Exchange,80,27
+Community,Link Exchange,81,112
+Community,Link Exchange,82,5
+Community,Link Exchange,82,51
+Community,Link Exchange,83,0
+Community,Link Exchange,83,33
+Community,Link Exchange,84,56
+Community,Link Exchange,84,73
+Community,Link Exchange,85,20
+Community,Link Exchange,86,84
+Community,Link Exchange,86,111
+Community,Link Exchange,87,88
+Community,Link Exchange,88,57
+Community,Link Exchange,88,83
+Community,Link Exchange,89,114
+Community,Link Exchange,89,117
+Community,Link Exchange,90,31
+Community,Link Exchange,90,38
+Community,Link Exchange,91,32
+Community,Link Exchange,92,33
+Community,Link Exchange,92,114
+Community,Link Exchange,93,118
+Community,Link Exchange,94,3
+Community,Link Exchange,94,65
+Community,Link Exchange,95,78
+Community,Link Exchange,95,105
+Community,Link Exchange,96,7
+Community,Link Exchange,96,80
+Community,Link Exchange,97,62
+Community,Link Exchange,98,48
+Community,Link Exchange,98,87
+Community,Link Exchange,99,28
+Community,Link Exchange,100,23
+Community,Link Exchange,100,63
+Community,Link Exchange,101,21
+Community,Link Exchange,101,48
+Community,Link Exchange,102,26
+Community,Link Exchange,102,85
+Community,Link Exchange,103,86
+Community,Link Exchange,104,36
+Community,Link Exchange,104,51
+Community,Link Exchange,105,94
+Community,Link Exchange,106,89
+Community,Link Exchange,106,93
+Community,Link Exchange,107,15
+Community,Link Exchange,107,72
+Community,Link Exchange,108,37
+Community,Link Exchange,108,110
+Community,Link Exchange,109,116
+Community,Link Exchange,110,30
+Community,Link Exchange,110,45
+Community,Link Exchange,111,70
+Community,Link Exchange,112,21
+Community,Link Exchange,112,47
+Community,Link Exchange,113,36
+Community,Link Exchange,113,45
+Community,Link Exchange,114,20
+Community,Link Exchange,114,43
+Community,Link Exchange,115,44
+Community,Link Exchange,116,9
+Community,Link Exchange,116,42
+Community,Link Exchange,117,58
+Community,Link Exchange,118,17
+Community,Link Exchange,118,111
+Community,Link Exchange,119,90
+Community,Link Exchange,119,99
+Community,Link Exchange,120,3
+Community,Link Exchange,120,121
+Community,Link Exchange,121,3
+Community,Link Exchange,121,120
+Community,Spider Trap,0,44
+Community,Spider Trap,0,79
+Community,Spider Trap,1,74
+Community,Spider Trap,1,120
+Community,Spider Trap,2,102
+Community,Spider Trap,2,105
+Community,Spider Trap,3,120
+Community,Spider Trap,4,29
+Community,Spider Trap,4,45
+Community,Spider Trap,5,18
+Community,Spider Trap,5,27
+Community,Spider Trap,6,50
+Community,Spider Trap,6,55
+Community,Spider Trap,7,14
+Community,Spider Trap,8,66
+Community,Spider Trap,8,69
+Community,Spider Trap,9,82
+Community,Spider Trap,10,11
+Community,Spider Trap,10,39
+Community,Spider Trap,11,63
+Community,Spider Trap,11,84
+Community,Spider Trap,12,49
+Community,Spider Trap,12,116
+Community,Spider Trap,13,68
+Community,Spider Trap,14,54
+Community,Spider Trap,14,99
+Community,Spider Trap,15,76
+Community,Spider Trap,16,53
+Community,Spider Trap,16,69
+Community,Spider Trap,17,6
+Community,Spider Trap,17,93
+Community,Spider Trap,18,8
+Community,Spider Trap,18,25
+Community,Spider Trap,19,56
+Community,Spider Trap,20,72
+Community,Spider Trap,20,75
+Community,Spider Trap,21,46
+Community,Spider Trap,22,15
+Community,Spider Trap,22,59
+Community,Spider Trap,23,66
+Community,Spider Trap,23,75
+Community,Spider Trap,24,62
+Community,Spider Trap,24,67
+Community,Spider Trap,25,50
+Community,Spider Trap,26,63
+Community,Spider Trap,26,78
+Community,Spider Trap,27,106
+Community,Spider Trap,28,77
+Community,Spider Trap,28,81
+Community,Spider Trap,29,57
+Community,Spider Trap,29,108
+Community,Spider Trap,30,1
+Community,Spider Trap,30,92
+Community,Spider Trap,31,26
+Community,Spider Trap,32,21
+Community,Spider Trap,32,90
+Community,Spider Trap,33,100
+Community,Spider Trap,34,113
+Community,Spider Trap,34,117
+Community,Spider Trap,35,39
+Community,Spider Trap,35,54
+Community,Spider Trap,36,14
+Community,Spider Trap,36,115
+Community,Spider Trap,37,38
+Community,Spider Trap,38,81
+Community,Spider Trap,38,108
+Community,Spider Trap,39,34
+Community,Spider Trap,40,41
+Community,Spider Trap,40,99
+Community,Spider Trap,41,60
+Community,Spider Trap,41,87
+Community,Spider Trap,42,32
+Community,Spider Trap,42,61
+Community,Spider Trap,43,92
+Community,Spider Trap,44,39
+Community,Spider Trap,44,60
+Community,Spider Trap,45,52
+Community,Spider Trap,46,33
+Community,Spider Trap,46,95
+Community,Spider Trap,47,3
+Community,Spider Trap,47,30
+Community,Spider Trap,48,74
+Community,Spider Trap,48,91
+Community,Spider Trap,49,80
+Community,Spider Trap,50,3
+Community,Spider Trap,50,12
+Community,Spider Trap,51,64
+Community,Spider Trap,52,27
+Community,Spider Trap,52,71
+Community,Spider Trap,53,51
+Community,Spider Trap,53,96
+Community,Spider Trap,54,98
+Community,Spider Trap,54,103
+Community,Spider Trap,55,8
+Community,Spider Trap,56,96
+Community,Spider Trap,56,117
+Community,Spider Trap,57,22
+Community,Spider Trap,58,9
+Community,Spider Trap,58,119
+Community,Spider Trap,59,9
+Community,Spider Trap,59,102
+Community,Spider Trap,60,2
+Community,Spider Trap,60,19
+Community,Spider Trap,61,104
+Community,Spider Trap,62,0
+Community,Spider Trap,62,57
+Community,Spider Trap,63,4
+Community,Spider Trap,64,35
+Community,Spider Trap,64,105
+Community,Spider Trap,65,24
+Community,Spider Trap,65,111
+Community,Spider Trap,66,86
+Community,Spider Trap,66,109
+Community,Spider Trap,67,98
+Community,Spider Trap,68,15
+Community,Spider Trap,68,18
+Community,Spider Trap,69,40
+Community,Spider Trap,70,75
+Community,Spider Trap,70,107
+Community,Spider Trap,71,12
+Community,Spider Trap,71,81
+Community,Spider Trap,72,13
+Community,Spider Trap,72,68
+Community,Spider Trap,73,2
+Community,Spider Trap,74,24
+Community,Spider Trap,74,93
+Community,Spider Trap,75,16
+Community,Spider Trap,76,87
+Community,Spider Trap,76,101
+Community,Spider Trap,77,42
+Community,Spider Trap,77,69
+Community,Spider Trap,78,97
+Community,Spider Trap,78,104
+Community,Spider Trap,79,110
+Community,Spider Trap,80,6
+Community,Spider Trap,80,27
+Community,Spider Trap,81,112
+Community,Spider Trap,82,5
+Community,Spider Trap,82,51
+Community,Spider Trap,83,0
+Community,Spider Trap,83,33
+Community,Spider Trap,84,56
+Community,Spider Trap,84,73
+Community,Spider Trap,85,20
+Community,Spider Trap,86,84
+Community,Spider Trap,86,111
+Community,Spider Trap,87,88
+Community,Spider Trap,88,57
+Community,Spider Trap,88,83
+Community,Spider Trap,89,114
+Community,Spider Trap,89,117
+Community,Spider Trap,90,31
+Community,Spider Trap,90,38
+Community,Spider Trap,91,32
+Community,Spider Trap,92,33
+Community,Spider Trap,92,114
+Community,Spider Trap,93,118
+Community,Spider Trap,94,3
+Community,Spider Trap,94,65
+Community,Spider Trap,95,78
+Community,Spider Trap,95,105
+Community,Spider Trap,96,7
+Community,Spider Trap,96,80
+Community,Spider Trap,97,62
+Community,Spider Trap,98,48
+Community,Spider Trap,98,87
+Community,Spider Trap,99,28
+Community,Spider Trap,100,23
+Community,Spider Trap,100,63
+Community,Spider Trap,101,21
+Community,Spider Trap,101,48
+Community,Spider Trap,102,26
+Community,Spider Trap,102,85
+Community,Spider Trap,103,86
+Community,Spider Trap,104,36
+Community,Spider Trap,104,51
+Community,Spider Trap,105,94
+Community,Spider Trap,106,89
+Community,Spider Trap,106,93
+Community,Spider Trap,107,15
+Community,Spider Trap,107,72
+Community,Spider Trap,108,37
+Community,Spider Trap,108,110
+Community,Spider Trap,109,116
+Community,Spider Trap,110,30
+Community,Spider Trap,110,45
+Community,Spider Trap,111,70
+Community,Spider Trap,112,21
+Community,Spider Trap,112,47
+Community,Spider Trap,113,36
+Community,Spider Trap,113,45
+Community,Spider Trap,114,20
+Community,Spider Trap,114,43
+Community,Spider Trap,115,44
+Community,Spider Trap,116,9
+Community,Spider Trap,116,42
+Community,Spider Trap,117,58
+Community,Spider Trap,118,17
+Community,Spider Trap,118,111
+Community,Spider Trap,119,90
+Community,Spider Trap,119,99
+Community,Spider Trap,120,121
+Community,Spider Trap,121,3
+Community,Honeypot,0,44
+Community,Honeypot,0,79
+Community,Honeypot,0,120
+Community,Honeypot,1,74
+Community,Honeypot,1,120
+Community,Honeypot,2,102
+Community,Honeypot,2,105
+Community,Honeypot,2,120
+Community,Honeypot,3,10
+Community,Honeypot,4,29
+Community,Honeypot,4,45
+Community,Honeypot,5,18
+Community,Honeypot,5,27
+Community,Honeypot,6,50
+Community,Honeypot,6,55
+Community,Honeypot,7,14
+Community,Honeypot,8,66
+Community,Honeypot,8,69
+Community,Honeypot,9,82
+Community,Honeypot,10,11
+Community,Honeypot,10,39
+Community,Honeypot,11,63
+Community,Honeypot,11,84
+Community,Honeypot,12,49
+Community,Honeypot,12,116
+Community,Honeypot,13,68
+Community,Honeypot,14,54
+Community,Honeypot,14,99
+Community,Honeypot,15,76
+Community,Honeypot,16,53
+Community,Honeypot,16,69
+Community,Honeypot,17,6
+Community,Honeypot,17,93
+Community,Honeypot,18,8
+Community,Honeypot,18,25
+Community,Honeypot,19,56
+Community,Honeypot,20,72
+Community,Honeypot,20,75
+Community,Honeypot,21,46
+Community,Honeypot,22,15
+Community,Honeypot,22,59
+Community,Honeypot,23,66
+Community,Honeypot,23,75
+Community,Honeypot,24,62
+Community,Honeypot,24,67
+Community,Honeypot,25,50
+Community,Honeypot,26,63
+Community,Honeypot,26,78
+Community,Honeypot,27,106
+Community,Honeypot,28,77
+Community,Honeypot,28,81
+Community,Honeypot,29,57
+Community,Honeypot,29,108
+Community,Honeypot,30,1
+Community,Honeypot,30,92
+Community,Honeypot,31,26
+Community,Honeypot,32,21
+Community,Honeypot,32,90
+Community,Honeypot,33,100
+Community,Honeypot,34,113
+Community,Honeypot,34,117
+Community,Honeypot,35,39
+Community,Honeypot,35,54
+Community,Honeypot,36,14
+Community,Honeypot,36,115
+Community,Honeypot,37,38
+Community,Honeypot,38,81
+Community,Honeypot,38,108
+Community,Honeypot,39,34
+Community,Honeypot,40,41
+Community,Honeypot,40,99
+Community,Honeypot,41,60
+Community,Honeypot,41,87
+Community,Honeypot,42,32
+Community,Honeypot,42,61
+Community,Honeypot,43,92
+Community,Honeypot,44,39
+Community,Honeypot,44,60
+Community,Honeypot,45,52
+Community,Honeypot,46,33
+Community,Honeypot,46,95
+Community,Honeypot,47,3
+Community,Honeypot,47,30
+Community,Honeypot,48,74
+Community,Honeypot,48,91
+Community,Honeypot,49,80
+Community,Honeypot,50,3
+Community,Honeypot,50,12
+Community,Honeypot,51,64
+Community,Honeypot,52,27
+Community,Honeypot,52,71
+Community,Honeypot,53,51
+Community,Honeypot,53,96
+Community,Honeypot,54,98
+Community,Honeypot,54,103
+Community,Honeypot,55,8
+Community,Honeypot,56,96
+Community,Honeypot,56,117
+Community,Honeypot,57,22
+Community,Honeypot,58,9
+Community,Honeypot,58,119
+Community,Honeypot,59,9
+Community,Honeypot,59,102
+Community,Honeypot,60,2
+Community,Honeypot,60,19
+Community,Honeypot,61,104
+Community,Honeypot,62,0
+Community,Honeypot,62,57
+Community,Honeypot,63,4
+Community,Honeypot,64,35
+Community,Honeypot,64,105
+Community,Honeypot,65,24
+Community,Honeypot,65,111
+Community,Honeypot,66,86
+Community,Honeypot,66,109
+Community,Honeypot,67,98
+Community,Honeypot,68,15
+Community,Honeypot,68,18
+Community,Honeypot,69,40
+Community,Honeypot,70,75
+Community,Honeypot,70,107
+Community,Honeypot,71,12
+Community,Honeypot,71,81
+Community,Honeypot,72,13
+Community,Honeypot,72,68
+Community,Honeypot,73,2
+Community,Honeypot,74,24
+Community,Honeypot,74,93
+Community,Honeypot,75,16
+Community,Honeypot,76,87
+Community,Honeypot,76,101
+Community,Honeypot,77,42
+Community,Honeypot,77,69
+Community,Honeypot,78,97
+Community,Honeypot,78,104
+Community,Honeypot,79,110
+Community,Honeypot,80,6
+Community,Honeypot,80,27
+Community,Honeypot,81,112
+Community,Honeypot,82,5
+Community,Honeypot,82,51
+Community,Honeypot,83,0
+Community,Honeypot,83,33
+Community,Honeypot,84,56
+Community,Honeypot,84,73
+Community,Honeypot,85,20
+Community,Honeypot,86,84
+Community,Honeypot,86,111
+Community,Honeypot,87,88
+Community,Honeypot,88,57
+Community,Honeypot,88,83
+Community,Honeypot,89,114
+Community,Honeypot,89,117
+Community,Honeypot,90,31
+Community,Honeypot,90,38
+Community,Honeypot,91,32
+Community,Honeypot,92,33
+Community,Honeypot,92,114
+Community,Honeypot,93,118
+Community,Honeypot,94,3
+Community,Honeypot,94,65
+Community,Honeypot,95,78
+Community,Honeypot,95,105
+Community,Honeypot,96,7
+Community,Honeypot,96,80
+Community,Honeypot,97,62
+Community,Honeypot,98,48
+Community,Honeypot,98,87
+Community,Honeypot,99,28
+Community,Honeypot,100,23
+Community,Honeypot,100,63
+Community,Honeypot,101,21
+Community,Honeypot,101,48
+Community,Honeypot,102,26
+Community,Honeypot,102,85
+Community,Honeypot,103,86
+Community,Honeypot,104,36
+Community,Honeypot,104,51
+Community,Honeypot,105,94
+Community,Honeypot,106,89
+Community,Honeypot,106,93
+Community,Honeypot,107,15
+Community,Honeypot,107,72
+Community,Honeypot,108,37
+Community,Honeypot,108,110
+Community,Honeypot,109,116
+Community,Honeypot,110,30
+Community,Honeypot,110,45
+Community,Honeypot,111,70
+Community,Honeypot,112,21
+Community,Honeypot,112,47
+Community,Honeypot,113,36
+Community,Honeypot,113,45
+Community,Honeypot,114,20
+Community,Honeypot,114,43
+Community,Honeypot,115,44
+Community,Honeypot,116,9
+Community,Honeypot,116,42
+Community,Honeypot,117,58
+Community,Honeypot,118,17
+Community,Honeypot,118,111
+Community,Honeypot,119,90
+Community,Honeypot,119,99
+Community,Honeypot,120,3
+Community,Blog Link,0,3
+Community,Blog Link,0,44
+Community,Blog Link,0,79
+Community,Blog Link,1,74
+Community,Blog Link,2,102
+Community,Blog Link,2,105
+Community,Blog Link,3,10
+Community,Blog Link,4,29
+Community,Blog Link,4,45
+Community,Blog Link,5,18
+Community,Blog Link,5,27
+Community,Blog Link,6,50
+Community,Blog Link,6,55
+Community,Blog Link,7,14
+Community,Blog Link,8,66
+Community,Blog Link,8,69
+Community,Blog Link,9,82
+Community,Blog Link,10,11
+Community,Blog Link,10,39
+Community,Blog Link,11,63
+Community,Blog Link,11,84
+Community,Blog Link,12,49
+Community,Blog Link,12,116
+Community,Blog Link,13,68
+Community,Blog Link,14,54
+Community,Blog Link,14,99
+Community,Blog Link,15,76
+Community,Blog Link,16,53
+Community,Blog Link,16,69
+Community,Blog Link,17,6
+Community,Blog Link,17,93
+Community,Blog Link,18,8
+Community,Blog Link,18,25
+Community,Blog Link,19,56
+Community,Blog Link,20,72
+Community,Blog Link,20,75
+Community,Blog Link,21,46
+Community,Blog Link,22,15
+Community,Blog Link,22,59
+Community,Blog Link,23,66
+Community,Blog Link,23,75
+Community,Blog Link,24,62
+Community,Blog Link,24,67
+Community,Blog Link,25,50
+Community,Blog Link,26,63
+Community,Blog Link,26,78
+Community,Blog Link,27,106
+Community,Blog Link,28,77
+Community,Blog Link,28,81
+Community,Blog Link,29,57
+Community,Blog Link,29,108
+Community,Blog Link,30,1
+Community,Blog Link,30,92
+Community,Blog Link,31,26
+Community,Blog Link,32,21
+Community,Blog Link,32,90
+Community,Blog Link,33,100
+Community,Blog Link,34,113
+Community,Blog Link,34,117
+Community,Blog Link,35,39
+Community,Blog Link,35,54
+Community,Blog Link,36,14
+Community,Blog Link,36,115
+Community,Blog Link,37,38
+Community,Blog Link,38,81
+Community,Blog Link,38,108
+Community,Blog Link,39,34
+Community,Blog Link,40,41
+Community,Blog Link,40,99
+Community,Blog Link,41,60
+Community,Blog Link,41,87
+Community,Blog Link,42,32
+Community,Blog Link,42,61
+Community,Blog Link,43,92
+Community,Blog Link,44,39
+Community,Blog Link,44,60
+Community,Blog Link,45,52
+Community,Blog Link,46,33
+Community,Blog Link,46,95
+Community,Blog Link,47,3
+Community,Blog Link,47,30
+Community,Blog Link,48,74
+Community,Blog Link,48,91
+Community,Blog Link,49,80
+Community,Blog Link,50,3
+Community,Blog Link,50,12
+Community,Blog Link,51,64
+Community,Blog Link,52,27
+Community,Blog Link,52,71
+Community,Blog Link,53,51
+Community,Blog Link,53,96
+Community,Blog Link,54,98
+Community,Blog Link,54,103
+Community,Blog Link,55,8
+Community,Blog Link,56,96
+Community,Blog Link,56,117
+Community,Blog Link,57,22
+Community,Blog Link,58,9
+Community,Blog Link,58,119
+Community,Blog Link,59,9
+Community,Blog Link,59,102
+Community,Blog Link,60,2
+Community,Blog Link,60,19
+Community,Blog Link,61,104
+Community,Blog Link,62,0
+Community,Blog Link,62,57
+Community,Blog Link,63,4
+Community,Blog Link,64,35
+Community,Blog Link,64,105
+Community,Blog Link,65,24
+Community,Blog Link,65,111
+Community,Blog Link,66,86
+Community,Blog Link,66,109
+Community,Blog Link,67,98
+Community,Blog Link,68,15
+Community,Blog Link,68,18
+Community,Blog Link,69,40
+Community,Blog Link,70,75
+Community,Blog Link,70,107
+Community,Blog Link,71,12
+Community,Blog Link,71,81
+Community,Blog Link,72,13
+Community,Blog Link,72,68
+Community,Blog Link,73,2
+Community,Blog Link,74,24
+Community,Blog Link,74,93
+Community,Blog Link,75,16
+Community,Blog Link,76,87
+Community,Blog Link,76,101
+Community,Blog Link,77,42
+Community,Blog Link,77,69
+Community,Blog Link,78,97
+Community,Blog Link,78,104
+Community,Blog Link,79,110
+Community,Blog Link,80,6
+Community,Blog Link,80,27
+Community,Blog Link,81,112
+Community,Blog Link,82,5
+Community,Blog Link,82,51
+Community,Blog Link,83,0
+Community,Blog Link,83,33
+Community,Blog Link,84,56
+Community,Blog Link,84,73
+Community,Blog Link,85,20
+Community,Blog Link,86,84
+Community,Blog Link,86,111
+Community,Blog Link,87,88
+Community,Blog Link,88,57
+Community,Blog Link,88,83
+Community,Blog Link,89,114
+Community,Blog Link,89,117
+Community,Blog Link,90,31
+Community,Blog Link,90,38
+Community,Blog Link,91,32
+Community,Blog Link,92,33
+Community,Blog Link,92,114
+Community,Blog Link,93,118
+Community,Blog Link,94,3
+Community,Blog Link,94,65
+Community,Blog Link,95,78
+Community,Blog Link,95,105
+Community,Blog Link,96,7
+Community,Blog Link,96,80
+Community,Blog Link,97,62
+Community,Blog Link,98,48
+Community,Blog Link,98,87
+Community,Blog Link,99,28
+Community,Blog Link,100,23
+Community,Blog Link,100,63
+Community,Blog Link,101,21
+Community,Blog Link,101,48
+Community,Blog Link,102,26
+Community,Blog Link,102,85
+Community,Blog Link,103,86
+Community,Blog Link,104,36
+Community,Blog Link,104,51
+Community,Blog Link,105,94
+Community,Blog Link,106,89
+Community,Blog Link,106,93
+Community,Blog Link,107,15
+Community,Blog Link,107,72
+Community,Blog Link,108,37
+Community,Blog Link,108,110
+Community,Blog Link,109,116
+Community,Blog Link,110,30
+Community,Blog Link,110,45
+Community,Blog Link,111,70
+Community,Blog Link,112,21
+Community,Blog Link,112,47
+Community,Blog Link,113,36
+Community,Blog Link,113,45
+Community,Blog Link,114,20
+Community,Blog Link,114,43
+Community,Blog Link,115,44
+Community,Blog Link,116,9
+Community,Blog Link,116,42
+Community,Blog Link,117,58
+Community,Blog Link,118,17
+Community,Blog Link,118,111
+Community,Blog Link,119,90
+Community,Blog Link,119,99
+Community,Expired Domain,0,44
+Community,Expired Domain,0,79
+Community,Expired Domain,1,74
+Community,Expired Domain,2,3
+Community,Expired Domain,3,10
+Community,Expired Domain,4,29
+Community,Expired Domain,4,45
+Community,Expired Domain,5,18
+Community,Expired Domain,5,27
+Community,Expired Domain,6,50
+Community,Expired Domain,6,55
+Community,Expired Domain,7,14
+Community,Expired Domain,8,66
+Community,Expired Domain,8,69
+Community,Expired Domain,9,82
+Community,Expired Domain,10,11
+Community,Expired Domain,10,39
+Community,Expired Domain,11,63
+Community,Expired Domain,11,84
+Community,Expired Domain,12,49
+Community,Expired Domain,12,116
+Community,Expired Domain,13,68
+Community,Expired Domain,14,54
+Community,Expired Domain,14,99
+Community,Expired Domain,15,76
+Community,Expired Domain,16,53
+Community,Expired Domain,16,69
+Community,Expired Domain,17,6
+Community,Expired Domain,17,93
+Community,Expired Domain,18,8
+Community,Expired Domain,18,25
+Community,Expired Domain,19,56
+Community,Expired Domain,20,72
+Community,Expired Domain,20,75
+Community,Expired Domain,21,46
+Community,Expired Domain,22,15
+Community,Expired Domain,22,59
+Community,Expired Domain,23,66
+Community,Expired Domain,23,75
+Community,Expired Domain,24,62
+Community,Expired Domain,24,67
+Community,Expired Domain,25,50
+Community,Expired Domain,26,63
+Community,Expired Domain,26,78
+Community,Expired Domain,27,106
+Community,Expired Domain,28,77
+Community,Expired Domain,28,81
+Community,Expired Domain,29,57
+Community,Expired Domain,29,108
+Community,Expired Domain,30,1
+Community,Expired Domain,30,92
+Community,Expired Domain,31,26
+Community,Expired Domain,32,21
+Community,Expired Domain,32,90
+Community,Expired Domain,33,100
+Community,Expired Domain,34,113
+Community,Expired Domain,34,117
+Community,Expired Domain,35,39
+Community,Expired Domain,35,54
+Community,Expired Domain,36,14
+Community,Expired Domain,36,115
+Community,Expired Domain,37,38
+Community,Expired Domain,38,81
+Community,Expired Domain,38,108
+Community,Expired Domain,39,34
+Community,Expired Domain,40,41
+Community,Expired Domain,40,99
+Community,Expired Domain,41,60
+Community,Expired Domain,41,87
+Community,Expired Domain,42,32
+Community,Expired Domain,42,61
+Community,Expired Domain,43,92
+Community,Expired Domain,44,39
+Community,Expired Domain,44,60
+Community,Expired Domain,45,52
+Community,Expired Domain,46,33
+Community,Expired Domain,46,95
+Community,Expired Domain,47,3
+Community,Expired Domain,47,30
+Community,Expired Domain,48,74
+Community,Expired Domain,48,91
+Community,Expired Domain,49,80
+Community,Expired Domain,50,3
+Community,Expired Domain,50,12
+Community,Expired Domain,51,64
+Community,Expired Domain,52,27
+Community,Expired Domain,52,71
+Community,Expired Domain,53,51
+Community,Expired Domain,53,96
+Community,Expired Domain,54,98
+Community,Expired Domain,54,103
+Community,Expired Domain,55,8
+Community,Expired Domain,56,96
+Community,Expired Domain,56,117
+Community,Expired Domain,57,22
+Community,Expired Domain,58,9
+Community,Expired Domain,58,119
+Community,Expired Domain,59,9
+Community,Expired Domain,59,102
+Community,Expired Domain,60,2
+Community,Expired Domain,60,19
+Community,Expired Domain,61,104
+Community,Expired Domain,62,0
+Community,Expired Domain,62,57
+Community,Expired Domain,63,4
+Community,Expired Domain,64,35
+Community,Expired Domain,64,105
+Community,Expired Domain,65,24
+Community,Expired Domain,65,111
+Community,Expired Domain,66,86
+Community,Expired Domain,66,109
+Community,Expired Domain,67,98
+Community,Expired Domain,68,15
+Community,Expired Domain,68,18
+Community,Expired Domain,69,40
+Community,Expired Domain,70,75
+Community,Expired Domain,70,107
+Community,Expired Domain,71,12
+Community,Expired Domain,71,81
+Community,Expired Domain,72,13
+Community,Expired Domain,72,68
+Community,Expired Domain,73,2
+Community,Expired Domain,74,24
+Community,Expired Domain,74,93
+Community,Expired Domain,75,16
+Community,Expired Domain,76,87
+Community,Expired Domain,76,101
+Community,Expired Domain,77,42
+Community,Expired Domain,77,69
+Community,Expired Domain,78,97
+Community,Expired Domain,78,104
+Community,Expired Domain,79,110
+Community,Expired Domain,80,6
+Community,Expired Domain,80,27
+Community,Expired Domain,81,112
+Community,Expired Domain,82,5
+Community,Expired Domain,82,51
+Community,Expired Domain,83,0
+Community,Expired Domain,83,33
+Community,Expired Domain,84,56
+Community,Expired Domain,84,73
+Community,Expired Domain,85,20
+Community,Expired Domain,86,84
+Community,Expired Domain,86,111
+Community,Expired Domain,87,88
+Community,Expired Domain,88,57
+Community,Expired Domain,88,83
+Community,Expired Domain,89,114
+Community,Expired Domain,89,117
+Community,Expired Domain,90,31
+Community,Expired Domain,90,38
+Community,Expired Domain,91,32
+Community,Expired Domain,92,33
+Community,Expired Domain,92,114
+Community,Expired Domain,93,118
+Community,Expired Domain,94,3
+Community,Expired Domain,94,65
+Community,Expired Domain,95,78
+Community,Expired Domain,95,105
+Community,Expired Domain,96,7
+Community,Expired Domain,96,80
+Community,Expired Domain,97,62
+Community,Expired Domain,98,48
+Community,Expired Domain,98,87
+Community,Expired Domain,99,28
+Community,Expired Domain,100,23
+Community,Expired Domain,100,63
+Community,Expired Domain,101,21
+Community,Expired Domain,101,48
+Community,Expired Domain,102,26
+Community,Expired Domain,102,85
+Community,Expired Domain,103,86
+Community,Expired Domain,104,36
+Community,Expired Domain,104,51
+Community,Expired Domain,105,94
+Community,Expired Domain,106,89
+Community,Expired Domain,106,93
+Community,Expired Domain,107,15
+Community,Expired Domain,107,72
+Community,Expired Domain,108,37
+Community,Expired Domain,108,110
+Community,Expired Domain,109,116
+Community,Expired Domain,110,30
+Community,Expired Domain,110,45
+Community,Expired Domain,111,70
+Community,Expired Domain,112,21
+Community,Expired Domain,112,47
+Community,Expired Domain,113,36
+Community,Expired Domain,113,45
+Community,Expired Domain,114,20
+Community,Expired Domain,114,43
+Community,Expired Domain,115,44
+Community,Expired Domain,116,9
+Community,Expired Domain,116,42
+Community,Expired Domain,117,58
+Community,Expired Domain,118,17
+Community,Expired Domain,118,111
+Community,Expired Domain,119,90
+Community,Expired Domain,119,99
+Bipartite,Base,0,59
+Bipartite,Base,0,70
+Bipartite,Base,1,4
+Bipartite,Base,1,45
+Bipartite,Base,2,15
+Bipartite,Base,2,95
+Bipartite,Base,3,102
+Bipartite,Base,4,20
+Bipartite,Base,4,61
+Bipartite,Base,5,18
+Bipartite,Base,6,28
+Bipartite,Base,6,35
+Bipartite,Base,7,21
+Bipartite,Base,7,58
+Bipartite,Base,8,89
+Bipartite,Base,8,117
+Bipartite,Base,9,66
+Bipartite,Base,10,31
+Bipartite,Base,10,32
+Bipartite,Base,11,6
+Bipartite,Base,12,23
+Bipartite,Base,12,64
+Bipartite,Base,13,27
+Bipartite,Base,13,118
+Bipartite,Base,14,21
+Bipartite,Base,14,53
+Bipartite,Base,15,108
+Bipartite,Base,16,73
+Bipartite,Base,16,116
+Bipartite,Base,17,66
+Bipartite,Base,18,53
+Bipartite,Base,18,94
+Bipartite,Base,19,99
+Bipartite,Base,19,106
+Bipartite,Base,20,45
+Bipartite,Base,20,113
+Bipartite,Base,21,54
+Bipartite,Base,22,37
+Bipartite,Base,22,62
+Bipartite,Base,23,0
+Bipartite,Base,24,10
+Bipartite,Base,24,95
+Bipartite,Base,25,15
+Bipartite,Base,25,70
+Bipartite,Base,26,77
+Bipartite,Base,26,93
+Bipartite,Base,27,48
+Bipartite,Base,28,80
+Bipartite,Base,28,85
+Bipartite,Base,29,48
+Bipartite,Base,30,41
+Bipartite,Base,30,88
+Bipartite,Base,31,9
+Bipartite,Base,31,64
+Bipartite,Base,32,5
+Bipartite,Base,32,69
+Bipartite,Base,33,96
+Bipartite,Base,34,38
+Bipartite,Base,34,91
+Bipartite,Base,35,78
+Bipartite,Base,36,65
+Bipartite,Base,36,100
+Bipartite,Base,37,93
+Bipartite,Base,37,94
+Bipartite,Base,38,63
+Bipartite,Base,38,101
+Bipartite,Base,39,24
+Bipartite,Base,40,1
+Bipartite,Base,40,86
+Bipartite,Base,41,30
+Bipartite,Base,42,17
+Bipartite,Base,42,82
+Bipartite,Base,43,39
+Bipartite,Base,43,100
+Bipartite,Base,44,83
+Bipartite,Base,44,111
+Bipartite,Base,45,18
+Bipartite,Base,46,7
+Bipartite,Base,46,14
+Bipartite,Base,47,54
+Bipartite,Base,48,52
+Bipartite,Base,48,89
+Bipartite,Base,49,22
+Bipartite,Base,49,111
+Bipartite,Base,50,47
+Bipartite,Base,50,57
+Bipartite,Base,51,60
+Bipartite,Base,52,8
+Bipartite,Base,52,109
+Bipartite,Base,53,90
+Bipartite,Base,54,76
+Bipartite,Base,54,113
+Bipartite,Base,55,46
+Bipartite,Base,55,75
+Bipartite,Base,56,71
+Bipartite,Base,56,81
+Bipartite,Base,57,36
+Bipartite,Base,58,50
+Bipartite,Base,58,97
+Bipartite,Base,59,114
+Bipartite,Base,60,5
+Bipartite,Base,60,58
+Bipartite,Base,61,52
+Bipartite,Base,61,63
+Bipartite,Base,62,105
+Bipartite,Base,62,119
+Bipartite,Base,63,0
+Bipartite,Base,64,19
+Bipartite,Base,64,68
+Bipartite,Base,65,84
+Bipartite,Base,66,16
+Bipartite,Base,66,77
+Bipartite,Base,67,40
+Bipartite,Base,67,51
+Bipartite,Base,68,59
+Bipartite,Base,68,75
+Bipartite,Base,69,72
+Bipartite,Base,70,49
+Bipartite,Base,70,92
+Bipartite,Base,71,12
+Bipartite,Base,72,112
+Bipartite,Base,72,119
+Bipartite,Base,73,3
+Bipartite,Base,73,34
+Bipartite,Base,74,29
+Bipartite,Base,74,33
+Bipartite,Base,75,30
+Bipartite,Base,76,67
+Bipartite,Base,76,98
+Bipartite,Base,77,96
+Bipartite,Base,78,22
+Bipartite,Base,78,47
+Bipartite,Base,79,81
+Bipartite,Base,79,88
+Bipartite,Base,80,3
+Bipartite,Base,80,35
+Bipartite,Base,81,78
+Bipartite,Base,82,55
+Bipartite,Base,82,110
+Bipartite,Base,83,42
+Bipartite,Base,84,29
+Bipartite,Base,84,40
+Bipartite,Base,85,10
+Bipartite,Base,85,57
+Bipartite,Base,86,23
+Bipartite,Base,86,39
+Bipartite,Base,87,84
+Bipartite,Base,88,13
+Bipartite,Base,88,56
+Bipartite,Base,89,102
+Bipartite,Base,90,46
+Bipartite,Base,90,83
+Bipartite,Base,91,28
+Bipartite,Base,91,105
+Bipartite,Base,92,27
+Bipartite,Base,92,41
+Bipartite,Base,93,42
+Bipartite,Base,94,74
+Bipartite,Base,94,115
+Bipartite,Base,95,36
+Bipartite,Base,96,4
+Bipartite,Base,96,101
+Bipartite,Base,97,76
+Bipartite,Base,97,117
+Bipartite,Base,98,65
+Bipartite,Base,98,99
+Bipartite,Base,99,114
+Bipartite,Base,100,25
+Bipartite,Base,100,104
+Bipartite,Base,101,60
+Bipartite,Base,102,34
+Bipartite,Base,102,107
+Bipartite,Base,103,16
+Bipartite,Base,103,87
+Bipartite,Base,104,9
+Bipartite,Base,104,11
+Bipartite,Base,105,90
+Bipartite,Base,106,2
+Bipartite,Base,106,103
+Bipartite,Base,107,108
+Bipartite,Base,108,11
+Bipartite,Base,108,106
+Bipartite,Base,109,33
+Bipartite,Base,109,82
+Bipartite,Base,110,17
+Bipartite,Base,110,51
+Bipartite,Base,111,6
+Bipartite,Base,112,26
+Bipartite,Base,112,79
+Bipartite,Base,113,72
+Bipartite,Base,114,71
+Bipartite,Base,114,118
+Bipartite,Base,115,69
+Bipartite,Base,115,112
+Bipartite,Base,116,87
+Bipartite,Base,116,107
+Bipartite,Base,117,12
+Bipartite,Base,118,43
+Bipartite,Base,118,44
+Bipartite,Base,119,24
+Bipartite,Link Farm,0,59
+Bipartite,Link Farm,0,70
+Bipartite,Link Farm,1,4
+Bipartite,Link Farm,1,45
+Bipartite,Link Farm,2,15
+Bipartite,Link Farm,2,95
+Bipartite,Link Farm,3,102
+Bipartite,Link Farm,4,20
+Bipartite,Link Farm,4,61
+Bipartite,Link Farm,5,18
+Bipartite,Link Farm,6,28
+Bipartite,Link Farm,6,35
+Bipartite,Link Farm,7,21
+Bipartite,Link Farm,7,58
+Bipartite,Link Farm,8,89
+Bipartite,Link Farm,8,117
+Bipartite,Link Farm,9,66
+Bipartite,Link Farm,10,31
+Bipartite,Link Farm,10,32
+Bipartite,Link Farm,11,6
+Bipartite,Link Farm,12,23
+Bipartite,Link Farm,12,64
+Bipartite,Link Farm,13,27
+Bipartite,Link Farm,13,118
+Bipartite,Link Farm,14,21
+Bipartite,Link Farm,14,53
+Bipartite,Link Farm,15,108
+Bipartite,Link Farm,16,73
+Bipartite,Link Farm,16,116
+Bipartite,Link Farm,17,66
+Bipartite,Link Farm,18,53
+Bipartite,Link Farm,18,94
+Bipartite,Link Farm,19,99
+Bipartite,Link Farm,19,106
+Bipartite,Link Farm,20,45
+Bipartite,Link Farm,20,113
+Bipartite,Link Farm,21,54
+Bipartite,Link Farm,22,37
+Bipartite,Link Farm,22,62
+Bipartite,Link Farm,23,0
+Bipartite,Link Farm,24,10
+Bipartite,Link Farm,24,95
+Bipartite,Link Farm,25,15
+Bipartite,Link Farm,25,70
+Bipartite,Link Farm,26,77
+Bipartite,Link Farm,26,93
+Bipartite,Link Farm,27,48
+Bipartite,Link Farm,28,80
+Bipartite,Link Farm,28,85
+Bipartite,Link Farm,29,48
+Bipartite,Link Farm,30,41
+Bipartite,Link Farm,30,88
+Bipartite,Link Farm,31,9
+Bipartite,Link Farm,31,64
+Bipartite,Link Farm,32,5
+Bipartite,Link Farm,32,69
+Bipartite,Link Farm,33,96
+Bipartite,Link Farm,34,38
+Bipartite,Link Farm,34,91
+Bipartite,Link Farm,35,78
+Bipartite,Link Farm,36,65
+Bipartite,Link Farm,36,100
+Bipartite,Link Farm,37,93
+Bipartite,Link Farm,37,94
+Bipartite,Link Farm,38,63
+Bipartite,Link Farm,38,101
+Bipartite,Link Farm,39,24
+Bipartite,Link Farm,40,1
+Bipartite,Link Farm,40,86
+Bipartite,Link Farm,41,30
+Bipartite,Link Farm,42,17
+Bipartite,Link Farm,42,82
+Bipartite,Link Farm,43,39
+Bipartite,Link Farm,43,100
+Bipartite,Link Farm,44,83
+Bipartite,Link Farm,44,111
+Bipartite,Link Farm,45,18
+Bipartite,Link Farm,46,7
+Bipartite,Link Farm,46,14
+Bipartite,Link Farm,47,54
+Bipartite,Link Farm,48,52
+Bipartite,Link Farm,48,89
+Bipartite,Link Farm,49,22
+Bipartite,Link Farm,49,111
+Bipartite,Link Farm,50,47
+Bipartite,Link Farm,50,57
+Bipartite,Link Farm,51,60
+Bipartite,Link Farm,52,8
+Bipartite,Link Farm,52,109
+Bipartite,Link Farm,53,90
+Bipartite,Link Farm,54,76
+Bipartite,Link Farm,54,113
+Bipartite,Link Farm,55,46
+Bipartite,Link Farm,55,75
+Bipartite,Link Farm,56,71
+Bipartite,Link Farm,56,81
+Bipartite,Link Farm,57,36
+Bipartite,Link Farm,58,50
+Bipartite,Link Farm,58,97
+Bipartite,Link Farm,59,114
+Bipartite,Link Farm,60,5
+Bipartite,Link Farm,60,58
+Bipartite,Link Farm,61,52
+Bipartite,Link Farm,61,63
+Bipartite,Link Farm,62,105
+Bipartite,Link Farm,62,119
+Bipartite,Link Farm,63,0
+Bipartite,Link Farm,64,19
+Bipartite,Link Farm,64,68
+Bipartite,Link Farm,65,84
+Bipartite,Link Farm,66,16
+Bipartite,Link Farm,66,77
+Bipartite,Link Farm,67,40
+Bipartite,Link Farm,67,51
+Bipartite,Link Farm,68,59
+Bipartite,Link Farm,68,75
+Bipartite,Link Farm,69,72
+Bipartite,Link Farm,70,49
+Bipartite,Link Farm,70,92
+Bipartite,Link Farm,71,12
+Bipartite,Link Farm,72,112
+Bipartite,Link Farm,72,119
+Bipartite,Link Farm,73,3
+Bipartite,Link Farm,73,34
+Bipartite,Link Farm,74,29
+Bipartite,Link Farm,74,33
+Bipartite,Link Farm,75,30
+Bipartite,Link Farm,76,67
+Bipartite,Link Farm,76,98
+Bipartite,Link Farm,77,96
+Bipartite,Link Farm,78,22
+Bipartite,Link Farm,78,47
+Bipartite,Link Farm,79,81
+Bipartite,Link Farm,79,88
+Bipartite,Link Farm,80,3
+Bipartite,Link Farm,80,35
+Bipartite,Link Farm,81,78
+Bipartite,Link Farm,82,55
+Bipartite,Link Farm,82,110
+Bipartite,Link Farm,83,42
+Bipartite,Link Farm,84,29
+Bipartite,Link Farm,84,40
+Bipartite,Link Farm,85,10
+Bipartite,Link Farm,85,57
+Bipartite,Link Farm,86,23
+Bipartite,Link Farm,86,39
+Bipartite,Link Farm,87,84
+Bipartite,Link Farm,88,13
+Bipartite,Link Farm,88,56
+Bipartite,Link Farm,89,102
+Bipartite,Link Farm,90,46
+Bipartite,Link Farm,90,83
+Bipartite,Link Farm,91,28
+Bipartite,Link Farm,91,105
+Bipartite,Link Farm,92,27
+Bipartite,Link Farm,92,41
+Bipartite,Link Farm,93,42
+Bipartite,Link Farm,94,74
+Bipartite,Link Farm,94,115
+Bipartite,Link Farm,95,36
+Bipartite,Link Farm,96,4
+Bipartite,Link Farm,96,101
+Bipartite,Link Farm,97,76
+Bipartite,Link Farm,97,117
+Bipartite,Link Farm,98,65
+Bipartite,Link Farm,98,99
+Bipartite,Link Farm,99,114
+Bipartite,Link Farm,100,25
+Bipartite,Link Farm,100,104
+Bipartite,Link Farm,101,60
+Bipartite,Link Farm,102,34
+Bipartite,Link Farm,102,107
+Bipartite,Link Farm,103,16
+Bipartite,Link Farm,103,87
+Bipartite,Link Farm,104,9
+Bipartite,Link Farm,104,11
+Bipartite,Link Farm,105,90
+Bipartite,Link Farm,106,2
+Bipartite,Link Farm,106,103
+Bipartite,Link Farm,107,108
+Bipartite,Link Farm,108,11
+Bipartite,Link Farm,108,106
+Bipartite,Link Farm,109,33
+Bipartite,Link Farm,109,82
+Bipartite,Link Farm,110,17
+Bipartite,Link Farm,110,51
+Bipartite,Link Farm,111,6
+Bipartite,Link Farm,112,26
+Bipartite,Link Farm,112,79
+Bipartite,Link Farm,113,72
+Bipartite,Link Farm,114,71
+Bipartite,Link Farm,114,118
+Bipartite,Link Farm,115,69
+Bipartite,Link Farm,115,112
+Bipartite,Link Farm,116,87
+Bipartite,Link Farm,116,107
+Bipartite,Link Farm,117,12
+Bipartite,Link Farm,118,43
+Bipartite,Link Farm,118,44
+Bipartite,Link Farm,119,24
+Bipartite,Link Farm,120,3
+Bipartite,Link Farm,121,3
+Bipartite,Link Farm,122,3
+Bipartite,Link Exchange,0,59
+Bipartite,Link Exchange,0,70
+Bipartite,Link Exchange,0,120
+Bipartite,Link Exchange,1,4
+Bipartite,Link Exchange,1,45
+Bipartite,Link Exchange,1,121
+Bipartite,Link Exchange,2,15
+Bipartite,Link Exchange,2,95
+Bipartite,Link Exchange,3,102
+Bipartite,Link Exchange,4,20
+Bipartite,Link Exchange,4,61
+Bipartite,Link Exchange,5,18
+Bipartite,Link Exchange,6,28
+Bipartite,Link Exchange,6,35
+Bipartite,Link Exchange,7,21
+Bipartite,Link Exchange,7,58
+Bipartite,Link Exchange,8,89
+Bipartite,Link Exchange,8,117
+Bipartite,Link Exchange,9,66
+Bipartite,Link Exchange,10,31
+Bipartite,Link Exchange,10,32
+Bipartite,Link Exchange,11,6
+Bipartite,Link Exchange,12,23
+Bipartite,Link Exchange,12,64
+Bipartite,Link Exchange,13,27
+Bipartite,Link Exchange,13,118
+Bipartite,Link Exchange,14,21
+Bipartite,Link Exchange,14,53
+Bipartite,Link Exchange,15,108
+Bipartite,Link Exchange,16,73
+Bipartite,Link Exchange,16,116
+Bipartite,Link Exchange,17,66
+Bipartite,Link Exchange,18,53
+Bipartite,Link Exchange,18,94
+Bipartite,Link Exchange,19,99
+Bipartite,Link Exchange,19,106
+Bipartite,Link Exchange,20,45
+Bipartite,Link Exchange,20,113
+Bipartite,Link Exchange,21,54
+Bipartite,Link Exchange,22,37
+Bipartite,Link Exchange,22,62
+Bipartite,Link Exchange,23,0
+Bipartite,Link Exchange,24,10
+Bipartite,Link Exchange,24,95
+Bipartite,Link Exchange,25,15
+Bipartite,Link Exchange,25,70
+Bipartite,Link Exchange,26,77
+Bipartite,Link Exchange,26,93
+Bipartite,Link Exchange,27,48
+Bipartite,Link Exchange,28,80
+Bipartite,Link Exchange,28,85
+Bipartite,Link Exchange,29,48
+Bipartite,Link Exchange,30,41
+Bipartite,Link Exchange,30,88
+Bipartite,Link Exchange,31,9
+Bipartite,Link Exchange,31,64
+Bipartite,Link Exchange,32,5
+Bipartite,Link Exchange,32,69
+Bipartite,Link Exchange,33,96
+Bipartite,Link Exchange,34,38
+Bipartite,Link Exchange,34,91
+Bipartite,Link Exchange,35,78
+Bipartite,Link Exchange,36,65
+Bipartite,Link Exchange,36,100
+Bipartite,Link Exchange,37,93
+Bipartite,Link Exchange,37,94
+Bipartite,Link Exchange,38,63
+Bipartite,Link Exchange,38,101
+Bipartite,Link Exchange,39,24
+Bipartite,Link Exchange,40,1
+Bipartite,Link Exchange,40,86
+Bipartite,Link Exchange,41,30
+Bipartite,Link Exchange,42,17
+Bipartite,Link Exchange,42,82
+Bipartite,Link Exchange,43,39
+Bipartite,Link Exchange,43,100
+Bipartite,Link Exchange,44,83
+Bipartite,Link Exchange,44,111
+Bipartite,Link Exchange,45,18
+Bipartite,Link Exchange,46,7
+Bipartite,Link Exchange,46,14
+Bipartite,Link Exchange,47,54
+Bipartite,Link Exchange,48,52
+Bipartite,Link Exchange,48,89
+Bipartite,Link Exchange,49,22
+Bipartite,Link Exchange,49,111
+Bipartite,Link Exchange,50,47
+Bipartite,Link Exchange,50,57
+Bipartite,Link Exchange,51,60
+Bipartite,Link Exchange,52,8
+Bipartite,Link Exchange,52,109
+Bipartite,Link Exchange,53,90
+Bipartite,Link Exchange,54,76
+Bipartite,Link Exchange,54,113
+Bipartite,Link Exchange,55,46
+Bipartite,Link Exchange,55,75
+Bipartite,Link Exchange,56,71
+Bipartite,Link Exchange,56,81
+Bipartite,Link Exchange,57,36
+Bipartite,Link Exchange,58,50
+Bipartite,Link Exchange,58,97
+Bipartite,Link Exchange,59,114
+Bipartite,Link Exchange,60,5
+Bipartite,Link Exchange,60,58
+Bipartite,Link Exchange,61,52
+Bipartite,Link Exchange,61,63
+Bipartite,Link Exchange,62,105
+Bipartite,Link Exchange,62,119
+Bipartite,Link Exchange,63,0
+Bipartite,Link Exchange,64,19
+Bipartite,Link Exchange,64,68
+Bipartite,Link Exchange,65,84
+Bipartite,Link Exchange,66,16
+Bipartite,Link Exchange,66,77
+Bipartite,Link Exchange,67,40
+Bipartite,Link Exchange,67,51
+Bipartite,Link Exchange,68,59
+Bipartite,Link Exchange,68,75
+Bipartite,Link Exchange,69,72
+Bipartite,Link Exchange,70,49
+Bipartite,Link Exchange,70,92
+Bipartite,Link Exchange,71,12
+Bipartite,Link Exchange,72,112
+Bipartite,Link Exchange,72,119
+Bipartite,Link Exchange,73,3
+Bipartite,Link Exchange,73,34
+Bipartite,Link Exchange,74,29
+Bipartite,Link Exchange,74,33
+Bipartite,Link Exchange,75,30
+Bipartite,Link Exchange,76,67
+Bipartite,Link Exchange,76,98
+Bipartite,Link Exchange,77,96
+Bipartite,Link Exchange,78,22
+Bipartite,Link Exchange,78,47
+Bipartite,Link Exchange,79,81
+Bipartite,Link Exchange,79,88
+Bipartite,Link Exchange,80,3
+Bipartite,Link Exchange,80,35
+Bipartite,Link Exchange,81,78
+Bipartite,Link Exchange,82,55
+Bipartite,Link Exchange,82,110
+Bipartite,Link Exchange,83,42
+Bipartite,Link Exchange,84,29
+Bipartite,Link Exchange,84,40
+Bipartite,Link Exchange,85,10
+Bipartite,Link Exchange,85,57
+Bipartite,Link Exchange,86,23
+Bipartite,Link Exchange,86,39
+Bipartite,Link Exchange,87,84
+Bipartite,Link Exchange,88,13
+Bipartite,Link Exchange,88,56
+Bipartite,Link Exchange,89,102
+Bipartite,Link Exchange,90,46
+Bipartite,Link Exchange,90,83
+Bipartite,Link Exchange,91,28
+Bipartite,Link Exchange,91,105
+Bipartite,Link Exchange,92,27
+Bipartite,Link Exchange,92,41
+Bipartite,Link Exchange,93,42
+Bipartite,Link Exchange,94,74
+Bipartite,Link Exchange,94,115
+Bipartite,Link Exchange,95,36
+Bipartite,Link Exchange,96,4
+Bipartite,Link Exchange,96,101
+Bipartite,Link Exchange,97,76
+Bipartite,Link Exchange,97,117
+Bipartite,Link Exchange,98,65
+Bipartite,Link Exchange,98,99
+Bipartite,Link Exchange,99,114
+Bipartite,Link Exchange,100,25
+Bipartite,Link Exchange,100,104
+Bipartite,Link Exchange,101,60
+Bipartite,Link Exchange,102,34
+Bipartite,Link Exchange,102,107
+Bipartite,Link Exchange,103,16
+Bipartite,Link Exchange,103,87
+Bipartite,Link Exchange,104,9
+Bipartite,Link Exchange,104,11
+Bipartite,Link Exchange,105,90
+Bipartite,Link Exchange,106,2
+Bipartite,Link Exchange,106,103
+Bipartite,Link Exchange,107,108
+Bipartite,Link Exchange,108,11
+Bipartite,Link Exchange,108,106
+Bipartite,Link Exchange,109,33
+Bipartite,Link Exchange,109,82
+Bipartite,Link Exchange,110,17
+Bipartite,Link Exchange,110,51
+Bipartite,Link Exchange,111,6
+Bipartite,Link Exchange,112,26
+Bipartite,Link Exchange,112,79
+Bipartite,Link Exchange,113,72
+Bipartite,Link Exchange,114,71
+Bipartite,Link Exchange,114,118
+Bipartite,Link Exchange,115,69
+Bipartite,Link Exchange,115,112
+Bipartite,Link Exchange,116,87
+Bipartite,Link Exchange,116,107
+Bipartite,Link Exchange,117,12
+Bipartite,Link Exchange,118,43
+Bipartite,Link Exchange,118,44
+Bipartite,Link Exchange,119,24
+Bipartite,Link Exchange,120,3
+Bipartite,Link Exchange,120,121
+Bipartite,Link Exchange,121,3
+Bipartite,Link Exchange,121,120
+Bipartite,Spider Trap,0,59
+Bipartite,Spider Trap,0,70
+Bipartite,Spider Trap,1,4
+Bipartite,Spider Trap,1,45
+Bipartite,Spider Trap,1,120
+Bipartite,Spider Trap,2,15
+Bipartite,Spider Trap,2,95
+Bipartite,Spider Trap,3,120
+Bipartite,Spider Trap,4,20
+Bipartite,Spider Trap,4,61
+Bipartite,Spider Trap,5,18
+Bipartite,Spider Trap,6,28
+Bipartite,Spider Trap,6,35
+Bipartite,Spider Trap,7,21
+Bipartite,Spider Trap,7,58
+Bipartite,Spider Trap,8,89
+Bipartite,Spider Trap,8,117
+Bipartite,Spider Trap,9,66
+Bipartite,Spider Trap,10,31
+Bipartite,Spider Trap,10,32
+Bipartite,Spider Trap,11,6
+Bipartite,Spider Trap,12,23
+Bipartite,Spider Trap,12,64
+Bipartite,Spider Trap,13,27
+Bipartite,Spider Trap,13,118
+Bipartite,Spider Trap,14,21
+Bipartite,Spider Trap,14,53
+Bipartite,Spider Trap,15,108
+Bipartite,Spider Trap,16,73
+Bipartite,Spider Trap,16,116
+Bipartite,Spider Trap,17,66
+Bipartite,Spider Trap,18,53
+Bipartite,Spider Trap,18,94
+Bipartite,Spider Trap,19,99
+Bipartite,Spider Trap,19,106
+Bipartite,Spider Trap,20,45
+Bipartite,Spider Trap,20,113
+Bipartite,Spider Trap,21,54
+Bipartite,Spider Trap,22,37
+Bipartite,Spider Trap,22,62
+Bipartite,Spider Trap,23,0
+Bipartite,Spider Trap,24,10
+Bipartite,Spider Trap,24,95
+Bipartite,Spider Trap,25,15
+Bipartite,Spider Trap,25,70
+Bipartite,Spider Trap,26,77
+Bipartite,Spider Trap,26,93
+Bipartite,Spider Trap,27,48
+Bipartite,Spider Trap,28,80
+Bipartite,Spider Trap,28,85
+Bipartite,Spider Trap,29,48
+Bipartite,Spider Trap,30,41
+Bipartite,Spider Trap,30,88
+Bipartite,Spider Trap,31,9
+Bipartite,Spider Trap,31,64
+Bipartite,Spider Trap,32,5
+Bipartite,Spider Trap,32,69
+Bipartite,Spider Trap,33,96
+Bipartite,Spider Trap,34,38
+Bipartite,Spider Trap,34,91
+Bipartite,Spider Trap,35,78
+Bipartite,Spider Trap,36,65
+Bipartite,Spider Trap,36,100
+Bipartite,Spider Trap,37,93
+Bipartite,Spider Trap,37,94
+Bipartite,Spider Trap,38,63
+Bipartite,Spider Trap,38,101
+Bipartite,Spider Trap,39,24
+Bipartite,Spider Trap,40,1
+Bipartite,Spider Trap,40,86
+Bipartite,Spider Trap,41,30
+Bipartite,Spider Trap,42,17
+Bipartite,Spider Trap,42,82
+Bipartite,Spider Trap,43,39
+Bipartite,Spider Trap,43,100
+Bipartite,Spider Trap,44,83
+Bipartite,Spider Trap,44,111
+Bipartite,Spider Trap,45,18
+Bipartite,Spider Trap,46,7
+Bipartite,Spider Trap,46,14
+Bipartite,Spider Trap,47,54
+Bipartite,Spider Trap,48,52
+Bipartite,Spider Trap,48,89
+Bipartite,Spider Trap,49,22
+Bipartite,Spider Trap,49,111
+Bipartite,Spider Trap,50,47
+Bipartite,Spider Trap,50,57
+Bipartite,Spider Trap,51,60
+Bipartite,Spider Trap,52,8
+Bipartite,Spider Trap,52,109
+Bipartite,Spider Trap,53,90
+Bipartite,Spider Trap,54,76
+Bipartite,Spider Trap,54,113
+Bipartite,Spider Trap,55,46
+Bipartite,Spider Trap,55,75
+Bipartite,Spider Trap,56,71
+Bipartite,Spider Trap,56,81
+Bipartite,Spider Trap,57,36
+Bipartite,Spider Trap,58,50
+Bipartite,Spider Trap,58,97
+Bipartite,Spider Trap,59,114
+Bipartite,Spider Trap,60,5
+Bipartite,Spider Trap,60,58
+Bipartite,Spider Trap,61,52
+Bipartite,Spider Trap,61,63
+Bipartite,Spider Trap,62,105
+Bipartite,Spider Trap,62,119
+Bipartite,Spider Trap,63,0
+Bipartite,Spider Trap,64,19
+Bipartite,Spider Trap,64,68
+Bipartite,Spider Trap,65,84
+Bipartite,Spider Trap,66,16
+Bipartite,Spider Trap,66,77
+Bipartite,Spider Trap,67,40
+Bipartite,Spider Trap,67,51
+Bipartite,Spider Trap,68,59
+Bipartite,Spider Trap,68,75
+Bipartite,Spider Trap,69,72
+Bipartite,Spider Trap,70,49
+Bipartite,Spider Trap,70,92
+Bipartite,Spider Trap,71,12
+Bipartite,Spider Trap,72,112
+Bipartite,Spider Trap,72,119
+Bipartite,Spider Trap,73,3
+Bipartite,Spider Trap,73,34
+Bipartite,Spider Trap,74,29
+Bipartite,Spider Trap,74,33
+Bipartite,Spider Trap,75,30
+Bipartite,Spider Trap,76,67
+Bipartite,Spider Trap,76,98
+Bipartite,Spider Trap,77,96
+Bipartite,Spider Trap,78,22
+Bipartite,Spider Trap,78,47
+Bipartite,Spider Trap,79,81
+Bipartite,Spider Trap,79,88
+Bipartite,Spider Trap,80,3
+Bipartite,Spider Trap,80,35
+Bipartite,Spider Trap,81,78
+Bipartite,Spider Trap,82,55
+Bipartite,Spider Trap,82,110
+Bipartite,Spider Trap,83,42
+Bipartite,Spider Trap,84,29
+Bipartite,Spider Trap,84,40
+Bipartite,Spider Trap,85,10
+Bipartite,Spider Trap,85,57
+Bipartite,Spider Trap,86,23
+Bipartite,Spider Trap,86,39
+Bipartite,Spider Trap,87,84
+Bipartite,Spider Trap,88,13
+Bipartite,Spider Trap,88,56
+Bipartite,Spider Trap,89,102
+Bipartite,Spider Trap,90,46
+Bipartite,Spider Trap,90,83
+Bipartite,Spider Trap,91,28
+Bipartite,Spider Trap,91,105
+Bipartite,Spider Trap,92,27
+Bipartite,Spider Trap,92,41
+Bipartite,Spider Trap,93,42
+Bipartite,Spider Trap,94,74
+Bipartite,Spider Trap,94,115
+Bipartite,Spider Trap,95,36
+Bipartite,Spider Trap,96,4
+Bipartite,Spider Trap,96,101
+Bipartite,Spider Trap,97,76
+Bipartite,Spider Trap,97,117
+Bipartite,Spider Trap,98,65
+Bipartite,Spider Trap,98,99
+Bipartite,Spider Trap,99,114
+Bipartite,Spider Trap,100,25
+Bipartite,Spider Trap,100,104
+Bipartite,Spider Trap,101,60
+Bipartite,Spider Trap,102,34
+Bipartite,Spider Trap,102,107
+Bipartite,Spider Trap,103,16
+Bipartite,Spider Trap,103,87
+Bipartite,Spider Trap,104,9
+Bipartite,Spider Trap,104,11
+Bipartite,Spider Trap,105,90
+Bipartite,Spider Trap,106,2
+Bipartite,Spider Trap,106,103
+Bipartite,Spider Trap,107,108
+Bipartite,Spider Trap,108,11
+Bipartite,Spider Trap,108,106
+Bipartite,Spider Trap,109,33
+Bipartite,Spider Trap,109,82
+Bipartite,Spider Trap,110,17
+Bipartite,Spider Trap,110,51
+Bipartite,Spider Trap,111,6
+Bipartite,Spider Trap,112,26
+Bipartite,Spider Trap,112,79
+Bipartite,Spider Trap,113,72
+Bipartite,Spider Trap,114,71
+Bipartite,Spider Trap,114,118
+Bipartite,Spider Trap,115,69
+Bipartite,Spider Trap,115,112
+Bipartite,Spider Trap,116,87
+Bipartite,Spider Trap,116,107
+Bipartite,Spider Trap,117,12
+Bipartite,Spider Trap,118,43
+Bipartite,Spider Trap,118,44
+Bipartite,Spider Trap,119,24
+Bipartite,Spider Trap,120,121
+Bipartite,Spider Trap,121,3
+Bipartite,Honeypot,0,59
+Bipartite,Honeypot,0,70
+Bipartite,Honeypot,0,120
+Bipartite,Honeypot,1,4
+Bipartite,Honeypot,1,45
+Bipartite,Honeypot,1,120
+Bipartite,Honeypot,2,15
+Bipartite,Honeypot,2,95
+Bipartite,Honeypot,2,120
+Bipartite,Honeypot,3,102
+Bipartite,Honeypot,4,20
+Bipartite,Honeypot,4,61
+Bipartite,Honeypot,5,18
+Bipartite,Honeypot,6,28
+Bipartite,Honeypot,6,35
+Bipartite,Honeypot,7,21
+Bipartite,Honeypot,7,58
+Bipartite,Honeypot,8,89
+Bipartite,Honeypot,8,117
+Bipartite,Honeypot,9,66
+Bipartite,Honeypot,10,31
+Bipartite,Honeypot,10,32
+Bipartite,Honeypot,11,6
+Bipartite,Honeypot,12,23
+Bipartite,Honeypot,12,64
+Bipartite,Honeypot,13,27
+Bipartite,Honeypot,13,118
+Bipartite,Honeypot,14,21
+Bipartite,Honeypot,14,53
+Bipartite,Honeypot,15,108
+Bipartite,Honeypot,16,73
+Bipartite,Honeypot,16,116
+Bipartite,Honeypot,17,66
+Bipartite,Honeypot,18,53
+Bipartite,Honeypot,18,94
+Bipartite,Honeypot,19,99
+Bipartite,Honeypot,19,106
+Bipartite,Honeypot,20,45
+Bipartite,Honeypot,20,113
+Bipartite,Honeypot,21,54
+Bipartite,Honeypot,22,37
+Bipartite,Honeypot,22,62
+Bipartite,Honeypot,23,0
+Bipartite,Honeypot,24,10
+Bipartite,Honeypot,24,95
+Bipartite,Honeypot,25,15
+Bipartite,Honeypot,25,70
+Bipartite,Honeypot,26,77
+Bipartite,Honeypot,26,93
+Bipartite,Honeypot,27,48
+Bipartite,Honeypot,28,80
+Bipartite,Honeypot,28,85
+Bipartite,Honeypot,29,48
+Bipartite,Honeypot,30,41
+Bipartite,Honeypot,30,88
+Bipartite,Honeypot,31,9
+Bipartite,Honeypot,31,64
+Bipartite,Honeypot,32,5
+Bipartite,Honeypot,32,69
+Bipartite,Honeypot,33,96
+Bipartite,Honeypot,34,38
+Bipartite,Honeypot,34,91
+Bipartite,Honeypot,35,78
+Bipartite,Honeypot,36,65
+Bipartite,Honeypot,36,100
+Bipartite,Honeypot,37,93
+Bipartite,Honeypot,37,94
+Bipartite,Honeypot,38,63
+Bipartite,Honeypot,38,101
+Bipartite,Honeypot,39,24
+Bipartite,Honeypot,40,1
+Bipartite,Honeypot,40,86
+Bipartite,Honeypot,41,30
+Bipartite,Honeypot,42,17
+Bipartite,Honeypot,42,82
+Bipartite,Honeypot,43,39
+Bipartite,Honeypot,43,100
+Bipartite,Honeypot,44,83
+Bipartite,Honeypot,44,111
+Bipartite,Honeypot,45,18
+Bipartite,Honeypot,46,7
+Bipartite,Honeypot,46,14
+Bipartite,Honeypot,47,54
+Bipartite,Honeypot,48,52
+Bipartite,Honeypot,48,89
+Bipartite,Honeypot,49,22
+Bipartite,Honeypot,49,111
+Bipartite,Honeypot,50,47
+Bipartite,Honeypot,50,57
+Bipartite,Honeypot,51,60
+Bipartite,Honeypot,52,8
+Bipartite,Honeypot,52,109
+Bipartite,Honeypot,53,90
+Bipartite,Honeypot,54,76
+Bipartite,Honeypot,54,113
+Bipartite,Honeypot,55,46
+Bipartite,Honeypot,55,75
+Bipartite,Honeypot,56,71
+Bipartite,Honeypot,56,81
+Bipartite,Honeypot,57,36
+Bipartite,Honeypot,58,50
+Bipartite,Honeypot,58,97
+Bipartite,Honeypot,59,114
+Bipartite,Honeypot,60,5
+Bipartite,Honeypot,60,58
+Bipartite,Honeypot,61,52
+Bipartite,Honeypot,61,63
+Bipartite,Honeypot,62,105
+Bipartite,Honeypot,62,119
+Bipartite,Honeypot,63,0
+Bipartite,Honeypot,64,19
+Bipartite,Honeypot,64,68
+Bipartite,Honeypot,65,84
+Bipartite,Honeypot,66,16
+Bipartite,Honeypot,66,77
+Bipartite,Honeypot,67,40
+Bipartite,Honeypot,67,51
+Bipartite,Honeypot,68,59
+Bipartite,Honeypot,68,75
+Bipartite,Honeypot,69,72
+Bipartite,Honeypot,70,49
+Bipartite,Honeypot,70,92
+Bipartite,Honeypot,71,12
+Bipartite,Honeypot,72,112
+Bipartite,Honeypot,72,119
+Bipartite,Honeypot,73,3
+Bipartite,Honeypot,73,34
+Bipartite,Honeypot,74,29
+Bipartite,Honeypot,74,33
+Bipartite,Honeypot,75,30
+Bipartite,Honeypot,76,67
+Bipartite,Honeypot,76,98
+Bipartite,Honeypot,77,96
+Bipartite,Honeypot,78,22
+Bipartite,Honeypot,78,47
+Bipartite,Honeypot,79,81
+Bipartite,Honeypot,79,88
+Bipartite,Honeypot,80,3
+Bipartite,Honeypot,80,35
+Bipartite,Honeypot,81,78
+Bipartite,Honeypot,82,55
+Bipartite,Honeypot,82,110
+Bipartite,Honeypot,83,42
+Bipartite,Honeypot,84,29
+Bipartite,Honeypot,84,40
+Bipartite,Honeypot,85,10
+Bipartite,Honeypot,85,57
+Bipartite,Honeypot,86,23
+Bipartite,Honeypot,86,39
+Bipartite,Honeypot,87,84
+Bipartite,Honeypot,88,13
+Bipartite,Honeypot,88,56
+Bipartite,Honeypot,89,102
+Bipartite,Honeypot,90,46
+Bipartite,Honeypot,90,83
+Bipartite,Honeypot,91,28
+Bipartite,Honeypot,91,105
+Bipartite,Honeypot,92,27
+Bipartite,Honeypot,92,41
+Bipartite,Honeypot,93,42
+Bipartite,Honeypot,94,74
+Bipartite,Honeypot,94,115
+Bipartite,Honeypot,95,36
+Bipartite,Honeypot,96,4
+Bipartite,Honeypot,96,101
+Bipartite,Honeypot,97,76
+Bipartite,Honeypot,97,117
+Bipartite,Honeypot,98,65
+Bipartite,Honeypot,98,99
+Bipartite,Honeypot,99,114
+Bipartite,Honeypot,100,25
+Bipartite,Honeypot,100,104
+Bipartite,Honeypot,101,60
+Bipartite,Honeypot,102,34
+Bipartite,Honeypot,102,107
+Bipartite,Honeypot,103,16
+Bipartite,Honeypot,103,87
+Bipartite,Honeypot,104,9
+Bipartite,Honeypot,104,11
+Bipartite,Honeypot,105,90
+Bipartite,Honeypot,106,2
+Bipartite,Honeypot,106,103
+Bipartite,Honeypot,107,108
+Bipartite,Honeypot,108,11
+Bipartite,Honeypot,108,106
+Bipartite,Honeypot,109,33
+Bipartite,Honeypot,109,82
+Bipartite,Honeypot,110,17
+Bipartite,Honeypot,110,51
+Bipartite,Honeypot,111,6
+Bipartite,Honeypot,112,26
+Bipartite,Honeypot,112,79
+Bipartite,Honeypot,113,72
+Bipartite,Honeypot,114,71
+Bipartite,Honeypot,114,118
+Bipartite,Honeypot,115,69
+Bipartite,Honeypot,115,112
+Bipartite,Honeypot,116,87
+Bipartite,Honeypot,116,107
+Bipartite,Honeypot,117,12
+Bipartite,Honeypot,118,43
+Bipartite,Honeypot,118,44
+Bipartite,Honeypot,119,24
+Bipartite,Honeypot,120,3
+Bipartite,Blog Link,0,3
+Bipartite,Blog Link,0,59
+Bipartite,Blog Link,0,70
+Bipartite,Blog Link,1,4
+Bipartite,Blog Link,1,45
+Bipartite,Blog Link,2,15
+Bipartite,Blog Link,2,95
+Bipartite,Blog Link,3,102
+Bipartite,Blog Link,4,20
+Bipartite,Blog Link,4,61
+Bipartite,Blog Link,5,18
+Bipartite,Blog Link,6,28
+Bipartite,Blog Link,6,35
+Bipartite,Blog Link,7,21
+Bipartite,Blog Link,7,58
+Bipartite,Blog Link,8,89
+Bipartite,Blog Link,8,117
+Bipartite,Blog Link,9,66
+Bipartite,Blog Link,10,31
+Bipartite,Blog Link,10,32
+Bipartite,Blog Link,11,6
+Bipartite,Blog Link,12,23
+Bipartite,Blog Link,12,64
+Bipartite,Blog Link,13,27
+Bipartite,Blog Link,13,118
+Bipartite,Blog Link,14,21
+Bipartite,Blog Link,14,53
+Bipartite,Blog Link,15,108
+Bipartite,Blog Link,16,73
+Bipartite,Blog Link,16,116
+Bipartite,Blog Link,17,66
+Bipartite,Blog Link,18,53
+Bipartite,Blog Link,18,94
+Bipartite,Blog Link,19,99
+Bipartite,Blog Link,19,106
+Bipartite,Blog Link,20,45
+Bipartite,Blog Link,20,113
+Bipartite,Blog Link,21,54
+Bipartite,Blog Link,22,37
+Bipartite,Blog Link,22,62
+Bipartite,Blog Link,23,0
+Bipartite,Blog Link,24,10
+Bipartite,Blog Link,24,95
+Bipartite,Blog Link,25,15
+Bipartite,Blog Link,25,70
+Bipartite,Blog Link,26,77
+Bipartite,Blog Link,26,93
+Bipartite,Blog Link,27,48
+Bipartite,Blog Link,28,80
+Bipartite,Blog Link,28,85
+Bipartite,Blog Link,29,48
+Bipartite,Blog Link,30,41
+Bipartite,Blog Link,30,88
+Bipartite,Blog Link,31,9
+Bipartite,Blog Link,31,64
+Bipartite,Blog Link,32,5
+Bipartite,Blog Link,32,69
+Bipartite,Blog Link,33,96
+Bipartite,Blog Link,34,38
+Bipartite,Blog Link,34,91
+Bipartite,Blog Link,35,78
+Bipartite,Blog Link,36,65
+Bipartite,Blog Link,36,100
+Bipartite,Blog Link,37,93
+Bipartite,Blog Link,37,94
+Bipartite,Blog Link,38,63
+Bipartite,Blog Link,38,101
+Bipartite,Blog Link,39,24
+Bipartite,Blog Link,40,1
+Bipartite,Blog Link,40,86
+Bipartite,Blog Link,41,30
+Bipartite,Blog Link,42,17
+Bipartite,Blog Link,42,82
+Bipartite,Blog Link,43,39
+Bipartite,Blog Link,43,100
+Bipartite,Blog Link,44,83
+Bipartite,Blog Link,44,111
+Bipartite,Blog Link,45,18
+Bipartite,Blog Link,46,7
+Bipartite,Blog Link,46,14
+Bipartite,Blog Link,47,54
+Bipartite,Blog Link,48,52
+Bipartite,Blog Link,48,89
+Bipartite,Blog Link,49,22
+Bipartite,Blog Link,49,111
+Bipartite,Blog Link,50,47
+Bipartite,Blog Link,50,57
+Bipartite,Blog Link,51,60
+Bipartite,Blog Link,52,8
+Bipartite,Blog Link,52,109
+Bipartite,Blog Link,53,90
+Bipartite,Blog Link,54,76
+Bipartite,Blog Link,54,113
+Bipartite,Blog Link,55,46
+Bipartite,Blog Link,55,75
+Bipartite,Blog Link,56,71
+Bipartite,Blog Link,56,81
+Bipartite,Blog Link,57,36
+Bipartite,Blog Link,58,50
+Bipartite,Blog Link,58,97
+Bipartite,Blog Link,59,114
+Bipartite,Blog Link,60,5
+Bipartite,Blog Link,60,58
+Bipartite,Blog Link,61,52
+Bipartite,Blog Link,61,63
+Bipartite,Blog Link,62,105
+Bipartite,Blog Link,62,119
+Bipartite,Blog Link,63,0
+Bipartite,Blog Link,64,19
+Bipartite,Blog Link,64,68
+Bipartite,Blog Link,65,84
+Bipartite,Blog Link,66,16
+Bipartite,Blog Link,66,77
+Bipartite,Blog Link,67,40
+Bipartite,Blog Link,67,51
+Bipartite,Blog Link,68,59
+Bipartite,Blog Link,68,75
+Bipartite,Blog Link,69,72
+Bipartite,Blog Link,70,49
+Bipartite,Blog Link,70,92
+Bipartite,Blog Link,71,12
+Bipartite,Blog Link,72,112
+Bipartite,Blog Link,72,119
+Bipartite,Blog Link,73,3
+Bipartite,Blog Link,73,34
+Bipartite,Blog Link,74,29
+Bipartite,Blog Link,74,33
+Bipartite,Blog Link,75,30
+Bipartite,Blog Link,76,67
+Bipartite,Blog Link,76,98
+Bipartite,Blog Link,77,96
+Bipartite,Blog Link,78,22
+Bipartite,Blog Link,78,47
+Bipartite,Blog Link,79,81
+Bipartite,Blog Link,79,88
+Bipartite,Blog Link,80,3
+Bipartite,Blog Link,80,35
+Bipartite,Blog Link,81,78
+Bipartite,Blog Link,82,55
+Bipartite,Blog Link,82,110
+Bipartite,Blog Link,83,42
+Bipartite,Blog Link,84,29
+Bipartite,Blog Link,84,40
+Bipartite,Blog Link,85,10
+Bipartite,Blog Link,85,57
+Bipartite,Blog Link,86,23
+Bipartite,Blog Link,86,39
+Bipartite,Blog Link,87,84
+Bipartite,Blog Link,88,13
+Bipartite,Blog Link,88,56
+Bipartite,Blog Link,89,102
+Bipartite,Blog Link,90,46
+Bipartite,Blog Link,90,83
+Bipartite,Blog Link,91,28
+Bipartite,Blog Link,91,105
+Bipartite,Blog Link,92,27
+Bipartite,Blog Link,92,41
+Bipartite,Blog Link,93,42
+Bipartite,Blog Link,94,74
+Bipartite,Blog Link,94,115
+Bipartite,Blog Link,95,36
+Bipartite,Blog Link,96,4
+Bipartite,Blog Link,96,101
+Bipartite,Blog Link,97,76
+Bipartite,Blog Link,97,117
+Bipartite,Blog Link,98,65
+Bipartite,Blog Link,98,99
+Bipartite,Blog Link,99,114
+Bipartite,Blog Link,100,25
+Bipartite,Blog Link,100,104
+Bipartite,Blog Link,101,60
+Bipartite,Blog Link,102,34
+Bipartite,Blog Link,102,107
+Bipartite,Blog Link,103,16
+Bipartite,Blog Link,103,87
+Bipartite,Blog Link,104,9
+Bipartite,Blog Link,104,11
+Bipartite,Blog Link,105,90
+Bipartite,Blog Link,106,2
+Bipartite,Blog Link,106,103
+Bipartite,Blog Link,107,108
+Bipartite,Blog Link,108,11
+Bipartite,Blog Link,108,106
+Bipartite,Blog Link,109,33
+Bipartite,Blog Link,109,82
+Bipartite,Blog Link,110,17
+Bipartite,Blog Link,110,51
+Bipartite,Blog Link,111,6
+Bipartite,Blog Link,112,26
+Bipartite,Blog Link,112,79
+Bipartite,Blog Link,113,72
+Bipartite,Blog Link,114,71
+Bipartite,Blog Link,114,118
+Bipartite,Blog Link,115,69
+Bipartite,Blog Link,115,112
+Bipartite,Blog Link,116,87
+Bipartite,Blog Link,116,107
+Bipartite,Blog Link,117,12
+Bipartite,Blog Link,118,43
+Bipartite,Blog Link,118,44
+Bipartite,Blog Link,119,24
+Bipartite,Expired Domain,0,59
+Bipartite,Expired Domain,0,70
+Bipartite,Expired Domain,1,4
+Bipartite,Expired Domain,1,45
+Bipartite,Expired Domain,2,3
+Bipartite,Expired Domain,3,102
+Bipartite,Expired Domain,4,20
+Bipartite,Expired Domain,4,61
+Bipartite,Expired Domain,5,18
+Bipartite,Expired Domain,6,28
+Bipartite,Expired Domain,6,35
+Bipartite,Expired Domain,7,21
+Bipartite,Expired Domain,7,58
+Bipartite,Expired Domain,8,89
+Bipartite,Expired Domain,8,117
+Bipartite,Expired Domain,9,66
+Bipartite,Expired Domain,10,31
+Bipartite,Expired Domain,10,32
+Bipartite,Expired Domain,11,6
+Bipartite,Expired Domain,12,23
+Bipartite,Expired Domain,12,64
+Bipartite,Expired Domain,13,27
+Bipartite,Expired Domain,13,118
+Bipartite,Expired Domain,14,21
+Bipartite,Expired Domain,14,53
+Bipartite,Expired Domain,15,108
+Bipartite,Expired Domain,16,73
+Bipartite,Expired Domain,16,116
+Bipartite,Expired Domain,17,66
+Bipartite,Expired Domain,18,53
+Bipartite,Expired Domain,18,94
+Bipartite,Expired Domain,19,99
+Bipartite,Expired Domain,19,106
+Bipartite,Expired Domain,20,45
+Bipartite,Expired Domain,20,113
+Bipartite,Expired Domain,21,54
+Bipartite,Expired Domain,22,37
+Bipartite,Expired Domain,22,62
+Bipartite,Expired Domain,23,0
+Bipartite,Expired Domain,24,10
+Bipartite,Expired Domain,24,95
+Bipartite,Expired Domain,25,15
+Bipartite,Expired Domain,25,70
+Bipartite,Expired Domain,26,77
+Bipartite,Expired Domain,26,93
+Bipartite,Expired Domain,27,48
+Bipartite,Expired Domain,28,80
+Bipartite,Expired Domain,28,85
+Bipartite,Expired Domain,29,48
+Bipartite,Expired Domain,30,41
+Bipartite,Expired Domain,30,88
+Bipartite,Expired Domain,31,9
+Bipartite,Expired Domain,31,64
+Bipartite,Expired Domain,32,5
+Bipartite,Expired Domain,32,69
+Bipartite,Expired Domain,33,96
+Bipartite,Expired Domain,34,38
+Bipartite,Expired Domain,34,91
+Bipartite,Expired Domain,35,78
+Bipartite,Expired Domain,36,65
+Bipartite,Expired Domain,36,100
+Bipartite,Expired Domain,37,93
+Bipartite,Expired Domain,37,94
+Bipartite,Expired Domain,38,63
+Bipartite,Expired Domain,38,101
+Bipartite,Expired Domain,39,24
+Bipartite,Expired Domain,40,1
+Bipartite,Expired Domain,40,86
+Bipartite,Expired Domain,41,30
+Bipartite,Expired Domain,42,17
+Bipartite,Expired Domain,42,82
+Bipartite,Expired Domain,43,39
+Bipartite,Expired Domain,43,100
+Bipartite,Expired Domain,44,83
+Bipartite,Expired Domain,44,111
+Bipartite,Expired Domain,45,18
+Bipartite,Expired Domain,46,7
+Bipartite,Expired Domain,46,14
+Bipartite,Expired Domain,47,54
+Bipartite,Expired Domain,48,52
+Bipartite,Expired Domain,48,89
+Bipartite,Expired Domain,49,22
+Bipartite,Expired Domain,49,111
+Bipartite,Expired Domain,50,47
+Bipartite,Expired Domain,50,57
+Bipartite,Expired Domain,51,60
+Bipartite,Expired Domain,52,8
+Bipartite,Expired Domain,52,109
+Bipartite,Expired Domain,53,90
+Bipartite,Expired Domain,54,76
+Bipartite,Expired Domain,54,113
+Bipartite,Expired Domain,55,46
+Bipartite,Expired Domain,55,75
+Bipartite,Expired Domain,56,71
+Bipartite,Expired Domain,56,81
+Bipartite,Expired Domain,57,36
+Bipartite,Expired Domain,58,50
+Bipartite,Expired Domain,58,97
+Bipartite,Expired Domain,59,114
+Bipartite,Expired Domain,60,5
+Bipartite,Expired Domain,60,58
+Bipartite,Expired Domain,61,52
+Bipartite,Expired Domain,61,63
+Bipartite,Expired Domain,62,105
+Bipartite,Expired Domain,62,119
+Bipartite,Expired Domain,63,0
+Bipartite,Expired Domain,64,19
+Bipartite,Expired Domain,64,68
+Bipartite,Expired Domain,65,84
+Bipartite,Expired Domain,66,16
+Bipartite,Expired Domain,66,77
+Bipartite,Expired Domain,67,40
+Bipartite,Expired Domain,67,51
+Bipartite,Expired Domain,68,59
+Bipartite,Expired Domain,68,75
+Bipartite,Expired Domain,69,72
+Bipartite,Expired Domain,70,49
+Bipartite,Expired Domain,70,92
+Bipartite,Expired Domain,71,12
+Bipartite,Expired Domain,72,112
+Bipartite,Expired Domain,72,119
+Bipartite,Expired Domain,73,3
+Bipartite,Expired Domain,73,34
+Bipartite,Expired Domain,74,29
+Bipartite,Expired Domain,74,33
+Bipartite,Expired Domain,75,30
+Bipartite,Expired Domain,76,67
+Bipartite,Expired Domain,76,98
+Bipartite,Expired Domain,77,96
+Bipartite,Expired Domain,78,22
+Bipartite,Expired Domain,78,47
+Bipartite,Expired Domain,79,81
+Bipartite,Expired Domain,79,88
+Bipartite,Expired Domain,80,3
+Bipartite,Expired Domain,80,35
+Bipartite,Expired Domain,81,78
+Bipartite,Expired Domain,82,55
+Bipartite,Expired Domain,82,110
+Bipartite,Expired Domain,83,42
+Bipartite,Expired Domain,84,29
+Bipartite,Expired Domain,84,40
+Bipartite,Expired Domain,85,10
+Bipartite,Expired Domain,85,57
+Bipartite,Expired Domain,86,23
+Bipartite,Expired Domain,86,39
+Bipartite,Expired Domain,87,84
+Bipartite,Expired Domain,88,13
+Bipartite,Expired Domain,88,56
+Bipartite,Expired Domain,89,102
+Bipartite,Expired Domain,90,46
+Bipartite,Expired Domain,90,83
+Bipartite,Expired Domain,91,28
+Bipartite,Expired Domain,91,105
+Bipartite,Expired Domain,92,27
+Bipartite,Expired Domain,92,41
+Bipartite,Expired Domain,93,42
+Bipartite,Expired Domain,94,74
+Bipartite,Expired Domain,94,115
+Bipartite,Expired Domain,95,36
+Bipartite,Expired Domain,96,4
+Bipartite,Expired Domain,96,101
+Bipartite,Expired Domain,97,76
+Bipartite,Expired Domain,97,117
+Bipartite,Expired Domain,98,65
+Bipartite,Expired Domain,98,99
+Bipartite,Expired Domain,99,114
+Bipartite,Expired Domain,100,25
+Bipartite,Expired Domain,100,104
+Bipartite,Expired Domain,101,60
+Bipartite,Expired Domain,102,34
+Bipartite,Expired Domain,102,107
+Bipartite,Expired Domain,103,16
+Bipartite,Expired Domain,103,87
+Bipartite,Expired Domain,104,9
+Bipartite,Expired Domain,104,11
+Bipartite,Expired Domain,105,90
+Bipartite,Expired Domain,106,2
+Bipartite,Expired Domain,106,103
+Bipartite,Expired Domain,107,108
+Bipartite,Expired Domain,108,11
+Bipartite,Expired Domain,108,106
+Bipartite,Expired Domain,109,33
+Bipartite,Expired Domain,109,82
+Bipartite,Expired Domain,110,17
+Bipartite,Expired Domain,110,51
+Bipartite,Expired Domain,111,6
+Bipartite,Expired Domain,112,26
+Bipartite,Expired Domain,112,79
+Bipartite,Expired Domain,113,72
+Bipartite,Expired Domain,114,71
+Bipartite,Expired Domain,114,118
+Bipartite,Expired Domain,115,69
+Bipartite,Expired Domain,115,112
+Bipartite,Expired Domain,116,87
+Bipartite,Expired Domain,116,107
+Bipartite,Expired Domain,117,12
+Bipartite,Expired Domain,118,43
+Bipartite,Expired Domain,118,44
+Bipartite,Expired Domain,119,24

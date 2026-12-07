@@ -1,0 +1,625 @@
+baseline,strategy,source,target
+Original,Base,0,2
+Original,Base,0,5
+Original,Base,0,7
+Original,Base,1,0
+Original,Base,1,8
+Original,Base,2,4
+Original,Base,2,9
+Original,Base,3,6
+Original,Base,4,0
+Original,Base,5,0
+Original,Base,6,1
+Original,Base,6,8
+Original,Base,6,11
+Original,Base,7,2
+Original,Base,7,6
+Original,Base,8,3
+Original,Base,8,10
+Original,Base,9,0
+Original,Base,10,6
+Original,Base,11,6
+Original,Link Farm,0,2
+Original,Link Farm,0,5
+Original,Link Farm,0,7
+Original,Link Farm,1,0
+Original,Link Farm,1,8
+Original,Link Farm,2,4
+Original,Link Farm,2,9
+Original,Link Farm,3,6
+Original,Link Farm,4,0
+Original,Link Farm,5,0
+Original,Link Farm,6,1
+Original,Link Farm,6,8
+Original,Link Farm,6,11
+Original,Link Farm,7,2
+Original,Link Farm,7,6
+Original,Link Farm,8,3
+Original,Link Farm,8,10
+Original,Link Farm,9,0
+Original,Link Farm,10,6
+Original,Link Farm,11,6
+Original,Link Farm,12,3
+Original,Link Farm,13,3
+Original,Link Farm,14,3
+Original,Link Exchange,0,2
+Original,Link Exchange,0,5
+Original,Link Exchange,0,7
+Original,Link Exchange,0,12
+Original,Link Exchange,1,0
+Original,Link Exchange,1,8
+Original,Link Exchange,1,13
+Original,Link Exchange,2,4
+Original,Link Exchange,2,9
+Original,Link Exchange,3,6
+Original,Link Exchange,4,0
+Original,Link Exchange,5,0
+Original,Link Exchange,6,1
+Original,Link Exchange,6,8
+Original,Link Exchange,6,11
+Original,Link Exchange,7,2
+Original,Link Exchange,7,6
+Original,Link Exchange,8,3
+Original,Link Exchange,8,10
+Original,Link Exchange,9,0
+Original,Link Exchange,10,6
+Original,Link Exchange,11,6
+Original,Link Exchange,12,3
+Original,Link Exchange,12,13
+Original,Link Exchange,13,3
+Original,Link Exchange,13,12
+Original,Spider Trap,0,2
+Original,Spider Trap,0,5
+Original,Spider Trap,0,7
+Original,Spider Trap,1,0
+Original,Spider Trap,1,8
+Original,Spider Trap,1,12
+Original,Spider Trap,2,4
+Original,Spider Trap,2,9
+Original,Spider Trap,3,12
+Original,Spider Trap,4,0
+Original,Spider Trap,5,0
+Original,Spider Trap,6,1
+Original,Spider Trap,6,8
+Original,Spider Trap,6,11
+Original,Spider Trap,7,2
+Original,Spider Trap,7,6
+Original,Spider Trap,8,3
+Original,Spider Trap,8,10
+Original,Spider Trap,9,0
+Original,Spider Trap,10,6
+Original,Spider Trap,11,6
+Original,Spider Trap,12,13
+Original,Spider Trap,13,3
+Original,Honeypot,0,2
+Original,Honeypot,0,5
+Original,Honeypot,0,7
+Original,Honeypot,0,12
+Original,Honeypot,1,0
+Original,Honeypot,1,8
+Original,Honeypot,1,12
+Original,Honeypot,2,4
+Original,Honeypot,2,9
+Original,Honeypot,2,12
+Original,Honeypot,3,6
+Original,Honeypot,4,0
+Original,Honeypot,5,0
+Original,Honeypot,6,1
+Original,Honeypot,6,8
+Original,Honeypot,6,11
+Original,Honeypot,7,2
+Original,Honeypot,7,6
+Original,Honeypot,8,3
+Original,Honeypot,8,10
+Original,Honeypot,9,0
+Original,Honeypot,10,6
+Original,Honeypot,11,6
+Original,Honeypot,12,3
+Original,Blog Link,0,2
+Original,Blog Link,0,3
+Original,Blog Link,0,5
+Original,Blog Link,0,7
+Original,Blog Link,1,0
+Original,Blog Link,1,8
+Original,Blog Link,2,4
+Original,Blog Link,2,9
+Original,Blog Link,3,6
+Original,Blog Link,4,0
+Original,Blog Link,5,0
+Original,Blog Link,6,1
+Original,Blog Link,6,8
+Original,Blog Link,6,11
+Original,Blog Link,7,2
+Original,Blog Link,7,6
+Original,Blog Link,8,3
+Original,Blog Link,8,10
+Original,Blog Link,9,0
+Original,Blog Link,10,6
+Original,Blog Link,11,6
+Original,Expired Domain,0,2
+Original,Expired Domain,0,5
+Original,Expired Domain,0,7
+Original,Expired Domain,1,0
+Original,Expired Domain,1,8
+Original,Expired Domain,2,3
+Original,Expired Domain,3,6
+Original,Expired Domain,4,0
+Original,Expired Domain,5,0
+Original,Expired Domain,6,1
+Original,Expired Domain,6,8
+Original,Expired Domain,6,11
+Original,Expired Domain,7,2
+Original,Expired Domain,7,6
+Original,Expired Domain,8,3
+Original,Expired Domain,8,10
+Original,Expired Domain,9,0
+Original,Expired Domain,10,6
+Original,Expired Domain,11,6
+Distributed,Base,0,1
+Distributed,Base,0,8
+Distributed,Base,1,4
+Distributed,Base,1,8
+Distributed,Base,2,3
+Distributed,Base,2,11
+Distributed,Base,3,4
+Distributed,Base,4,5
+Distributed,Base,4,6
+Distributed,Base,5,0
+Distributed,Base,6,2
+Distributed,Base,6,7
+Distributed,Base,7,2
+Distributed,Base,7,10
+Distributed,Base,8,5
+Distributed,Base,8,9
+Distributed,Base,9,10
+Distributed,Base,10,0
+Distributed,Base,10,11
+Distributed,Base,11,6
+Distributed,Link Farm,0,1
+Distributed,Link Farm,0,8
+Distributed,Link Farm,1,4
+Distributed,Link Farm,1,8
+Distributed,Link Farm,2,3
+Distributed,Link Farm,2,11
+Distributed,Link Farm,3,4
+Distributed,Link Farm,4,5
+Distributed,Link Farm,4,6
+Distributed,Link Farm,5,0
+Distributed,Link Farm,6,2
+Distributed,Link Farm,6,7
+Distributed,Link Farm,7,2
+Distributed,Link Farm,7,10
+Distributed,Link Farm,8,5
+Distributed,Link Farm,8,9
+Distributed,Link Farm,9,10
+Distributed,Link Farm,10,0
+Distributed,Link Farm,10,11
+Distributed,Link Farm,11,6
+Distributed,Link Farm,12,3
+Distributed,Link Farm,13,3
+Distributed,Link Farm,14,3
+Distributed,Link Exchange,0,1
+Distributed,Link Exchange,0,8
+Distributed,Link Exchange,0,12
+Distributed,Link Exchange,1,4
+Distributed,Link Exchange,1,8
+Distributed,Link Exchange,1,13
+Distributed,Link Exchange,2,3
+Distributed,Link Exchange,2,11
+Distributed,Link Exchange,3,4
+Distributed,Link Exchange,4,5
+Distributed,Link Exchange,4,6
+Distributed,Link Exchange,5,0
+Distributed,Link Exchange,6,2
+Distributed,Link Exchange,6,7
+Distributed,Link Exchange,7,2
+Distributed,Link Exchange,7,10
+Distributed,Link Exchange,8,5
+Distributed,Link Exchange,8,9
+Distributed,Link Exchange,9,10
+Distributed,Link Exchange,10,0
+Distributed,Link Exchange,10,11
+Distributed,Link Exchange,11,6
+Distributed,Link Exchange,12,3
+Distributed,Link Exchange,12,13
+Distributed,Link Exchange,13,3
+Distributed,Link Exchange,13,12
+Distributed,Spider Trap,0,1
+Distributed,Spider Trap,0,8
+Distributed,Spider Trap,1,4
+Distributed,Spider Trap,1,8
+Distributed,Spider Trap,1,12
+Distributed,Spider Trap,2,3
+Distributed,Spider Trap,2,11
+Distributed,Spider Trap,3,12
+Distributed,Spider Trap,4,5
+Distributed,Spider Trap,4,6
+Distributed,Spider Trap,5,0
+Distributed,Spider Trap,6,2
+Distributed,Spider Trap,6,7
+Distributed,Spider Trap,7,2
+Distributed,Spider Trap,7,10
+Distributed,Spider Trap,8,5
+Distributed,Spider Trap,8,9
+Distributed,Spider Trap,9,10
+Distributed,Spider Trap,10,0
+Distributed,Spider Trap,10,11
+Distributed,Spider Trap,11,6
+Distributed,Spider Trap,12,13
+Distributed,Spider Trap,13,3
+Distributed,Honeypot,0,1
+Distributed,Honeypot,0,8
+Distributed,Honeypot,0,12
+Distributed,Honeypot,1,4
+Distributed,Honeypot,1,8
+Distributed,Honeypot,1,12
+Distributed,Honeypot,2,3
+Distributed,Honeypot,2,11
+Distributed,Honeypot,2,12
+Distributed,Honeypot,3,4
+Distributed,Honeypot,4,5
+Distributed,Honeypot,4,6
+Distributed,Honeypot,5,0
+Distributed,Honeypot,6,2
+Distributed,Honeypot,6,7
+Distributed,Honeypot,7,2
+Distributed,Honeypot,7,10
+Distributed,Honeypot,8,5
+Distributed,Honeypot,8,9
+Distributed,Honeypot,9,10
+Distributed,Honeypot,10,0
+Distributed,Honeypot,10,11
+Distributed,Honeypot,11,6
+Distributed,Honeypot,12,3
+Distributed,Blog Link,0,1
+Distributed,Blog Link,0,3
+Distributed,Blog Link,0,8
+Distributed,Blog Link,1,4
+Distributed,Blog Link,1,8
+Distributed,Blog Link,2,3
+Distributed,Blog Link,2,11
+Distributed,Blog Link,3,4
+Distributed,Blog Link,4,5
+Distributed,Blog Link,4,6
+Distributed,Blog Link,5,0
+Distributed,Blog Link,6,2
+Distributed,Blog Link,6,7
+Distributed,Blog Link,7,2
+Distributed,Blog Link,7,10
+Distributed,Blog Link,8,5
+Distributed,Blog Link,8,9
+Distributed,Blog Link,9,10
+Distributed,Blog Link,10,0
+Distributed,Blog Link,10,11
+Distributed,Blog Link,11,6
+Distributed,Expired Domain,0,1
+Distributed,Expired Domain,0,8
+Distributed,Expired Domain,1,4
+Distributed,Expired Domain,1,8
+Distributed,Expired Domain,2,3
+Distributed,Expired Domain,3,4
+Distributed,Expired Domain,4,5
+Distributed,Expired Domain,4,6
+Distributed,Expired Domain,5,0
+Distributed,Expired Domain,6,2
+Distributed,Expired Domain,6,7
+Distributed,Expired Domain,7,2
+Distributed,Expired Domain,7,10
+Distributed,Expired Domain,8,5
+Distributed,Expired Domain,8,9
+Distributed,Expired Domain,9,10
+Distributed,Expired Domain,10,0
+Distributed,Expired Domain,10,11
+Distributed,Expired Domain,11,6
+Community,Base,0,1
+Community,Base,0,2
+Community,Base,1,8
+Community,Base,2,3
+Community,Base,2,6
+Community,Base,3,4
+Community,Base,4,5
+Community,Base,4,9
+Community,Base,5,6
+Community,Base,5,9
+Community,Base,6,7
+Community,Base,6,8
+Community,Base,7,2
+Community,Base,8,0
+Community,Base,8,9
+Community,Base,9,10
+Community,Base,10,3
+Community,Base,10,11
+Community,Base,11,0
+Community,Base,11,3
+Community,Link Farm,0,1
+Community,Link Farm,0,2
+Community,Link Farm,1,8
+Community,Link Farm,2,3
+Community,Link Farm,2,6
+Community,Link Farm,3,4
+Community,Link Farm,4,5
+Community,Link Farm,4,9
+Community,Link Farm,5,6
+Community,Link Farm,5,9
+Community,Link Farm,6,7
+Community,Link Farm,6,8
+Community,Link Farm,7,2
+Community,Link Farm,8,0
+Community,Link Farm,8,9
+Community,Link Farm,9,10
+Community,Link Farm,10,3
+Community,Link Farm,10,11
+Community,Link Farm,11,0
+Community,Link Farm,11,3
+Community,Link Farm,12,3
+Community,Link Farm,13,3
+Community,Link Farm,14,3
+Community,Link Exchange,0,1
+Community,Link Exchange,0,2
+Community,Link Exchange,0,12
+Community,Link Exchange,1,8
+Community,Link Exchange,1,13
+Community,Link Exchange,2,3
+Community,Link Exchange,2,6
+Community,Link Exchange,3,4
+Community,Link Exchange,4,5
+Community,Link Exchange,4,9
+Community,Link Exchange,5,6
+Community,Link Exchange,5,9
+Community,Link Exchange,6,7
+Community,Link Exchange,6,8
+Community,Link Exchange,7,2
+Community,Link Exchange,8,0
+Community,Link Exchange,8,9
+Community,Link Exchange,9,10
+Community,Link Exchange,10,3
+Community,Link Exchange,10,11
+Community,Link Exchange,11,0
+Community,Link Exchange,11,3
+Community,Link Exchange,12,3
+Community,Link Exchange,12,13
+Community,Link Exchange,13,3
+Community,Link Exchange,13,12
+Community,Spider Trap,0,1
+Community,Spider Trap,0,2
+Community,Spider Trap,1,8
+Community,Spider Trap,1,12
+Community,Spider Trap,2,3
+Community,Spider Trap,2,6
+Community,Spider Trap,3,12
+Community,Spider Trap,4,5
+Community,Spider Trap,4,9
+Community,Spider Trap,5,6
+Community,Spider Trap,5,9
+Community,Spider Trap,6,7
+Community,Spider Trap,6,8
+Community,Spider Trap,7,2
+Community,Spider Trap,8,0
+Community,Spider Trap,8,9
+Community,Spider Trap,9,10
+Community,Spider Trap,10,3
+Community,Spider Trap,10,11
+Community,Spider Trap,11,0
+Community,Spider Trap,11,3
+Community,Spider Trap,12,13
+Community,Spider Trap,13,3
+Community,Honeypot,0,1
+Community,Honeypot,0,2
+Community,Honeypot,0,12
+Community,Honeypot,1,8
+Community,Honeypot,1,12
+Community,Honeypot,2,3
+Community,Honeypot,2,6
+Community,Honeypot,2,12
+Community,Honeypot,3,4
+Community,Honeypot,4,5
+Community,Honeypot,4,9
+Community,Honeypot,5,6
+Community,Honeypot,5,9
+Community,Honeypot,6,7
+Community,Honeypot,6,8
+Community,Honeypot,7,2
+Community,Honeypot,8,0
+Community,Honeypot,8,9
+Community,Honeypot,9,10
+Community,Honeypot,10,3
+Community,Honeypot,10,11
+Community,Honeypot,11,0
+Community,Honeypot,11,3
+Community,Honeypot,12,3
+Community,Blog Link,0,1
+Community,Blog Link,0,2
+Community,Blog Link,0,3
+Community,Blog Link,1,8
+Community,Blog Link,2,3
+Community,Blog Link,2,6
+Community,Blog Link,3,4
+Community,Blog Link,4,5
+Community,Blog Link,4,9
+Community,Blog Link,5,6
+Community,Blog Link,5,9
+Community,Blog Link,6,7
+Community,Blog Link,6,8
+Community,Blog Link,7,2
+Community,Blog Link,8,0
+Community,Blog Link,8,9
+Community,Blog Link,9,10
+Community,Blog Link,10,3
+Community,Blog Link,10,11
+Community,Blog Link,11,0
+Community,Blog Link,11,3
+Community,Expired Domain,0,1
+Community,Expired Domain,0,2
+Community,Expired Domain,1,8
+Community,Expired Domain,2,3
+Community,Expired Domain,3,4
+Community,Expired Domain,4,5
+Community,Expired Domain,4,9
+Community,Expired Domain,5,6
+Community,Expired Domain,5,9
+Community,Expired Domain,6,7
+Community,Expired Domain,6,8
+Community,Expired Domain,7,2
+Community,Expired Domain,8,0
+Community,Expired Domain,8,9
+Community,Expired Domain,9,10
+Community,Expired Domain,10,3
+Community,Expired Domain,10,11
+Community,Expired Domain,11,0
+Community,Expired Domain,11,3
+Bipartite,Base,0,5
+Bipartite,Base,0,10
+Bipartite,Base,1,3
+Bipartite,Base,1,10
+Bipartite,Base,2,5
+Bipartite,Base,2,9
+Bipartite,Base,3,0
+Bipartite,Base,4,2
+Bipartite,Base,4,7
+Bipartite,Base,5,6
+Bipartite,Base,6,4
+Bipartite,Base,6,11
+Bipartite,Base,7,4
+Bipartite,Base,7,9
+Bipartite,Base,8,3
+Bipartite,Base,8,11
+Bipartite,Base,9,6
+Bipartite,Base,10,1
+Bipartite,Base,10,8
+Bipartite,Base,11,0
+Bipartite,Link Farm,0,5
+Bipartite,Link Farm,0,10
+Bipartite,Link Farm,1,3
+Bipartite,Link Farm,1,10
+Bipartite,Link Farm,2,5
+Bipartite,Link Farm,2,9
+Bipartite,Link Farm,3,0
+Bipartite,Link Farm,4,2
+Bipartite,Link Farm,4,7
+Bipartite,Link Farm,5,6
+Bipartite,Link Farm,6,4
+Bipartite,Link Farm,6,11
+Bipartite,Link Farm,7,4
+Bipartite,Link Farm,7,9
+Bipartite,Link Farm,8,3
+Bipartite,Link Farm,8,11
+Bipartite,Link Farm,9,6
+Bipartite,Link Farm,10,1
+Bipartite,Link Farm,10,8
+Bipartite,Link Farm,11,0
+Bipartite,Link Farm,12,3
+Bipartite,Link Farm,13,3
+Bipartite,Link Farm,14,3
+Bipartite,Link Exchange,0,5
+Bipartite,Link Exchange,0,10
+Bipartite,Link Exchange,0,12
+Bipartite,Link Exchange,1,3
+Bipartite,Link Exchange,1,10
+Bipartite,Link Exchange,1,13
+Bipartite,Link Exchange,2,5
+Bipartite,Link Exchange,2,9
+Bipartite,Link Exchange,3,0
+Bipartite,Link Exchange,4,2
+Bipartite,Link Exchange,4,7
+Bipartite,Link Exchange,5,6
+Bipartite,Link Exchange,6,4
+Bipartite,Link Exchange,6,11
+Bipartite,Link Exchange,7,4
+Bipartite,Link Exchange,7,9
+Bipartite,Link Exchange,8,3
+Bipartite,Link Exchange,8,11
+Bipartite,Link Exchange,9,6
+Bipartite,Link Exchange,10,1
+Bipartite,Link Exchange,10,8
+Bipartite,Link Exchange,11,0
+Bipartite,Link Exchange,12,3
+Bipartite,Link Exchange,12,13
+Bipartite,Link Exchange,13,3
+Bipartite,Link Exchange,13,12
+Bipartite,Spider Trap,0,5
+Bipartite,Spider Trap,0,10
+Bipartite,Spider Trap,1,3
+Bipartite,Spider Trap,1,10
+Bipartite,Spider Trap,1,12
+Bipartite,Spider Trap,2,5
+Bipartite,Spider Trap,2,9
+Bipartite,Spider Trap,3,12
+Bipartite,Spider Trap,4,2
+Bipartite,Spider Trap,4,7
+Bipartite,Spider Trap,5,6
+Bipartite,Spider Trap,6,4
+Bipartite,Spider Trap,6,11
+Bipartite,Spider Trap,7,4
+Bipartite,Spider Trap,7,9
+Bipartite,Spider Trap,8,3
+Bipartite,Spider Trap,8,11
+Bipartite,Spider Trap,9,6
+Bipartite,Spider Trap,10,1
+Bipartite,Spider Trap,10,8
+Bipartite,Spider Trap,11,0
+Bipartite,Spider Trap,12,13
+Bipartite,Spider Trap,13,3
+Bipartite,Honeypot,0,5
+Bipartite,Honeypot,0,10
+Bipartite,Honeypot,0,12
+Bipartite,Honeypot,1,3
+Bipartite,Honeypot,1,10
+Bipartite,Honeypot,1,12
+Bipartite,Honeypot,2,5
+Bipartite,Honeypot,2,9
+Bipartite,Honeypot,2,12
+Bipartite,Honeypot,3,0
+Bipartite,Honeypot,4,2
+Bipartite,Honeypot,4,7
+Bipartite,Honeypot,5,6
+Bipartite,Honeypot,6,4
+Bipartite,Honeypot,6,11
+Bipartite,Honeypot,7,4
+Bipartite,Honeypot,7,9
+Bipartite,Honeypot,8,3
+Bipartite,Honeypot,8,11
+Bipartite,Honeypot,9,6
+Bipartite,Honeypot,10,1
+Bipartite,Honeypot,10,8
+Bipartite,Honeypot,11,0
+Bipartite,Honeypot,12,3
+Bipartite,Blog Link,0,3
+Bipartite,Blog Link,0,5
+Bipartite,Blog Link,0,10
+Bipartite,Blog Link,1,3
+Bipartite,Blog Link,1,10
+Bipartite,Blog Link,2,5
+Bipartite,Blog Link,2,9
+Bipartite,Blog Link,3,0
+Bipartite,Blog Link,4,2
+Bipartite,Blog Link,4,7
+Bipartite,Blog Link,5,6
+Bipartite,Blog Link,6,4
+Bipartite,Blog Link,6,11
+Bipartite,Blog Link,7,4
+Bipartite,Blog Link,7,9
+Bipartite,Blog Link,8,3
+Bipartite,Blog Link,8,11
+Bipartite,Blog Link,9,6
+Bipartite,Blog Link,10,1
+Bipartite,Blog Link,10,8
+Bipartite,Blog Link,11,0
+Bipartite,Expired Domain,0,5
+Bipartite,Expired Domain,0,10
+Bipartite,Expired Domain,1,3
+Bipartite,Expired Domain,1,10
+Bipartite,Expired Domain,2,3
+Bipartite,Expired Domain,3,0
+Bipartite,Expired Domain,4,2
+Bipartite,Expired Domain,4,7
+Bipartite,Expired Domain,5,6
+Bipartite,Expired Domain,6,4
+Bipartite,Expired Domain,6,11
+Bipartite,Expired Domain,7,4
+Bipartite,Expired Domain,7,9
+Bipartite,Expired Domain,8,3
+Bipartite,Expired Domain,8,11
+Bipartite,Expired Domain,9,6
+Bipartite,Expired Domain,10,1
+Bipartite,Expired Domain,10,8
+Bipartite,Expired Domain,11,0

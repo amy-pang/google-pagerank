@@ -1,0 +1,2 @@
+actual_nodes,actual_edges,dangling_nodes,converged,iterations,iteration_seconds,transition_setup_seconds,final_step_difference,fixed_point_residual,reference_error,refinement_iterations,refinement_seconds,reference_fixed_point_residual,reference_error_bound
+281903,2312497,172,True,118,0.45965937501750886,0.04493824997916818,9.893279064135615e-11,8.388079554465071e-11,1.0976533766000991e-10,42,0.1669992918614298,8.395893318281127e-14,5.597262212187418e-13
