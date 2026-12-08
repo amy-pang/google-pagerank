@@ -1,0 +1,344 @@
+baseline,strategy,source,target
+Centralized,Base,0,1
+Centralized,Base,0,2
+Centralized,Base,0,5
+Centralized,Base,1,0
+Centralized,Base,1,2
+Centralized,Base,2,3
+Centralized,Base,2,4
+Centralized,Base,3,0
+Centralized,Base,4,0
+Centralized,Base,5,0
+Centralized,Link Farm,0,1
+Centralized,Link Farm,0,2
+Centralized,Link Farm,0,5
+Centralized,Link Farm,1,0
+Centralized,Link Farm,1,2
+Centralized,Link Farm,2,3
+Centralized,Link Farm,2,4
+Centralized,Link Farm,3,0
+Centralized,Link Farm,4,0
+Centralized,Link Farm,5,0
+Centralized,Link Farm,6,3
+Centralized,Link Farm,7,3
+Centralized,Link Farm,8,3
+Centralized,Link Exchange,0,1
+Centralized,Link Exchange,0,2
+Centralized,Link Exchange,0,5
+Centralized,Link Exchange,0,6
+Centralized,Link Exchange,1,0
+Centralized,Link Exchange,1,2
+Centralized,Link Exchange,1,7
+Centralized,Link Exchange,2,3
+Centralized,Link Exchange,2,4
+Centralized,Link Exchange,3,0
+Centralized,Link Exchange,4,0
+Centralized,Link Exchange,5,0
+Centralized,Link Exchange,6,3
+Centralized,Link Exchange,6,7
+Centralized,Link Exchange,7,3
+Centralized,Link Exchange,7,6
+Centralized,Spider Trap,0,1
+Centralized,Spider Trap,0,2
+Centralized,Spider Trap,0,5
+Centralized,Spider Trap,1,0
+Centralized,Spider Trap,1,2
+Centralized,Spider Trap,1,6
+Centralized,Spider Trap,2,3
+Centralized,Spider Trap,2,4
+Centralized,Spider Trap,3,6
+Centralized,Spider Trap,4,0
+Centralized,Spider Trap,5,0
+Centralized,Spider Trap,6,7
+Centralized,Spider Trap,7,3
+Centralized,Honeypot,0,1
+Centralized,Honeypot,0,2
+Centralized,Honeypot,0,5
+Centralized,Honeypot,0,6
+Centralized,Honeypot,1,0
+Centralized,Honeypot,1,2
+Centralized,Honeypot,1,6
+Centralized,Honeypot,2,3
+Centralized,Honeypot,2,4
+Centralized,Honeypot,2,6
+Centralized,Honeypot,3,0
+Centralized,Honeypot,4,0
+Centralized,Honeypot,5,0
+Centralized,Honeypot,6,3
+Centralized,Blog Link,0,1
+Centralized,Blog Link,0,2
+Centralized,Blog Link,0,3
+Centralized,Blog Link,0,5
+Centralized,Blog Link,1,0
+Centralized,Blog Link,1,2
+Centralized,Blog Link,2,3
+Centralized,Blog Link,2,4
+Centralized,Blog Link,3,0
+Centralized,Blog Link,4,0
+Centralized,Blog Link,5,0
+Centralized,Expired Domain,0,1
+Centralized,Expired Domain,0,2
+Centralized,Expired Domain,0,5
+Centralized,Expired Domain,1,0
+Centralized,Expired Domain,1,2
+Centralized,Expired Domain,2,3
+Centralized,Expired Domain,3,0
+Centralized,Expired Domain,4,0
+Centralized,Expired Domain,5,0
+Dangling,Base,0,1
+Dangling,Base,0,2
+Dangling,Base,0,4
+Dangling,Base,1,2
+Dangling,Base,1,3
+Dangling,Base,1,5
+Dangling,Base,2,3
+Dangling,Base,2,5
+Dangling,Base,3,0
+Dangling,Base,3,1
+Dangling,Link Farm,0,1
+Dangling,Link Farm,0,2
+Dangling,Link Farm,0,4
+Dangling,Link Farm,1,2
+Dangling,Link Farm,1,3
+Dangling,Link Farm,1,5
+Dangling,Link Farm,2,3
+Dangling,Link Farm,2,5
+Dangling,Link Farm,3,0
+Dangling,Link Farm,3,1
+Dangling,Link Farm,6,3
+Dangling,Link Farm,7,3
+Dangling,Link Farm,8,3
+Dangling,Link Exchange,0,1
+Dangling,Link Exchange,0,2
+Dangling,Link Exchange,0,4
+Dangling,Link Exchange,0,6
+Dangling,Link Exchange,1,2
+Dangling,Link Exchange,1,3
+Dangling,Link Exchange,1,5
+Dangling,Link Exchange,1,7
+Dangling,Link Exchange,2,3
+Dangling,Link Exchange,2,5
+Dangling,Link Exchange,3,0
+Dangling,Link Exchange,3,1
+Dangling,Link Exchange,6,3
+Dangling,Link Exchange,6,7
+Dangling,Link Exchange,7,3
+Dangling,Link Exchange,7,6
+Dangling,Spider Trap,0,1
+Dangling,Spider Trap,0,2
+Dangling,Spider Trap,0,4
+Dangling,Spider Trap,1,2
+Dangling,Spider Trap,1,3
+Dangling,Spider Trap,1,5
+Dangling,Spider Trap,1,6
+Dangling,Spider Trap,2,3
+Dangling,Spider Trap,2,5
+Dangling,Spider Trap,3,6
+Dangling,Spider Trap,6,7
+Dangling,Spider Trap,7,3
+Dangling,Honeypot,0,1
+Dangling,Honeypot,0,2
+Dangling,Honeypot,0,4
+Dangling,Honeypot,0,6
+Dangling,Honeypot,1,2
+Dangling,Honeypot,1,3
+Dangling,Honeypot,1,5
+Dangling,Honeypot,1,6
+Dangling,Honeypot,2,3
+Dangling,Honeypot,2,5
+Dangling,Honeypot,2,6
+Dangling,Honeypot,3,0
+Dangling,Honeypot,3,1
+Dangling,Honeypot,6,3
+Dangling,Blog Link,0,1
+Dangling,Blog Link,0,2
+Dangling,Blog Link,0,3
+Dangling,Blog Link,0,4
+Dangling,Blog Link,1,2
+Dangling,Blog Link,1,3
+Dangling,Blog Link,1,5
+Dangling,Blog Link,2,3
+Dangling,Blog Link,2,5
+Dangling,Blog Link,3,0
+Dangling,Blog Link,3,1
+Dangling,Expired Domain,0,1
+Dangling,Expired Domain,0,2
+Dangling,Expired Domain,0,4
+Dangling,Expired Domain,1,2
+Dangling,Expired Domain,1,3
+Dangling,Expired Domain,1,5
+Dangling,Expired Domain,2,3
+Dangling,Expired Domain,3,0
+Dangling,Expired Domain,3,1
+Community,Base,0,1
+Community,Base,0,2
+Community,Base,1,2
+Community,Base,2,0
+Community,Base,2,3
+Community,Base,3,4
+Community,Base,4,3
+Community,Base,4,5
+Community,Base,5,0
+Community,Base,5,3
+Community,Link Farm,0,1
+Community,Link Farm,0,2
+Community,Link Farm,1,2
+Community,Link Farm,2,0
+Community,Link Farm,2,3
+Community,Link Farm,3,4
+Community,Link Farm,4,3
+Community,Link Farm,4,5
+Community,Link Farm,5,0
+Community,Link Farm,5,3
+Community,Link Farm,6,3
+Community,Link Farm,7,3
+Community,Link Farm,8,3
+Community,Link Exchange,0,1
+Community,Link Exchange,0,2
+Community,Link Exchange,0,6
+Community,Link Exchange,1,2
+Community,Link Exchange,1,7
+Community,Link Exchange,2,0
+Community,Link Exchange,2,3
+Community,Link Exchange,3,4
+Community,Link Exchange,4,3
+Community,Link Exchange,4,5
+Community,Link Exchange,5,0
+Community,Link Exchange,5,3
+Community,Link Exchange,6,3
+Community,Link Exchange,6,7
+Community,Link Exchange,7,3
+Community,Link Exchange,7,6
+Community,Spider Trap,0,1
+Community,Spider Trap,0,2
+Community,Spider Trap,1,2
+Community,Spider Trap,1,6
+Community,Spider Trap,2,0
+Community,Spider Trap,2,3
+Community,Spider Trap,3,6
+Community,Spider Trap,4,3
+Community,Spider Trap,4,5
+Community,Spider Trap,5,0
+Community,Spider Trap,5,3
+Community,Spider Trap,6,7
+Community,Spider Trap,7,3
+Community,Honeypot,0,1
+Community,Honeypot,0,2
+Community,Honeypot,0,6
+Community,Honeypot,1,2
+Community,Honeypot,1,6
+Community,Honeypot,2,0
+Community,Honeypot,2,3
+Community,Honeypot,2,6
+Community,Honeypot,3,4
+Community,Honeypot,4,3
+Community,Honeypot,4,5
+Community,Honeypot,5,0
+Community,Honeypot,5,3
+Community,Honeypot,6,3
+Community,Blog Link,0,1
+Community,Blog Link,0,2
+Community,Blog Link,0,3
+Community,Blog Link,1,2
+Community,Blog Link,2,0
+Community,Blog Link,2,3
+Community,Blog Link,3,4
+Community,Blog Link,4,3
+Community,Blog Link,4,5
+Community,Blog Link,5,0
+Community,Blog Link,5,3
+Community,Expired Domain,0,1
+Community,Expired Domain,0,2
+Community,Expired Domain,1,2
+Community,Expired Domain,2,3
+Community,Expired Domain,3,4
+Community,Expired Domain,4,3
+Community,Expired Domain,4,5
+Community,Expired Domain,5,0
+Community,Expired Domain,5,3
+Distributed,Base,0,1
+Distributed,Base,0,2
+Distributed,Base,1,2
+Distributed,Base,1,4
+Distributed,Base,2,3
+Distributed,Base,2,5
+Distributed,Base,3,4
+Distributed,Base,4,0
+Distributed,Base,4,5
+Distributed,Base,5,0
+Distributed,Link Farm,0,1
+Distributed,Link Farm,0,2
+Distributed,Link Farm,1,2
+Distributed,Link Farm,1,4
+Distributed,Link Farm,2,3
+Distributed,Link Farm,2,5
+Distributed,Link Farm,3,4
+Distributed,Link Farm,4,0
+Distributed,Link Farm,4,5
+Distributed,Link Farm,5,0
+Distributed,Link Farm,6,3
+Distributed,Link Farm,7,3
+Distributed,Link Farm,8,3
+Distributed,Link Exchange,0,1
+Distributed,Link Exchange,0,2
+Distributed,Link Exchange,0,6
+Distributed,Link Exchange,1,2
+Distributed,Link Exchange,1,4
+Distributed,Link Exchange,1,7
+Distributed,Link Exchange,2,3
+Distributed,Link Exchange,2,5
+Distributed,Link Exchange,3,4
+Distributed,Link Exchange,4,0
+Distributed,Link Exchange,4,5
+Distributed,Link Exchange,5,0
+Distributed,Link Exchange,6,3
+Distributed,Link Exchange,6,7
+Distributed,Link Exchange,7,3
+Distributed,Link Exchange,7,6
+Distributed,Spider Trap,0,1
+Distributed,Spider Trap,0,2
+Distributed,Spider Trap,1,2
+Distributed,Spider Trap,1,4
+Distributed,Spider Trap,1,6
+Distributed,Spider Trap,2,3
+Distributed,Spider Trap,2,5
+Distributed,Spider Trap,3,6
+Distributed,Spider Trap,4,0
+Distributed,Spider Trap,4,5
+Distributed,Spider Trap,5,0
+Distributed,Spider Trap,6,7
+Distributed,Spider Trap,7,3
+Distributed,Honeypot,0,1
+Distributed,Honeypot,0,2
+Distributed,Honeypot,0,6
+Distributed,Honeypot,1,2
+Distributed,Honeypot,1,4
+Distributed,Honeypot,1,6
+Distributed,Honeypot,2,3
+Distributed,Honeypot,2,5
+Distributed,Honeypot,2,6
+Distributed,Honeypot,3,4
+Distributed,Honeypot,4,0
+Distributed,Honeypot,4,5
+Distributed,Honeypot,5,0
+Distributed,Honeypot,6,3
+Distributed,Blog Link,0,1
+Distributed,Blog Link,0,2
+Distributed,Blog Link,0,3
+Distributed,Blog Link,1,2
+Distributed,Blog Link,1,4
+Distributed,Blog Link,2,3
+Distributed,Blog Link,2,5
+Distributed,Blog Link,3,4
+Distributed,Blog Link,4,0
+Distributed,Blog Link,4,5
+Distributed,Blog Link,5,0
+Distributed,Expired Domain,0,1
+Distributed,Expired Domain,0,2
+Distributed,Expired Domain,1,2
+Distributed,Expired Domain,1,4
+Distributed,Expired Domain,2,3
+Distributed,Expired Domain,3,4
+Distributed,Expired Domain,4,0
+Distributed,Expired Domain,4,5
+Distributed,Expired Domain,5,0

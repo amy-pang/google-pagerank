@@ -1,0 +1,32 @@
+{
+  "alpha": 0.85,
+  "tolerance": 1e-10,
+  "reference_tolerance": 1e-13,
+  "max_iterations": 5000,
+  "seed": 2026,
+  "targets_per_group": 10,
+  "total_targets": 30,
+  "groups": [
+    {
+      "group": "Low",
+      "population_nodes": 93968,
+      "minimum_score": 5.333685722307831e-07,
+      "maximum_score": 7.996681801798992e-07
+    },
+    {
+      "group": "Medium",
+      "population_nodes": 93968,
+      "minimum_score": 7.996710024393299e-07,
+      "maximum_score": 1.8187910656415291e-06
+    },
+    {
+      "group": "High",
+      "population_nodes": 93967,
+      "minimum_score": 1.8188080112206476e-06,
+      "maximum_score": 0.011302854882556156
+    }
+  ],
+  "rejected_targets": [],
+  "initialization": "Uniform for every measured run",
+  "timing": "Iteration time excludes setup and refinement"
+}

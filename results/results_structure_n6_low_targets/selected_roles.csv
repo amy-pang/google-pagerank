@@ -1,0 +1,5 @@
+baseline,target,reference,domain,helper
+Centralized,3,0,2,1
+Dangling,0,5,1,3
+Community,1,3,0,4
+Distributed,3,0,2,5

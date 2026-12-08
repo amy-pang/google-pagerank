@@ -1,0 +1,18 @@
+{
+  "sizes": [
+    12,
+    48,
+    100,
+    160,
+    240,
+    320
+  ],
+  "graphs_per_size": 50,
+  "alpha": 0.85,
+  "tolerance": 1e-10,
+  "max_iterations": 5000,
+  "master_seed": 2026,
+  "baseline_edges": "2*n",
+  "generator": "random directed cycle plus random edges",
+  "attack_budget": "unchanged from spam_strategies.py"
+}

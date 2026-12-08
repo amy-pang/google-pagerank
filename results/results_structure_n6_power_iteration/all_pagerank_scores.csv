@@ -1,0 +1,201 @@
+baseline,strategy,node,pagerank
+Centralized,Base,0,0.36051705040864673
+Centralized,Base,1,0.12714649762289335
+Centralized,Base,2,0.18118375910695123
+Centralized,Base,3,0.10200309761930773
+Centralized,Base,4,0.10200309761930773
+Centralized,Base,5,0.12714649762289335
+Centralized,Link Farm,0,0.3444391416615423
+Centralized,Link Farm,1,0.11425775681189332
+Centralized,Link Farm,2,0.162817303450718
+Centralized,Link Farm,3,0.12836402063197652
+Centralized,Link Farm,4,0.08586402063197651
+Centralized,Link Farm,5,0.11425775681189332
+Centralized,Link Farm,6,0.01666666666666667
+Centralized,Link Farm,7,0.01666666666666667
+Centralized,Link Farm,8,0.01666666666666667
+Centralized,Link Exchange,0,0.29722801040861174
+Centralized,Link Exchange,1,0.08191095220734727
+Centralized,Link Exchange,2,0.10511905533558434
+Centralized,Link Exchange,3,0.15498098725276258
+Centralized,Link Exchange,4,0.06342559852236633
+Centralized,Link Exchange,5,0.08191095220734727
+Centralized,Link Exchange,6,0.1217307655651186
+Centralized,Link Exchange,7,0.09369367850086198
+Centralized,Spider Trap,0,0.1180383937081576
+Centralized,Spider Trap,1,0.05219421155064465
+Centralized,Spider Trap,2,0.06698257148999398
+Centralized,Spider Trap,3,0.22646338306978558
+Centralized,Spider Trap,4,0.04721759288324744
+Centralized,Spider Trap,5,0.05219421155064465
+Centralized,Spider Trap,6,0.2260322355168345
+Centralized,Spider Trap,7,0.21087740023069168
+Centralized,Honeypot,0,0.32240405380821036
+Centralized,Honeypot,1,0.08993943286093774
+Centralized,Honeypot,2,0.11542227217524066
+Centralized,Honeypot,3,0.18003801045226744
+Centralized,Honeypot,4,0.054131548547868405
+Centralized,Honeypot,5,0.08993943286093774
+Centralized,Honeypot,6,0.14812524929453766
+Centralized,Blog Link,0,0.3795297647272073
+Centralized,Blog Link,1,0.1056500750117886
+Centralized,Blog Link,2,0.1505513568867613
+Centralized,Blog Link,3,0.1696344016871214
+Centralized,Blog Link,4,0.08898432667533283
+Centralized,Blog Link,5,0.1056500750117886
+Centralized,Expired Domain,0,0.36051705040864673
+Centralized,Expired Domain,1,0.12714649762289332
+Centralized,Expired Domain,2,0.18118375910695123
+Centralized,Expired Domain,3,0.17900619523861544
+Centralized,Expired Domain,4,0.025000000000000005
+Centralized,Expired Domain,5,0.12714649762289332
+Dangling,Base,0,0.1494410768921804
+Dangling,Base,1,0.1917827153491325
+Dangling,Base,2,0.1644944166389934
+Dangling,Base,3,0.19206290524950015
+Dangling,Base,4,0.1101559806206934
+Dangling,Base,5,0.19206290524950015
+Dangling,Link Farm,0,0.13683025425070744
+Dangling,Link Farm,1,0.17559882628634574
+Dangling,Link Farm,2,0.1255919032139353
+Dangling,Link Farm,3,0.2347292325682049
+Dangling,Link Farm,4,0.07583890243666357
+Dangling,Link Farm,5,0.14019989004106745
+Dangling,Link Farm,6,0.03707033040102526
+Dangling,Link Farm,7,0.03707033040102526
+Dangling,Link Farm,8,0.03707033040102526
+Dangling,Link Exchange,0,0.12717288986760067
+Dangling,Link Exchange,1,0.15419712896544138
+Dangling,Link Exchange,2,0.0972437924463668
+Dangling,Link Exchange,3,0.2111064151479229
+Dangling,Link Exchange,4,0.06447690253810967
+Dangling,Link Exchange,5,0.11154816514339866
+Dangling,Link Exchange,6,0.11511238774826112
+Dangling,Link Exchange,7,0.11914231814289886
+Dangling,Spider Trap,0,0.028488705341172274
+Dangling,Spider Trap,1,0.03656050518783775
+Dangling,Spider Trap,2,0.04432961254025328
+Dangling,Spider Trap,3,0.27342939352639417
+Dangling,Spider Trap,4,0.03656050518783775
+Dangling,Spider Trap,5,0.05509789802319544
+Dangling,Spider Trap,6,0.2686727972007869
+Dangling,Spider Trap,7,0.25686058299252246
+Dangling,Honeypot,0,0.1444877045988569
+Dangling,Honeypot,1,0.17519134182872087
+Dangling,Honeypot,2,0.11222807850054614
+Dangling,Honeypot,3,0.23574452579606825
+Dangling,Honeypot,4,0.07499991836078575
+Dangling,Honeypot,5,0.11332239684257912
+Dangling,Honeypot,6,0.14402603407244308
+Dangling,Blog Link,0,0.15731469109726087
+Dangling,Blog Link,1,0.1907440629500473
+Dangling,Blog Link,2,0.1524566533931921
+Dangling,Blog Link,3,0.21725073109163962
+Dangling,Blog Link,4,0.09841250222900694
+Dangling,Blog Link,5,0.18382135923885315
+Dangling,Expired Domain,0,0.16255487577696404
+Dangling,Expired Domain,1,0.208612090578486
+Dangling,Expired Domain,2,0.16083592211034925
+Dangling,Expired Domain,3,0.2514892411128831
+Dangling,Expired Domain,4,0.10172916311249029
+Dangling,Expired Domain,5,0.11477870730882725
+Community,Base,0,0.14654148336213255
+Community,Base,1,0.0872801304209601
+Community,Base,2,0.16146824128937112
+Community,Base,3,0.24605320291237326
+Community,Base,4,0.23414522246492225
+Community,Base,5,0.12451171955024071
+Community,Link Farm,0,0.12170331285968458
+Community,Link Farm,1,0.06839057462118821
+Community,Link Farm,2,0.12652256306578377
+Community,Link Farm,3,0.26815913298115096
+Community,Link Farm,4,0.24460192968405944
+Community,Link Farm,5,0.12062248678813309
+Community,Link Farm,6,0.01666666666666667
+Community,Link Farm,7,0.01666666666666667
+Community,Link Farm,8,0.01666666666666667
+Community,Link Exchange,0,0.09965681147886891
+Community,Link Exchange,1,0.046986096581233344
+Community,Link Exchange,2,0.06695518763153896
+Community,Link Exchange,3,0.26766790461892437
+Community,Link Exchange,4,0.24626771891784
+Community,Link Exchange,5,0.12341378054122186
+Community,Link Exchange,6,0.07742695381021941
+Community,Link Exchange,7,0.07162554642015317
+Community,Spider Trap,0,0.055831422138994696
+Community,Spider Trap,1,0.04247835440907275
+Community,Spider Trap,2,0.06053165503292867
+Community,Spider Trap,3,0.2755505198202262
+Community,Spider Trap,4,0.018750000000000006
+Community,Spider Trap,5,0.02671875000000001
+Community,Spider Trap,6,0.27102124250613663
+Community,Spider Trap,7,0.24911805609264115
+Community,Honeypot,0,0.09873051319906063
+Community,Honeypot,1,0.04940221683642085
+Community,Honeypot,2,0.07039815899353878
+Community,Honeypot,3,0.2890494160399635
+Community,Honeypot,4,0.2671205750525116
+Community,Honeypot,5,0.13495481583755436
+Community,Honeypot,6,0.09034430404095017
+Community,Blog Link,0,0.13301074277248331
+Community,Blog Link,1,0.06268637712030324
+Community,Blog Link,2,0.11596979769025455
+Community,Blog Link,3,0.28387024642248365
+Community,Blog Link,4,0.26628970946477815
+Community,Blog Link,5,0.13817312652969713
+Community,Expired Domain,0,0.08705111190439903
+Community,Expired Domain,1,0.061996722554144526
+Community,Expired Domain,2,0.11469393673323776
+Community,Expired Domain,3,0.30554357437010676
+Community,Expired Domain,4,0.2847120381985534
+Community,Expired Domain,5,0.1460026162395585
+Distributed,Base,0,0.2439212868913998
+Distributed,Base,1,0.1286665469213401
+Distributed,Base,2,0.18334982936666205
+Distributed,Base,3,0.10292367748833617
+Distributed,Base,4,0.16716840831416008
+Distributed,Base,5,0.1739702510181018
+Distributed,Link Farm,0,0.22341094303267525
+Distributed,Link Farm,1,0.11161631744651665
+Distributed,Link Farm,2,0.15905325235496032
+Distributed,Link Farm,3,0.1267642989157174
+Distributed,Link Farm,4,0.17185325566883303
+Distributed,Link Farm,5,0.15730193258129732
+Distributed,Link Farm,6,0.01666666666666667
+Distributed,Link Farm,7,0.01666666666666667
+Distributed,Link Farm,8,0.01666666666666667
+Distributed,Link Exchange,0,0.19671932185582086
+Distributed,Link Exchange,1,0.0744871411937871
+Distributed,Link Exchange,2,0.09559183120185338
+Distributed,Link Exchange,3,0.14389005568055097
+Distributed,Link Exchange,4,0.16216123732982635
+Distributed,Link Exchange,5,0.12829505412182596
+Distributed,Link Exchange,6,0.111579416565684
+Distributed,Link Exchange,7,0.0872759420506514
+Distributed,Spider Trap,0,0.08795714153353366
+Distributed,Spider Trap,1,0.05613178515175181
+Distributed,Spider Trap,2,0.07203579094474816
+Distributed,Spider Trap,3,0.23411786287753195
+Distributed,Spider Trap,4,0.03465400579299635
+Distributed,Spider Trap,5,0.06409316361354142
+Distributed,Spider Trap,6,0.2336541892146366
+Distributed,Spider Trap,7,0.21735606087126008
+Distributed,Honeypot,0,0.20851331796132652
+Distributed,Honeypot,1,0.0805073448585512
+Distributed,Honeypot,2,0.10331775923403605
+Distributed,Honeypot,3,0.16340439222518519
+Distributed,Honeypot,4,0.1831327191770015
+Distributed,Honeypot,5,0.12853334219615795
+Distributed,Honeypot,6,0.13259112434774162
+Distributed,Blog Link,0,0.2502143140620585
+Distributed,Blog Link,1,0.09589405564366532
+Distributed,Blog Link,2,0.13664902928898584
+Distributed,Blog Link,3,0.15396989309198292
+Distributed,Blog Link,4,0.19662938277600417
+Distributed,Blog Link,5,0.16664332513730326
+Distributed,Expired Domain,0,0.2163742690104497
+Distributed,Expired Domain,1,0.11695906432288362
+Distributed,Expired Domain,2,0.16666666666666666
+Distributed,Expired Domain,3,0.16666666666666669
+Distributed,Expired Domain,4,0.21637426901044973
+Distributed,Expired Domain,5,0.11695906432288362

@@ -26,7 +26,34 @@ from spam_experiments import (
 
 # ---------- Settings ----------
 
-TARGET = 3
+# TARGET = 3
+ROLES = {
+    "Centralized": {
+        "target": 3,
+        "reference": 0,
+        "domain": 2,
+        "helper": 1,
+    },
+    "Dangling": {
+        "target": 0,
+        "reference": 5,
+        "domain": 1,
+        "helper": 3,
+    },
+    "Community": {
+        "target": 1,
+        "reference": 3,
+        "domain": 0,
+        "helper": 4,
+    },
+    "Distributed": {
+        "target": 3,
+        "reference": 0,
+        "domain": 2,
+        "helper": 5,
+    },
+}
+
 ALPHA = 0.85
 ALPHAS = np.linspace(0.01, 0.99, 60)
 TOL = 1e-10
@@ -34,136 +61,246 @@ TOL = 1e-10
 # Larger than the original 500 to allow high-alpha runs to converge.
 MAX_ITER = 5000
 
+# OUTDIR = (
+#     Path(__file__).resolve().parent
+#     / "results"
+#     / "results_structure_n6"
+# )
+
+# OUTDIR = (
+#     Path(__file__).resolve().parent
+#     / "results"
+#     / "results_structure_n6_power_iteration"
+# )
+
 OUTDIR = (
     Path(__file__).resolve().parent
     / "results"
-    / "results_structure_n6"
+    / "results_structure_n6_low_targets"
 )
-
 
 # ---------- Baseline graphs ----------
 
 def make_baselines():
-    distributed_edges = [
-        # Directed ring through all six nodes.
-        (0, 1), (1, 2), (2, 3),
-        (3, 4), (4, 5), (5, 0),
+    edge_sets = {
+        "Centralized": [
+            (0, 1), (0, 2), (0, 5),
+            (1, 0), (1, 2),
+            (2, 3), (2, 4),
+            (3, 0),
+            (4, 0),
+            (5, 0),
+        ],
 
-        # Four additional links.
-        (0, 2), (1, 4), (2, 5), (4, 0),
-    ]
+        "Dangling": [
+            (0, 1), (0, 2), (0, 4),
+            (1, 2), (1, 3), (1, 5),
+            (2, 3), (2, 5),
+            (3, 0), (3, 1),
+        ],
 
-    community_edges = [
-        # Group A: {0, 1, 2}.
-        (0, 1), (1, 2), (2, 0),
-        (0, 2),
+        "Community": [
+            (0, 1), (0, 2),
+            (1, 2),
+            (2, 0), (2, 3),
+            (3, 4),
+            (4, 3), (4, 5),
+            (5, 0), (5, 3),
+        ],
 
-        # Group B: {3, 4, 5}.
-        (3, 4), (4, 5), (5, 3),
-        (4, 3),
+        "Distributed": [
+            (0, 1), (0, 2),
+            (1, 2), (1, 4),
+            (2, 3), (2, 5),
+            (3, 4),
+            (4, 0), (4, 5),
+            (5, 0),
+        ],
+    }
 
-        # Cross-group links.
-        (2, 3), (5, 0),
-    ]
+    baselines = {}
 
-    bipartite_edges = [
-        # Group A -> Group B
-        (0, 4), (0, 5),
-        (1, 3), (1, 4),
-        (2, 3), (2, 5),
-
-        # Group B -> Group A
-        (3, 0),
-        (4, 1), (4, 2),
-        (5, 0),
-    ]
-
-    baselines = {"Original": build_base_graph()}
-
-    for name, edges in [
-        ("Distributed", distributed_edges),
-        ("Community", community_edges),
-        ("Bipartite", bipartite_edges),
-    ]:
+    for name, edges in edge_sets.items():
         graph = nx.DiGraph()
         graph.add_nodes_from(range(6))
         graph.add_edges_from(edges)
-        baselines[name] = graph
 
-    for graph in baselines.values():
         assert graph.number_of_nodes() == 6
         assert graph.number_of_edges() == 10
-        assert nx.is_strongly_connected(graph)
-        assert all(graph.out_degree(i) > 0 for i in graph)
+        assert nx.number_of_selfloops(graph) == 0
 
-        # Ensure Blog Link actually adds a new edge.
-        assert not graph.has_edge(0, TARGET)
+        dangling_nodes = {
+            node for node in graph
+            if graph.out_degree(node) == 0
+        }
 
-        # Ensure Expired Domain changes the outgoing links.
-        assert graph.out_degree(2) > 1
+        if name == "Dangling":
+            assert dangling_nodes == {4, 5}
+        else:
+            assert not dangling_nodes
+            assert nx.is_strongly_connected(graph)
+
+        roles = ROLES[name]
+
+        assert len(set(roles.values())) == 4
+        assert graph.out_degree(roles["target"]) > 0
+
+        assert not graph.has_edge(
+            roles["reference"],
+            roles["target"],
+        )
+
+        assert graph.out_degree(roles["domain"]) >= 2
+
+        baselines[name] = graph
 
     return baselines
 
 
 # ---------- Apply the original six spam strategies ----------
 
-def make_variants(base):
+def make_variants(base, roles):
+    # Existing attack functions expect:
+    # 0 = reference, 1 = helper, 2 = domain, 3 = target.
+    role_order = [
+        roles["reference"],
+        roles["helper"],
+        roles["domain"],
+        roles["target"],
+    ]
+
+    remaining = [
+        node for node in sorted(base.nodes())
+        if node not in role_order
+    ]
+
+    order = role_order + remaining
+
+    forward = {
+        original: temporary
+        for temporary, original in enumerate(order)
+    }
+    backward = {
+        temporary: original
+        for original, temporary in forward.items()
+    }
+
+    temporary_base = nx.relabel_nodes(
+        base, forward, copy=True
+    )
+
+    temporary_variants = {
+        "Base": temporary_base,
+        "Link Farm": build_spam_link_farm(
+            temporary_base, target=3
+        ),
+        "Link Exchange": build_spam_link_exchange(
+            temporary_base, target=3
+        ),
+        "Spider Trap": build_spam_spider_trap(
+            temporary_base, entry_node=1, target=3
+        ),
+        "Honeypot": build_spam_honeypot(
+            temporary_base, target=3
+        ),
+        "Blog Link": build_spam_highrank_link(
+            temporary_base, source=0, target=3
+        ),
+        "Expired Domain": build_spam_expired_domain(
+            temporary_base, domain_node=2, target=3
+        ),
+    }
+
+    # New nodes have IDs >= 6 and retain their IDs.
     return {
-        "Base": base,
-        "Link Farm": build_spam_link_farm(base),
-        "Link Exchange": build_spam_link_exchange(base),
-        "Spider Trap": build_spam_spider_trap(base),
-        "Honeypot": build_spam_honeypot(base),
-        "Blog Link": build_spam_highrank_link(base),
-        "Expired Domain": build_spam_expired_domain(base),
+        label: nx.relabel_nodes(graph, backward, copy=True)
+        for label, graph in temporary_variants.items()
     }
 
 
 # ---------- Numerical experiment ----------
 
-def measure(graph, alpha):
+def measure(graph, alpha, target):
     nodes = sorted(graph.nodes())
-    target_index = nodes.index(TARGET)
     n = len(nodes)
+    target_index = nodes.index(target)
 
-    # Row-stochastic link matrix, including dangling-node handling.
-    S = np.asarray(
-        nx.google_matrix(graph, alpha=1.0, nodelist=nodes)
+    # Adjacency matrix: A[i, j] = 1 means i links to j.
+    A = nx.to_numpy_array(
+        graph,
+        nodelist=nodes,
+        dtype=float,
+        weight=None,
     )
 
-    G = alpha * S + (1 - alpha) * np.ones((n, n)) / n
+    out_degree = A.sum(axis=1)
+    dangling = out_degree == 0
 
-    # Reference scores from a linear-system solve.
-    reference = np.linalg.solve(
-        np.eye(n) - alpha * S.T,
-        (1 - alpha) * np.ones(n) / n,
+    # Normalize non-dangling rows.
+    # Dangling rows remain zero in H.
+    H = np.zeros_like(A)
+    np.divide(
+        A,
+        out_degree[:, None],
+        out=H,
+        where=out_degree[:, None] > 0,
     )
 
-    eigenvalues = np.linalg.eigvals(G)
-    lambda2 = float(np.sort(np.abs(eigenvalues))[-2])
+    def pagerank_step(x):
+        dangling_mass = x[dangling].sum()
+        return (
+            alpha * (H.T @ x)
+            + (alpha * dangling_mass + 1.0 - alpha) / n
+        )
 
-    # Same uniform initialization and stopping rule as before.
-    x = np.ones(n) / n
+    # Power iteration: uniform initialization.
+    x = np.full(n, 1.0 / n)
     differences = []
     converged = False
 
     for _ in range(MAX_ITER):
-        x_new = G.T @ x
-        x_new /= x_new.sum()
+        updated = pagerank_step(x)
+        updated /= updated.sum()
 
-        difference = float(np.linalg.norm(x_new - x, 1))
+        difference = float(
+            np.linalg.norm(updated - x, ord=1)
+        )
         differences.append(difference)
-        x = x_new
+        x = updated
 
         if difference < TOL:
             converged = True
             break
 
-    target_score = float(reference[target_index])
+    if not converged:
+        raise RuntimeError(
+            f"Power iteration did not converge: "
+            f"n={n}, alpha={alpha}, "
+            f"last difference={differences[-1]:.3e}"
+        )
 
-    # Competition rank: tied nodes have the same rank.
+    # Every reported PageRank score comes from power iteration.
+    target_score = float(x[target_index])
+
     target_rank = 1 + int(
-        np.sum(reference > target_score + 1e-12)
+        np.sum(x > target_score + 1e-12)
+    )
+
+    # Fixed-point residual, not error against a direct solution.
+    fixed_point_residual = float(
+        np.linalg.norm(pagerank_step(x) - x, ord=1)
+    )
+
+    # Separate eigenvalue diagnostic.
+    # Dense matrices are small here: only 6–9 nodes.
+    S = H.copy()
+    S[dangling, :] = 1.0 / n
+
+    G = alpha * S + (1.0 - alpha) / n
+
+    eigenvalues = np.linalg.eigvals(G)
+    lambda2 = float(
+        np.sort(np.abs(eigenvalues))[-2]
     )
 
     return {
@@ -173,13 +310,10 @@ def measure(graph, alpha):
         "converged": converged,
         "target_score": target_score,
         "target_rank": target_rank,
-        "reference_error": float(
-            np.linalg.norm(x - reference, 1)
-        ),
+        "fixed_point_residual": fixed_point_residual,
         "nodes": nodes,
-        "scores": reference,
+        "scores": x,
     }
-
 
 def save_csv(path, rows):
     with path.open("w", newline="") as file:
@@ -323,7 +457,9 @@ def plot_baselines(baselines, outdir):
             pos=position,
             ax=ax,
             node_color=[
-                "orange" if node == TARGET else "lightblue"
+                "orange"
+                if node == ROLES[name]["target"]
+                else "lightblue"
                 for node in graph.nodes()
             ],
             node_size=650,
@@ -337,8 +473,8 @@ def plot_baselines(baselines, outdir):
 
 
 def compare_target_reference_scores(score_rows, outdir):
-    target = 3
-    reference_node = 0
+    # target = 3
+    # reference_node = 0
 
     baselines = list(dict.fromkeys(
         row["baseline"] for row in score_rows
@@ -363,6 +499,9 @@ def compare_target_reference_scores(score_rows, outdir):
     detailed = []
 
     for baseline in baselines:
+        target = ROLES[baseline]["target"]
+        reference_node = ROLES[baseline]["reference"]
+
         base_target = scores[(baseline, "Base", target)]
         base_reference = scores[
             (baseline, "Base", reference_node)
@@ -488,7 +627,7 @@ def compare_target_reference_scores(score_rows, outdir):
         ax.bar_label(bars, fmt="%.3f", fontsize=8, padding=3)
         ax.set_xticks(positions)
         ax.set_xticklabels(attacks, rotation=25, ha="right")
-        ax.set_ylabel("PR(target 3) / PR(reference 0)")
+        ax.set_ylabel("PR(target) / PR(reference)")
         ax.set_title(f"{baseline}, alpha={ALPHA}")
         ax.legend(fontsize=8)
         ax.margins(y=0.15)
@@ -557,7 +696,7 @@ def compare_target_reference_scores(score_rows, outdir):
 
     average_metrics = [
         ("target_score_change", "Target PageRank change"),
-        ("reference_score_change", "Node 0 PageRank change"),
+        ("reference_score_change", "Reference PageRank change"),
         ("ratio_change", "Target/reference ratio change"),
         ("ratio_percent_change", "Target/reference ratio change (%)"),
     ]
@@ -610,6 +749,13 @@ def compare_target_reference_scores(score_rows, outdir):
 def main():
     OUTDIR.mkdir(parents=True, exist_ok=True)
     baselines = make_baselines()
+    save_csv(
+        OUTDIR / "selected_roles.csv",
+        [
+            {"baseline": name, **ROLES[name]}
+            for name in baselines
+        ],
+    )
 
     all_summary = []
     all_sweep = []
@@ -623,12 +769,13 @@ def main():
         outdir = OUTDIR / baseline_name.lower()
         outdir.mkdir(parents=True, exist_ok=True)
 
-        variants = make_variants(base)
+        roles = ROLES[baseline_name]
+        variants = make_variants(base, roles)
         results = []
 
         # Fixed-alpha experiment.
         for label, graph in variants.items():
-            result = measure(graph, ALPHA)
+            result = measure(graph, ALPHA, roles["target"])
             result["label"] = label
             results.append(result)
 
@@ -682,7 +829,7 @@ def main():
                     result["n_iters"] - base_result["n_iters"],
                 "converged": result["converged"],
                 "final_step_difference": result["residuals"][-1],
-                "reference_error": result["reference_error"],
+                "fixed_point_residual": result["fixed_point_residual"],
             }
 
             local_summary.append(row)
@@ -713,7 +860,7 @@ def main():
 
         for alpha in ALPHAS:
             measurements = {
-                label: measure(graph, float(alpha))
+                label: measure(graph, float(alpha), roles["target"])
                 for label, graph in variants.items()
             }
 

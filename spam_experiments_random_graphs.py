@@ -22,7 +22,7 @@ from spam_strategies import (
 
 # ==================== Settings ====================
 
-SIZES = [12, 48, 100, 160, 240, 320]
+SIZES = [16, 32, 64, 128, 256, 512]
 N_GRAPHS = 50
 
 ALPHA = 0.85
@@ -33,10 +33,15 @@ MASTER_SEED = 2026
 TARGET = 3
 REFERENCE = 0
 
+# OUTDIR = (
+#     Path(__file__).resolve().parent
+#     / "results"
+#     / "random_graph_experiments_powers_of_two"
+# )
 OUTDIR = (
     Path(__file__).resolve().parent
     / "results"
-    / "random_graph_experiments"
+    / "random_graph_experiments_powers_of_two_power_iteration"
 )
 
 ATTACKS = [
@@ -96,56 +101,137 @@ def transition_matrix(graph):
     return nodes, S
 
 
-def reference_scores(graph):
-    nodes, S = transition_matrix(graph)
-    n = len(nodes)
+# def reference_scores(graph):
+#     nodes, S = transition_matrix(graph)
+#     n = len(nodes)
 
-    scores = spsolve(
-        eye(n, format="csc") - ALPHA * S.T.tocsc(),
-        np.full(n, (1 - ALPHA) / n),
-    )
+#     scores = spsolve(
+#         eye(n, format="csc") - ALPHA * S.T.tocsc(),
+#         np.full(n, (1 - ALPHA) / n),
+#     )
 
-    return nodes, S, scores
+#     return nodes, S, scores
 
 
-def measure(graph):
-    nodes, S, scores = reference_scores(graph)
-    n = len(nodes)
+# def measure(graph):
+#     nodes, S, scores = reference_scores(graph)
+#     n = len(nodes)
 
-    # Dense eigenvalue calculation is used only for these
-    # moderate-sized graphs, as a spectral diagnostic.
-    G = ALPHA * S.toarray() + (1 - ALPHA) / n
-    eigenvalues = eigvals(G, check_finite=False)
-    lambda2 = float(np.sort(np.abs(eigenvalues))[-2])
+#     # Dense eigenvalue calculation is used only for these
+#     # moderate-sized graphs, as a spectral diagnostic.
+#     G = ALPHA * S.toarray() + (1 - ALPHA) / n
+#     eigenvalues = eigvals(G, check_finite=False)
+#     lambda2 = float(np.sort(np.abs(eigenvalues))[-2])
 
+#     ST = S.T.tocsr()
+#     teleport = np.full(n, (1 - ALPHA) / n)
+#     x = np.full(n, 1.0 / n)
+
+#     history = []
+#     converged = False
+
+#     for iteration in range(1, MAX_ITER + 1):
+#         x_new = ALPHA * (ST @ x) + teleport
+#         x_new /= x_new.sum()
+
+#         step_difference = float(
+#             np.linalg.norm(x_new - x, 1)
+#         )
+
+#         history.append({
+#             "iteration": iteration,
+#             "step_difference": step_difference,
+#             "reference_error": float(
+#                 np.linalg.norm(x_new - scores, 1)
+#             ),
+#         })
+
+#         x = x_new
+
+#         if step_difference < TOL:
+#             converged = True
+#             break
+
+#     target_score = float(scores[nodes.index(TARGET)])
+#     reference_score = float(scores[nodes.index(REFERENCE)])
+
+#     target_rank = 1 + int(
+#         np.sum(scores > target_score + 1e-12)
+#     )
+
+#     return {
+#         "target_score": target_score,
+#         "reference_score": reference_score,
+#         "ratio": target_score / reference_score,
+#         "target_rank": target_rank,
+#         "lambda2": lambda2,
+#         "iterations": len(history),
+#         "converged": converged,
+#         "final_step_difference": history[-1]["step_difference"],
+#         "reference_error": history[-1]["reference_error"],
+#         "nodes": nodes,
+#         "scores": scores,
+#         "history": history,
+#     }
+
+def run_power_iteration(S):
+    """Compute PageRank using power iteration only."""
+    n = S.shape[0]
     ST = S.T.tocsr()
-    teleport = np.full(n, (1 - ALPHA) / n)
-    x = np.full(n, 1.0 / n)
+
+    # Uniform initialization and uniform teleportation.
+    scores = np.full(n, 1.0 / n)
+    teleport = np.full(n, (1.0 - ALPHA) / n)
 
     history = []
     converged = False
 
     for iteration in range(1, MAX_ITER + 1):
-        x_new = ALPHA * (ST @ x) + teleport
-        x_new /= x_new.sum()
+        updated = ALPHA * (ST @ scores) + teleport
+        updated /= updated.sum()
 
         step_difference = float(
-            np.linalg.norm(x_new - x, 1)
+            np.linalg.norm(updated - scores, ord=1)
         )
 
         history.append({
             "iteration": iteration,
             "step_difference": step_difference,
-            "reference_error": float(
-                np.linalg.norm(x_new - scores, 1)
-            ),
         })
 
-        x = x_new
+        scores = updated
 
         if step_difference < TOL:
             converged = True
             break
+
+    return scores, history, converged
+
+
+def pagerank_scores(graph):
+    """Used to select target/reference nodes from baseline PageRank."""
+    nodes, S = transition_matrix(graph)
+    scores, _, converged = run_power_iteration(S)
+
+    if not converged:
+        raise RuntimeError(
+            "Baseline PageRank did not converge during role selection."
+        )
+
+    return nodes, S, scores
+
+
+def measure(graph):
+    nodes, S = transition_matrix(graph)
+    n = len(nodes)
+
+    # These are the scores used for all reported attack effects.
+    scores, history, converged = run_power_iteration(S)
+
+    # Separate spectral diagnostic, not a PageRank solver.
+    G = ALPHA * S.toarray() + (1.0 - ALPHA) / n
+    eigenvalues = eigvals(G, check_finite=False)
+    lambda2 = float(np.sort(np.abs(eigenvalues))[-2])
 
     target_score = float(scores[nodes.index(TARGET)])
     reference_score = float(scores[nodes.index(REFERENCE)])
@@ -154,16 +240,26 @@ def measure(graph):
         np.sum(scores > target_score + 1e-12)
     )
 
+    # Check the final vector without using a reference solution.
+    fixed_point_residual = float(
+        np.linalg.norm(
+            ALPHA * (S.T @ scores)
+            + (1.0 - ALPHA) / n
+            - scores,
+            ord=1,
+        )
+    )
+
     return {
+        "lambda2": lambda2,
+        "iterations": len(history),
+        "converged": converged,
         "target_score": target_score,
         "reference_score": reference_score,
         "ratio": target_score / reference_score,
         "target_rank": target_rank,
-        "lambda2": lambda2,
-        "iterations": len(history),
-        "converged": converged,
         "final_step_difference": history[-1]["step_difference"],
-        "reference_error": history[-1]["reference_error"],
+        "fixed_point_residual": fixed_point_residual,
         "nodes": nodes,
         "scores": scores,
         "history": history,
@@ -198,7 +294,7 @@ def generate_baseline(n, seed):
             if source != target:
                 graph.add_edge(source, target)
 
-        nodes, _, scores = reference_scores(graph)
+        nodes, _, scores = pagerank_scores(graph) # reference_scores(graph)
         pr = dict(zip(nodes, scores))
 
         # Target: sample from the lower-scoring half.
@@ -493,7 +589,7 @@ def main():
             history_writer = csv.writer(hf)
             history_writer.writerow([
                 "n", "graph_id", "strategy",
-                "iteration", "step_difference", "reference_error",
+                "iteration", "step_difference",
             ])
 
             score_writer = csv.writer(sf)
@@ -544,7 +640,7 @@ def main():
                         "converged": result["converged"],
                         "final_step_difference":
                             result["final_step_difference"],
-                        "reference_error": result["reference_error"],
+                        "fixed_point_residual": result["fixed_point_residual"],
                     })
 
                     for entry in result["history"]:
@@ -552,7 +648,6 @@ def main():
                             n, graph_id, strategy,
                             entry["iteration"],
                             entry["step_difference"],
-                            entry["reference_error"],
                         ])
 
                     for node, score in zip(
